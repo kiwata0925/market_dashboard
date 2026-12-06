@@ -1,0 +1,1228 @@
+/* 市場ダッシュボード
+   数値は data.json だけを使う。足している計算は次の二つ。
+   - 増減率 = 公表の前年比（前年=100）− 100。符号付き（+9.6 など）はそのまま。
+   - 平均単価（万円）= 出荷金額（億円）÷ 出荷台数（千台）× 10（小数第1位）。
+   キャプションの CIPA 公表日と IDC の発表日一覧はパネル仕様の出典注記。 */
+(function () {
+  "use strict";
+
+  const CIPA_PUBLISHED = "2026-12-01";
+  const COLORS = ["#1f6b4a", "#d97706", "#3d6f99"];
+  const used = new WeakSet();
+
+  const $ = (id) => document.getElementById(id);
+
+  function esc(s) {
+    return String(s ?? "").replace(/[&<>"']/g, (c) => ({
+      "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;",
+    }[c]));
+  }
+
+  function use(row) {
+    if (row) used.add(row);
+    return row;
+  }
+  function useAll(rows) {
+    rows.forEach(use);
+    return rows;
+  }
+
+  function sec(data, n) {
+    const prefix = n + ". ";
+    return data.filter((r) => r.section.startsWith(prefix));
+  }
+
+  function metric(rows, name) {
+    return rows.filter((r) => r.metric === name);
+  }
+
+  function dateKey(period) {
+    const q = String(period).match(/^(\d{4})-(\d)Q/);
+    if (q) return q[1] + "-Q" + q[2];
+    const d = String(period).match(/(\d{4}-\d{2}(?:-\d{2})?)/);
+    return d ? d[1] : String(period);
+  }
+
+  function byPeriod(rows) {
+    return rows.slice().sort((a, b) => dateKey(a.period).localeCompare(dateKey(b.period)));
+  }
+
+  function retrievedOf(rows) {
+    const set = [];
+    rows.forEach((r) => {
+      if (r.retrieved && !set.includes(r.retrieved)) set.push(r.retrieved);
+    });
+    return set.join("、");
+  }
+
+  function splitAnnotated(value) {
+    const m = String(value).match(/^(.+?)\s*\((.+)\)\s*$/);
+    if (!m) return { main: String(value).trim(), note: "" };
+    return { main: m[1].trim(), note: m[2].trim() };
+  }
+
+  function parseNumber(value) {
+    const m = String(value).replace(/,/g, "").trim().match(/^[+-]?\d+(?:\.\d+)?/);
+    return m ? Number(m[0]) : null;
+  }
+
+  function toScaled(raw) {
+    const t = String(raw).trim().replace(/,/g, "");
+    const neg = t.startsWith("-");
+    const body = t.replace(/^[+-]/, "");
+    const parts = body.split(".");
+    const digits = (parts[1] || "").length;
+    const scale = 10 ** digits;
+    const mag = Number(parts[0] || "0") * scale + (parts[1] ? Number(parts[1]) : 0);
+    return { mag: neg ? -mag : mag, digits, scale };
+  }
+
+  function formatScaled(mag, digits) {
+    const scale = 10 ** digits;
+    const sign = mag > 0 ? "+" : mag < 0 ? "-" : "";
+    const abs = Math.abs(mag);
+    const whole = Math.floor(abs / scale);
+    const frac = abs % scale;
+    const body = digits ? whole + "." + String(frac).padStart(digits, "0") : String(whole);
+    return (sign + body) + "%";
+  }
+
+  function percentText(raw, index100) {
+    const token = String(raw).trim().match(/^[+-]?\d+(?:\.\d+)?/);
+    if (!token) return "";
+    const scaled = toScaled(token[0]);
+    const hasSign = /^[+-]/.test(token[0]);
+    const mag = index100 && !hasSign ? scaled.mag - 100 * scaled.scale : scaled.mag;
+    return formatScaled(mag, scaled.digits);
+  }
+
+  function metricIsIndex100(name) {
+    return /=\s*100/.test(name);
+  }
+
+  function asChangePct(value, metricName) {
+    return percentText(splitAnnotated(value).main, metricIsIndex100(metricName));
+  }
+
+  function noteToPercent(note) {
+    const m = String(note).match(/([+-]?\d+(?:\.\d+)?)\s*%/);
+    if (!m) return "";
+    const session = /前セッション比|前回比/.test(note);
+    const hasSign = /^[+-]/.test(m[1]);
+    const index100 = !hasSign && !session && /前年|前年度/.test(note);
+    return percentText(m[1], index100);
+  }
+
+  function ym(period) {
+    const m = String(period).match(/(\d{4})-(\d{2})/);
+    if (!m) return String(period);
+    return m[1] + "年" + Number(m[2]) + "月";
+  }
+
+  function monthNum(period) {
+    const m = String(period).match(/\d{4}-(\d{2})/);
+    return m ? String(Number(m[1])) : "";
+  }
+
+  function ymPair(later, earlier) {
+    const a = String(later).match(/(\d{4})-(\d{2})/);
+    const b = String(earlier).match(/(\d{4})-(\d{2})/);
+    if (!a || !b) return ym(later) + "分・" + ym(earlier) + "分";
+    if (a[1] === b[1]) return a[1] + "年" + Number(a[2]) + "月分・" + Number(b[2]) + "月分";
+    return ym(later) + "分・" + ym(earlier) + "分";
+  }
+
+  function surveyLabel(period, withYear) {
+    const m = String(period).match(/(\d{4})-(\d{2})-(\d{2})/);
+    if (!m) return String(period);
+    const half = Number(m[3]) <= 15 ? "前半" : "後半";
+    return (withYear ? m[1] + "年" : "") + Number(m[2]) + "月" + half;
+  }
+
+  function isoIn(period) {
+    const m = String(period).match(/\d{4}-\d{2}-\d{2}/);
+    return m ? m[0] : "";
+  }
+
+  function missingHalves(rows) {
+    const isos = byPeriod(rows).map((r) => isoIn(r.period)).filter(Boolean);
+    const out = [];
+    for (let i = 1; i < isos.length; i++) {
+      const a = Date.parse(isos[i - 1] + "T00:00:00Z");
+      const b = Date.parse(isos[i] + "T00:00:00Z");
+      if ((b - a) / 86400000 > 24) {
+        const mid = new Date(a + 14 * 86400000);
+        const half = mid.getUTCDate() <= 15 ? "前半" : "後半";
+        out.push((mid.getUTCMonth() + 1) + "月" + half + "分");
+      }
+    }
+    return out.filter((v, i) => out.indexOf(v) === i);
+  }
+
+  function quarterParts(period) {
+    const m = String(period).match(/^(\d{4})-(\d)Q(?:\(([^)]+)\))?/);
+    if (!m) return { text: String(period), chart: String(period) };
+    const map = { 1: "1-3月", 2: "4-6月", 3: "7-9月", 4: "10-12月" };
+    const span = m[3] && m[3].includes("月") ? m[3] : map[m[2]];
+    return {
+      text: m[1] + "年" + span,
+      chart: m[1].slice(2) + "\n" + span,
+    };
+  }
+
+  function forecastMeta(period) {
+    const m = String(period).match(/^(\d{4})-(\d)Q(?:\((.+)\))?$/);
+    if (!m) return { label: String(period), inner: "", date: "" };
+    const date = (m[3] || "").match(/\d{4}-\d{2}-\d{2}/);
+    return {
+      label: m[2] + "Q" + m[1].slice(2),
+      inner: m[3] || "",
+      date: date ? date[0] : "",
+      revised: (m[3] || "").includes("改定"),
+    };
+  }
+
+  function splitRange(value) {
+    const parts = String(value).split(/[〜～~]/).map((s) => s.trim()).filter(Boolean);
+    return parts.map((p) => parseNumber(p));
+  }
+
+  function avgManYen(valueStr, unitStr) {
+    const v = parseNumber(valueStr);
+    const u = parseNumber(unitStr);
+    if (v == null || !u) return null;
+    const rounded = Math.round((v / u) * 100) / 10;
+    return rounded;
+  }
+
+  function jpDate(iso) {
+    const m = String(iso).match(/(\d{4})-(\d{2})-(\d{2})/);
+    if (!m) return iso;
+    return m[1] + "年" + Number(m[2]) + "月" + Number(m[3]) + "日";
+  }
+
+  function jijiDate(url) {
+    const m = String(url).match(/(20\d{2})(\d{2})(\d{2})/);
+    return m ? m[1] + "-" + m[2] + "-" + m[3] : "";
+  }
+
+  function hostBits(rows) {
+    const bits = [];
+    byPeriod(rows).forEach((r) => {
+      const label = forecastMeta(r.period).label;
+      let text = "";
+      if (r.source_url.includes("emsnow.com")) text = label + "はEMSNowの転載";
+      else if (r.source_url.includes("dramexchange.com")) text = label + "はDRAMeXchange";
+      if (text && !bits.includes(text)) bits.push(text);
+    });
+    return bits;
+  }
+
+  function caption(text, links) {
+    const extra = (links || []).map((l) =>
+      '<a href="' + esc(l.href) + '" target="_blank" rel="noopener noreferrer">' + esc(l.label) + "</a>"
+    ).join(" ");
+    return '<p class="caption">' + esc(text) + (extra ? " " + extra : "") + "</p>";
+  }
+
+  function pctSpan(text) {
+    if (!text) return "—";
+    const cls = text.startsWith("-") ? "neg" : text.startsWith("+") ? "pos" : "";
+    return '<span class="' + cls + '">' + esc(text) + "</span>";
+  }
+
+  function kv(name, numsHtml, sub, stack) {
+    return '<div class="row' + (stack ? " stack" : "") + '"><div class="name">' + esc(name) + '</div><div class="nums">' + numsHtml + "</div>"
+      + (sub ? '<div class="sub">' + sub + "</div>" : "") + "</div>";
+  }
+
+  function card(title, inner) {
+    return '<article class="card">' + (title ? "<h3>" + esc(title) + "</h3>" : "") + inner + "</article>";
+  }
+
+  function legend(items, shape) {
+    return '<div class="legend">' + items.map((it, i) => {
+      const name = typeof it === "string" ? it : it.name;
+      const color = typeof it === "string" ? COLORS[i % COLORS.length] : it.color;
+      return '<span><i class="' + (shape === "bar" ? "swatch-bar" : "") + '" style="background:' + color + '"></i>'
+        + esc(name) + "</span>";
+    }).join("") + "</div>";
+  }
+
+  function linkify(url, label) {
+    if (!url) return "";
+    return '<a href="' + esc(url) + '" target="_blank" rel="noopener noreferrer">' + esc(label || "出典") + "</a>";
+  }
+
+  function niceScale(min, max) {
+    if (!(max > min)) max = min + 1;
+    let step = (max - min) / 4;
+    const mag = 10 ** Math.floor(Math.log10(step));
+    const norm = step / mag;
+    step = (norm >= 7 ? 10 : norm >= 3.5 ? 5 : norm >= 1.5 ? 2 : 1) * mag;
+    const build = (st) => {
+      const dec = Math.min(8, Math.max(0, -Math.floor(Math.log10(st))) + 2);
+      const round = (v) => Number(v.toFixed(dec));
+      const niceMin = round(Math.floor((min + st * 1e-9) / st) * st);
+      let niceMax = round(Math.ceil((max - st * 1e-9) / st) * st);
+      if (niceMax <= niceMin) niceMax = round(niceMin + st);
+      const n = Math.round((niceMax - niceMin) / st);
+      const ticks = [];
+      for (let i = 0; i <= n; i++) ticks.push(round(niceMin + i * st));
+      return { min: niceMin, max: niceMax, ticks, step: st };
+    };
+    let scale = build(step);
+    let guard = 0;
+    while (scale.ticks.length > 6 && guard < 4) {
+      step *= 2;
+      scale = build(step);
+      guard += 1;
+    }
+    return scale;
+  }
+
+  function fmtTick(v, kind) {
+    const av = Math.abs(v);
+    if (kind === "yen") {
+      if (av >= 10000) {
+        const man = v / 10000;
+        const s = Math.abs(man - Math.round(man)) < 1e-6 ? String(Math.round(man)) : man.toFixed(1);
+        return s + "万";
+      }
+      return Math.round(v).toLocaleString("ja-JP");
+    }
+    if (av >= 100 || kind === "int") return Math.round(v).toLocaleString("ja-JP");
+    const r = Math.round(v * 10) / 10;
+    return Math.abs(r - Math.round(r)) < 1e-6 ? String(Math.round(r)) : r.toFixed(1);
+  }
+
+  function fmtPoint(v, spec) {
+    if (spec.kind === "pct") {
+      const d = spec.decimals ?? 1;
+      const body = v.toFixed(d);
+      return (v > 0 ? "+" : "") + body + "%";
+    }
+    if (spec.kind === "yen") return Math.round(v).toLocaleString("ja-JP") + "円";
+    const d = spec.decimals ?? 0;
+    const body = d ? v.toFixed(d) : Math.round(v).toLocaleString("ja-JP");
+    return body + (spec.suffix || "");
+  }
+
+  function drawChart(el, spec) {
+    const labels = spec.labels;
+    const series = spec.series.filter((s) => s.values.some((v) => v != null));
+    const n = labels.length;
+    if (!n || !series.length) {
+      el.innerHTML = '<p class="note">表示できる数値がありません。</p>';
+      return;
+    }
+    const vals = series.flatMap((s) => s.values.filter((v) => v != null));
+    let min = Math.min.apply(null, vals);
+    let max = Math.max.apply(null, vals);
+    if (spec.floor0) min = 0;
+    if (spec.include0) {
+      min = Math.min(0, min);
+      max = Math.max(0, max);
+    }
+    const span = max - min || 1;
+    if (!spec.floor0) min -= span * 0.08;
+    max += span * 0.1;
+    const scale = niceScale(min, max);
+    const twoLine = labels.some((l) => String(l).includes("\n"));
+    const W = 360;
+    const H = 220;
+    const padL = 46;
+    const padR = 10;
+    const padT = spec.barLabels ? 18 : 14;
+    const padB = twoLine ? 38 : 28;
+    const x0 = padL;
+    const x1 = W - padR;
+    const y0 = padT;
+    const y1 = H - padB;
+    const yOf = (v) => y1 - (y1 - y0) * ((v - scale.min) / (scale.max - scale.min || 1));
+    const xOf = (i) => (n === 1 ? (x0 + x1) / 2 : x0 + ((x1 - x0) * i) / (n - 1));
+
+    const parts = [];
+    parts.push('<svg viewBox="0 0 ' + W + " " + H + '" role="img" aria-label="' + esc(spec.aria || "チャート") + '">');
+    parts.push('<title>' + esc(spec.aria || "") + "</title>");
+    scale.ticks.forEach((t) => {
+      const y = yOf(t);
+      const strong = spec.include0 && Math.abs(t) < 1e-6;
+      parts.push('<line x1="' + x0 + '" x2="' + x1 + '" y1="' + y.toFixed(1) + '" y2="' + y.toFixed(1)
+        + '" stroke="' + (strong ? "#b7b0a6" : "#ece7df") + '" stroke-width="' + (strong ? 1.25 : 1) + '"/>');
+      parts.push('<text x="' + (x0 - 6) + '" y="' + (y + 3).toFixed(1) + '" text-anchor="end" font-size="10" fill="#6a645c">'
+        + esc(fmtTick(t, spec.kind === "yen" ? "yen" : spec.kind === "int" ? "int" : "num")) + "</text>");
+    });
+    if (spec.suffix) {
+      parts.push('<text x="' + x1 + '" y="12" text-anchor="end" font-size="10" fill="#8a8378">' + esc(spec.suffix) + "</text>");
+    }
+
+    const showIdx = (function () {
+      if (n <= 12) return labels.map((_, i) => i);
+      const want = n > 16 ? 6 : 5;
+      const set = new Set();
+      for (let k = 0; k < want; k++) set.add(Math.round((k * (n - 1)) / (want - 1)));
+      return Array.from(set).sort((a, b) => a - b);
+    }());
+
+    if (spec.type === "column") {
+      const groupW = (x1 - x0) / n;
+      const gap = series.length > 1 ? 3 : 0;
+      const barW = Math.min(16, Math.max(4, (groupW * 0.7 - gap * (series.length - 1)) / series.length));
+      const total = barW * series.length + gap * (series.length - 1);
+      series.forEach((s, si) => {
+        s.values.forEach((v, i) => {
+          if (v == null) return;
+          const cx = x0 + groupW * i + groupW / 2;
+          const x = cx - total / 2 + si * (barW + gap);
+          const y = yOf(v);
+          const h = Math.max(0, y1 - y);
+          parts.push('<rect x="' + x.toFixed(1) + '" y="' + y.toFixed(1) + '" width="' + barW.toFixed(1)
+            + '" height="' + h.toFixed(1) + '" rx="2" fill="' + s.color + '"/>');
+          if (spec.barLabels) {
+            parts.push('<text x="' + (x + barW / 2).toFixed(1) + '" y="' + (y - 4).toFixed(1)
+              + '" text-anchor="middle" font-size="10" fill="#3f3a34">' + esc(String(s.raw[i])) + "</text>");
+          }
+          const tip = labels[i].replace("\n", " ") + " " + s.name + " " + fmtPoint(v, spec);
+          parts.push('<rect x="' + x.toFixed(1) + '" y="' + y0 + '" width="' + barW.toFixed(1)
+            + '" height="' + (y1 - y0) + '" fill="transparent" data-tip="' + esc(tip) + '"/>');
+        });
+      });
+      labels.forEach((label, i) => {
+        const x = x0 + groupW * i + groupW / 2;
+        drawXLabel(parts, label, x, y1, "middle");
+      });
+    } else {
+      series.forEach((s) => {
+        const pts = [];
+        s.values.forEach((v, i) => {
+          if (v == null) return;
+          pts.push({ i, x: xOf(i), y: yOf(v), v });
+        });
+        let d = "";
+        pts.forEach((p, k) => {
+          const cmd = k > 0 && p.i === pts[k - 1].i + 1 ? "L" : "M";
+          d += cmd + p.x.toFixed(1) + "," + p.y.toFixed(1);
+        });
+        parts.push('<path d="' + d + '" fill="none" stroke="' + s.color + '" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>');
+        const dots = n <= 24;
+        pts.forEach((p, k) => {
+          const last = k === pts.length - 1;
+          if (dots || last) {
+            parts.push('<circle cx="' + p.x.toFixed(1) + '" cy="' + p.y.toFixed(1) + '" r="' + (last ? 3.2 : 2.2)
+              + '" fill="' + s.color + '"/>');
+          }
+          const tip = String(labels[p.i]).replace("\n", " ") + " " + s.name + " " + fmtPoint(p.v, spec);
+          parts.push('<circle cx="' + p.x.toFixed(1) + '" cy="' + p.y.toFixed(1) + '" r="11" fill="transparent" data-tip="' + esc(tip) + '"/>');
+        });
+      });
+      showIdx.forEach((i) => {
+        const anchor = i === 0 ? "start" : i === n - 1 ? "end" : "middle";
+        drawXLabel(parts, labels[i], xOf(i), y1, anchor);
+      });
+    }
+    parts.push("</svg>");
+    el.innerHTML = parts.join("");
+    el.dataset.values = series.map((s) => s.values.map((v) => (v == null ? "" : v)).join(",")).join("|");
+    bindTips(el);
+  }
+
+  function drawXLabel(parts, label, x, y1, anchor) {
+    const lines = String(label).split("\n");
+    lines.forEach((line, li) => {
+      parts.push('<text x="' + x.toFixed(1) + '" y="' + (y1 + 14 + li * 12) + '" text-anchor="' + (anchor || "middle") + '" font-size="10" fill="#6a645c">'
+        + esc(line) + "</text>");
+    });
+  }
+
+  function bindTips(el) {
+    el.querySelectorAll("[data-tip]").forEach((node) => {
+      const show = () => {
+        let tip = el.querySelector(".tip");
+        if (!tip) {
+          tip = document.createElement("div");
+          tip.className = "tip";
+          el.appendChild(tip);
+        }
+        tip.textContent = node.getAttribute("data-tip");
+        tip.hidden = false;
+        const box = el.getBoundingClientRect();
+        const c = node.getBoundingClientRect();
+        const left = c.left + c.width / 2 - box.left;
+        tip.style.left = Math.max(48, Math.min(box.width - 48, left)) + "px";
+        tip.style.top = (c.top + c.height / 2 - box.top) + "px";
+      };
+      node.addEventListener("pointerenter", show);
+      node.addEventListener("pointerdown", (e) => {
+        e.preventDefault();
+        show();
+      });
+    });
+  }
+
+  function findPeriod(rows, period) {
+    return rows.find((r) => r.period === period);
+  }
+
+  function render(data) {
+    const memory = sec(data, 1);
+    const dram = sec(data, 2);
+    const nand = sec(data, 3);
+    const forecast = sec(data, 4);
+    const pcM = sec(data, 5);
+    const pcQ = sec(data, 6);
+    const world = sec(data, 7);
+    const bcn = sec(data, 8);
+    const cam = sec(data, 9);
+    const printer = sec(data, 10);
+    const car = sec(data, 11);
+
+    const retrievedAll = retrievedOf(data);
+    const headerDate = retrievedAll.split("、").map(jpDate).join("、");
+
+    const html = [
+      renderHero(headerDate),
+      renderToc(),
+      renderPoints(pcM, memory, nand, cam),
+      renderMemory(memory, dram, nand, forecast),
+      renderPc(pcM, pcQ, bcn),
+      renderWorld(world, pcQ),
+      renderCamera(cam),
+      renderPrinter(printer),
+      renderCar(car),
+      renderMissing(),
+      renderSources(data),
+      '<footer class="footer" id="count"></footer>',
+    ].join("");
+    $("app").innerHTML = html;
+    drawMemory();
+    drawPc("units");
+    drawWorld();
+    drawCamera();
+    drawCar();
+    bindPc();
+    reportCoverage(data);
+  }
+
+  function renderHero(headerDate) {
+    return '<header class="hero"><img class="hero-mark" src="icons/apple-touch-icon.png" alt="" width="52" height="52">'
+      + '<div><p class="kicker">公開データ</p><h1>市場ダッシュボード</h1></div></header>'
+      + '<p class="summary">PC・カメラ・プリンター・車載・メモリ。数値は出典の表記のまま転記し、取得日は'
+      + esc(headerDate) + "（日本時間）です。</p>";
+  }
+
+  function renderToc() {
+    const items = [
+      ["pts", "今月のポイント"],
+      ["mem", "メモリ価格"],
+      ["pc", "国内PC"],
+      ["world", "世界と日本"],
+      ["cam", "カメラ"],
+      ["prt", "プリンター"],
+      ["car", "車載"],
+      ["miss", "未取得"],
+      ["src", "出典"],
+    ];
+    return '<nav class="toc">' + items.map(([id, label]) =>
+      '<a href="#' + id + '">' + esc(label) + "</a>"
+    ).join("") + "</nav>";
+  }
+
+  function renderPoints(pcM, memory, nand, cam) {
+    const units = byPeriod(metric(pcM, "国内PC出荷台数"));
+    const unitY = byPeriod(metric(pcM, "国内PC出荷台数 前年比(前年同月=100)"));
+    const values = byPeriod(metric(pcM, "国内PC出荷金額"));
+    const valueY = byPeriod(metric(pcM, "国内PC出荷金額 前年比(前年同月=100)"));
+    useAll(units); useAll(unitY); useAll(values); useAll(valueY);
+    const last = units[units.length - 1];
+    const prev = units[units.length - 2];
+    const u = findPeriod(units, last.period);
+    const uy = findPeriod(unitY, last.period);
+    const v = findPeriod(values, last.period);
+    const vy = findPeriod(valueY, last.period);
+    const pu = findPeriod(units, prev.period);
+    const puy = findPeriod(unitY, prev.period);
+    const pv = findPeriod(values, prev.period);
+    const pvy = findPeriod(valueY, prev.period);
+    const pcBody = monthNum(last.period) + "月の国内PC出荷は" + u.value + "千台で、前年同月の" + uy.value
+      + "%。出荷金額は" + v.value + "億円で" + vy.value + "%。" + monthNum(prev.period) + "月は"
+      + pu.value + "千台（" + puy.value + "%）、" + pv.value + "億円（" + pvy.value + "%）だった。";
+    const pcSrc = "出典: JEITA " + ymPair(last.period, prev.period) + "（取得 " + u.retrieved + "）";
+
+    const d5 = byPeriod(metric(memory, "DDR5-6000 16GB×2枚組 最安値"));
+    useAll(d5);
+    useAll(metric(memory, "DDR5-6000 16GB×2枚組 平均値"));
+    useAll(metric(memory, "DDR4-3200 16GB×2枚組 最安値"));
+    useAll(metric(memory, "DDR4-3200 16GB×2枚組 平均値"));
+    const first = d5[0];
+    const latest = d5[d5.length - 1];
+    const previous = d5[d5.length - 2];
+    const dirs = byPeriod(metric(nand, "NAND Flash ウエハー契約価格(全製品) 前月比方向"));
+    useAll(dirs);
+    const oct = dirs.find((r) => r.period.endsWith("-10"));
+    const nov = dirs.find((r) => r.period.endsWith("-11")) || dirs[dirs.length - 1];
+    const novMain = splitAnnotated(nov.value).main;
+    const octMain = splitAnnotated(oct.value).main;
+    const novPhrase = novMain.endsWith("下落") ? novMain + "した" : "「" + novMain + "」";
+    const octPhrase = octMain === "横ばい" ? "横ばい" : "「" + octMain + "」";
+    const memBody = "秋葉原のDDR5-6000 16GB×2枚組の最安値は" + surveyLabel(latest.period, false) + "が"
+      + latest.value + "円（前回" + previous.value + "円、" + surveyLabel(first.period, false) + first.value
+      + "円）。TrendForceは" + monthNum(nov.period) + "月のNANDウエハー契約価格が" + novPhrase
+      + "と報告し、" + monthNum(oct.period) + "月は" + octPhrase + "だった。";
+    const rp = nov.source_url.match(/RP(\d{2})(\d{2})(\d{2})/);
+    const tfPretty = rp ? "20" + rp[1] + "-" + rp[2] + "-" + rp[3] : nov.period;
+    const memSrcFixed = "出典: AKIBA PC Hotline! 調査日終了 " + isoIn(latest.period) + "、TrendForce " + tfPretty + "（取得 " + latest.retrieved + "）";
+
+    const worldU = byPeriod(metric(cam, "デジタルカメラ総出荷台数(世界)"));
+    const worldY = byPeriod(metric(cam, "デジタルカメラ総出荷 前年同月比(前年同月=100)"));
+    const jpU = byPeriod(metric(cam, "デジタルカメラ日本向け出荷台数"));
+    const jpY = byPeriod(metric(cam, "デジタルカメラ日本向け 前年同月比(前年同月=100)"));
+    useAll(worldU); useAll(worldY); useAll(jpU); useAll(jpY);
+    const cLast = worldU[worldU.length - 1];
+    const cPrev = worldU[worldU.length - 2];
+    const camBody = monthNum(cLast.period) + "月のデジタルカメラ世界出荷は" + findPeriod(worldU, cLast.period).value
+      + "台で、前年同月の" + findPeriod(worldY, cLast.period).value + "%。日本向けは"
+      + findPeriod(jpU, cLast.period).value + "台で" + findPeriod(jpY, cLast.period).value + "%。"
+      + monthNum(cPrev.period) + "月は世界が" + findPeriod(worldY, cPrev.period).value + "%、日本向けが"
+      + findPeriod(jpY, cPrev.period).value + "%だった。";
+    const camSrc = "出典: CIPA " + ymPair(cLast.period, cPrev.period) + "（" + CIPA_PUBLISHED + "公表、取得 " + cLast.retrieved + "）";
+
+    return '<section class="section" id="pts"><h2>今月のポイント</h2>'
+      + '<p class="intro">直近の発表と、その前の期間を並べただけの事実です。</p>'
+      + point("国内PC", pcBody, pcSrc)
+      + point("メモリ", memBody, memSrcFixed)
+      + point("カメラ", camBody, camSrc)
+      + "</section>";
+  }
+
+  function point(lead, body, src) {
+    return '<article class="point"><p class="lead">' + esc(lead) + '</p><p class="point-body">' + esc(body)
+      + '</p><p class="point-src">' + esc(src) + "</p></article>";
+  }
+
+  let memoryModel = null;
+  function renderMemory(memory, dram, nand, forecast) {
+    const d5min = byPeriod(metric(memory, "DDR5-6000 16GB×2枚組 最安値"));
+    const d5avg = byPeriod(metric(memory, "DDR5-6000 16GB×2枚組 平均値"));
+    const d4min = byPeriod(metric(memory, "DDR4-3200 16GB×2枚組 最安値"));
+    const d4avg = byPeriod(metric(memory, "DDR4-3200 16GB×2枚組 平均値"));
+    const gap = missingHalves(d5min);
+    const gapText = gap.length ? "、" + gap.join("、") + "は未取得" : "";
+    const retailCap = "出典: AKIBA PC Hotline! 相場調査 " + surveyLabel(d5min[0].period, true) + "〜"
+      + surveyLabel(d5min[d5min.length - 1].period, false) + "（調査日の終了日で表示" + gapText + "）。取得 "
+      + retrievedOf(d5min);
+    const retailLink = [{ href: d5min[d5min.length - 1].source_url, label: "最新の調査" }];
+
+    const dramF = byPeriod(metric(forecast, "従来型DRAM契約価格 前期比 予測"));
+    const nandF = byPeriod(metric(forecast, "NAND Flash契約価格 前期比 予測"));
+    useAll(dramF); useAll(nandF);
+    const phrases = [];
+    const links = [];
+    byPeriod(dramF).forEach((r) => {
+      const meta = forecastMeta(r.period);
+      const phrase = meta.revised && meta.date ? meta.label + "は" + meta.date + "改定"
+        : meta.date ? meta.label + "は" + meta.date.slice(5) : meta.label;
+      if (!phrases.includes(phrase)) phrases.push(phrase);
+      if (!links.some((l) => l.href === r.source_url)) links.push({ href: r.source_url, label: meta.label });
+    });
+    const hosts = hostBits(dramF.concat(nandF));
+    const fCap = "出典: TrendForce プレスリリース（" + phrases.join("、")
+      + "）。期初時点の予測で確定値ではありません。取得 " + retrievedOf(dramF);
+    const hostNote = hosts.length ? hosts.join("、") + "。" : "";
+
+    memoryModel = { d5min, d5avg, d4min, d4avg, dramF, nandF };
+
+    const priceRows = dram.concat(nand.filter((r) => !r.metric.includes("前月比方向")));
+    const groups = [
+      ["DRAMスポット", priceRows.filter((r) => r.section.startsWith("2.") && r.metric.includes("スポット"))],
+      ["DRAM契約", priceRows.filter((r) => r.section.startsWith("2.") && r.metric.includes("契約"))],
+      ["NANDスポット", priceRows.filter((r) => r.section.startsWith("3.") && !r.metric.includes("SSD"))],
+      ["クライアントSSD契約", priceRows.filter((r) => r.metric.includes("SSD"))],
+    ];
+    const table = groups.map(([name, rows]) => {
+      if (!rows.length) return "";
+      return '<p class="group-label">' + esc(name) + "</p><div class=\"rows\">" + rows.map((r) => {
+        use(r);
+        const pct = noteToPercent(r.unit);
+        const unitName = r.unit.split("(")[0].trim();
+        return kv(r.metric, esc(r.value) + " " + esc(unitName) + " " + pctSpan(pct), esc(r.period), true);
+      }).join("") + "</div>";
+    }).join("");
+
+    const rev = byPeriod(metric(forecast, "世界DRAM業界売上 前期比"));
+    useAll(rev);
+    const dirs = byPeriod(metric(nand, "NAND Flash ウエハー契約価格(全製品) 前月比方向"));
+    const revText = "DRAMの世界売上（前期比）: " + rev.map((r) => r.period + " " + r.value).join("、") + "。";
+    const dirText = "NANDウエハー契約価格（全製品）: " + dirs.map((r) => r.period + " " + r.value).join("、") + "。";
+    const revLinks = rev.map((r) => linkify(r.source_url, r.period)).join(" ");
+    const dirLinks = dirs.map((r) => linkify(r.source_url, r.period)).join(" ");
+
+    const notes = dramF.concat(nandF).filter((r) => /改定|時点/.test(r.period)).map((r) => {
+      const meta = forecastMeta(r.period);
+      return meta.label + "（" + (r.metric.startsWith("NAND") ? "NAND" : "DRAM") + "）: " + meta.inner;
+    });
+
+    return '<section class="section" id="mem"><h2>メモリ価格</h2>'
+      + legend(["最安値", "平均値"])
+      + card("DDR5-6000 16GB×2枚組（秋葉原店頭・円・税込）",
+        statLine(d5min, d5avg, "円") + '<div class="chart" id="chart-d5"></div>' + caption(retailCap, retailLink))
+      + card("DDR4-3200 16GB×2枚組（秋葉原店頭・円・税込）",
+        statLine(d4min, d4avg, "円") + '<div class="chart" id="chart-d4"></div>' + caption(retailCap, [{ href: d4min[d4min.length - 1].source_url, label: "最新の調査" }]))
+      + legend(["予測の下限", "予測の上限"], "bar")
+      + card("従来型DRAM 契約価格の前期比予測（%）",
+        '<div class="chart" id="chart-dram-f"></div>' + caption(fCap, links))
+      + card("NAND Flash 契約価格の前期比予測（%）",
+        '<div class="chart" id="chart-nand-f"></div>' + caption(fCap, links))
+      + (hostNote ? '<p class="note">' + esc(hostNote) + "</p>" : "")
+      + (notes.length ? '<p class="note">期間の注記（棒グラフは改定後の値）: ' + esc(notes.join(" ／ ")) + "</p>" : "")
+      + card("TrendForce公開価格表", table
+        + caption("出典: TrendForce DRAM Price Trends と NAND Flash Price Trends の公開表（取得 " + retrievedOf(priceRows) + "）。", [
+          { href: "https://www.trendforce.com/price/dram/dram_spot", label: "DRAM" },
+          { href: "https://www.trendforce.com/price/flash/flash_spot", label: "NAND" },
+        ])
+        + '<p class="note">' + esc(revText) + " " + revLinks + "</p>"
+        + '<p class="note">' + esc(dirText) + " " + dirLinks + "</p>")
+      + "</section>";
+  }
+
+  function statLine(minRows, avgRows, unit) {
+    const a = minRows[minRows.length - 1];
+    const b = avgRows[avgRows.length - 1];
+    return '<p class="stat">直近 ' + esc(surveyLabel(a.period, true)) + "　最安値 <b>" + esc(a.value) + unit
+      + "</b>　平均値 <b>" + esc(b.value) + unit + "</b></p>";
+  }
+
+  function seriesPair(minRows, avgRows) {
+    const labels = minRows.map((r) => {
+      const iso = isoIn(r.period);
+      return iso ? iso.slice(5).replace("-", "/") : r.period;
+    });
+    const mapAvg = new Map(avgRows.map((r) => [dateKey(r.period), parseNumber(r.value)]));
+    return {
+      labels,
+      series: [
+        { name: "最安値", color: COLORS[0], values: minRows.map((r) => parseNumber(r.value)) },
+        { name: "平均値", color: COLORS[1], values: minRows.map((r) => mapAvg.get(dateKey(r.period)) ?? null) },
+      ],
+    };
+  }
+
+  function forecastSeries(rows) {
+    const ordered = byPeriod(rows);
+    const labels = ordered.map((r) => forecastMeta(r.period).label);
+    const lows = [];
+    const highs = [];
+    const rawL = [];
+    const rawH = [];
+    ordered.forEach((r) => {
+      const parts = String(r.value).split(/[〜～~]/).map((s) => s.trim());
+      lows.push(parseNumber(parts[0]));
+      highs.push(parts[1] ? parseNumber(parts[1]) : null);
+      rawL.push(parts[0]);
+      rawH.push(parts[1] || "");
+    });
+    const series = [{ name: "予測の下限", color: COLORS[0], values: lows, raw: rawL }];
+    if (highs.some((v) => v != null)) series.push({ name: "予測の上限", color: COLORS[1], values: highs, raw: rawH });
+    return { labels, series };
+  }
+
+  function drawMemory() {
+    const m = memoryModel;
+    const a = seriesPair(m.d5min, m.d5avg);
+    const b = seriesPair(m.d4min, m.d4avg);
+    drawChart($("chart-d5"), Object.assign({ type: "line", kind: "yen", floor0: true, suffix: "円", aria: "DDR5最安値と平均値" }, a));
+    drawChart($("chart-d4"), Object.assign({ type: "line", kind: "yen", floor0: true, suffix: "円", aria: "DDR4最安値と平均値" }, b));
+    const fd = forecastSeries(m.dramF);
+    const fn = forecastSeries(m.nandF);
+    drawChart($("chart-dram-f"), Object.assign({ type: "column", kind: "int", floor0: true, suffix: "%", barLabels: true, aria: "DRAM契約価格の前期比予測" }, fd));
+    drawChart($("chart-nand-f"), Object.assign({ type: "column", kind: "int", floor0: true, suffix: "%", barLabels: true, aria: "NAND契約価格の前期比予測" }, fn));
+  }
+
+  let pcModel = null;
+  function renderPc(pcM, pcQ, bcn) {
+    const units = byPeriod(metric(pcM, "国内PC出荷台数"));
+    const unitY = byPeriod(metric(pcM, "国内PC出荷台数 前年比(前年同月=100)"));
+    const values = byPeriod(metric(pcM, "国内PC出荷金額"));
+    const valueY = byPeriod(metric(pcM, "国内PC出荷金額 前年比(前年同月=100)"));
+    const prices = units.map((r) => {
+      const val = findPeriod(values, r.period);
+      return { period: r.period, value: avgManYen(val.value, r.value), retrieved: r.retrieved };
+    });
+    pcModel = {
+      units, unitY, values, valueY, prices,
+      range: ym(units[0].period) + "〜" + ym(units[units.length - 1].period),
+      retrieved: retrievedOf(units),
+      source: units[units.length - 1].source_url,
+    };
+
+    const qUnits = byPeriod(metric(pcQ, "国内PC出荷台数(JEITA 暦四半期)"));
+    const qUnitY = byPeriod(metric(pcQ, "国内PC出荷台数 前年比(前年同期=100)"));
+    const qValues = byPeriod(metric(pcQ, "国内PC出荷金額"));
+    const qValueY = byPeriod(metric(pcQ, "国内PC出荷金額 前年比(前年同期=100)"));
+    useAll(qUnits); useAll(qUnitY); useAll(qValues); useAll(qValueY);
+    const quarters = qUnits.map((r) => {
+      const y = findPeriod(qUnitY, r.period);
+      const v = findPeriod(qValues, r.period);
+      const vy = findPeriod(qValueY, r.period);
+      return kv(
+        quarterParts(r.period).text,
+        esc(r.value) + "千台 " + pctSpan(asChangePct(y.value, y.metric))
+          + "<br>" + esc(v.value) + "億円 " + pctSpan(asChangePct(vy.value, vy.metric))
+      );
+    }).join("");
+
+    const desk = metric(pcQ, "国内PC出荷 2026年10月 デスクトップ台数")[0];
+    const note = metric(pcQ, "国内PC出荷 2026年10月 ノート型台数")[0];
+    use(desk); use(note);
+    const octP = units[units.length - 1].period;
+    const octRows = [
+      kv("合計", esc(findPeriod(units, octP).value) + "千台 " + pctSpan(asChangePct(findPeriod(unitY, octP).value, unitY[0].metric))
+        + "<br>" + esc(findPeriod(values, octP).value) + "億円 " + pctSpan(asChangePct(findPeriod(valueY, octP).value, valueY[0].metric))),
+      kv("デスクトップ", esc(splitAnnotated(desk.value).main) + "千台 " + pctSpan(noteToPercent(splitAnnotated(desk.value).note))),
+      kv("ノート型", esc(splitAnnotated(note.value).main) + "千台 " + pctSpan(noteToPercent(splitAnnotated(note.value).note))),
+    ].join("");
+
+    const ranks = bcn.slice().sort((a, b) => a.metric.localeCompare(b.metric, "ja"));
+    useAll(ranks);
+    const range = (function () {
+      const m = String(ranks[0].period).match(/(\d{4})-(\d{2})\((\d+)\/(\d+)-(\d+)\/(\d+)\)/);
+      if (!m) return ranks[0].period;
+      const pad = (n) => String(n).padStart(2, "0");
+      return m[1] + "-" + pad(m[3]) + "-" + pad(m[4]) + "〜" + pad(m[5]) + "-" + pad(m[6]);
+    }());
+    const rankHtml = ranks.map((r) => {
+      const rank = (r.metric.match(/(\d+)位/) || [])[1] || "";
+      const parts = r.value.match(/^(\S+)\s+(.+)$/);
+      const maker = parts ? parts[1] : r.value;
+      const model = parts ? parts[2] : "";
+      return kv(rank + "位 " + maker, "", esc(model));
+    }).join("");
+
+    const buttons = [
+      ["units", "出荷台数"],
+      ["yoy", "前年同月比"],
+      ["value", "出荷金額"],
+      ["price", "平均単価"],
+    ].map(([key, label]) =>
+      '<button type="button" data-metric="' + key + '" aria-pressed="' + (key === "units" ? "true" : "false") + '">' + label + "</button>"
+    ).join("");
+
+    return '<section class="section" id="pc"><h2>国内PC出荷</h2>'
+      + '<div class="seg" role="radiogroup" aria-label="国内PC出荷の指標">' + buttons + "</div>"
+      + '<article class="card"><h3 id="pc-title"></h3><p class="stat" id="pc-stat"></p><div class="chart" id="chart-pc"></div><p class="caption" id="pc-caption"></p></article>'
+      + card("暦四半期（JEITA）", '<div class="rows">' + quarters + "</div>"
+        + caption("台数・金額は公表値。前年比は公表の前年比（前年=100）から100を引いた増減率。取得 " + retrievedOf(qUnits) + "。", [
+          { href: qUnits[qUnits.length - 1].source_url, label: "直近四半期" },
+        ]))
+      + card(ym(desk.period) + "の内訳（JEITA）", '<div class="rows">' + octRows + "</div>"
+        + '<p class="note">デスクトップとノート型の出荷金額は data.json にないため載せていません。合計の金額は月次の公表値です。</p>')
+      + '<p class="note">JEITAは年度ごとに調査対象企業が更新されるため、過去月の値と前年比が一致しない月があります（例: 2025年3月）。各月の公表値をそのまま使っています。表の前年比は公表の前年比（前年=100）から100を引いた増減率です。</p>'
+      + card("BCN ノートPC月間ランキング（" + ym(ranks[0].period) + "）", '<div class="rows">' + rankHtml + "</div>"
+        + caption("出典: BCN＋R BCNランキング ノートPC月間売れ筋（集計 " + range + "、取得 " + ranks[0].retrieved + "）。順位のみ公開で、台数とシェアは非公開です。", [
+          { href: ranks[0].source_url, label: "BCNランキング" },
+        ]))
+      + "</section>";
+  }
+
+  function pcSpec(key) {
+    const m = pcModel;
+    const labels = m.units.map((r) => r.period.slice(2, 4) + "/" + r.period.slice(5, 7));
+    const meta = {
+      units: {
+        name: "出荷台数",
+        note: "月次の出荷台数（千台）。",
+        suffix: "千台",
+        kind: "int",
+        floor0: true,
+        decimals: 0,
+        values: m.units.map((r) => parseNumber(r.value)),
+        last: m.units[m.units.length - 1].value + "千台",
+      },
+      yoy: {
+        name: "前年同月比",
+        note: "前年同月比（%）は、公表された前年比（前年同月=100）から100を引いた増減率。",
+        suffix: "%",
+        kind: "pct",
+        include0: true,
+        decimals: 1,
+        values: m.unitY.map((r) => parseNumber(asChangePct(r.value, r.metric))),
+        last: asChangePct(m.unitY[m.unitY.length - 1].value, m.unitY[0].metric),
+      },
+      value: {
+        name: "出荷金額",
+        note: "月次の出荷金額（億円）。",
+        suffix: "億円",
+        kind: "int",
+        floor0: true,
+        decimals: 0,
+        values: m.values.map((r) => parseNumber(r.value)),
+        last: m.values[m.values.length - 1].value + "億円",
+      },
+      price: {
+        name: "平均単価",
+        note: "平均単価（万円）は出荷金額÷出荷台数をJEITAの公表値から算出。",
+        suffix: "万円",
+        kind: "num",
+        floor0: true,
+        decimals: 1,
+        values: m.prices.map((r) => r.value),
+        last: m.prices[m.prices.length - 1].value.toFixed(1) + "万円",
+      },
+    }[key];
+    return { labels, meta };
+  }
+
+  function drawPc(key) {
+    const { labels, meta } = pcSpec(key);
+    $("pc-title").textContent = "国内PC出荷の月次推移・" + meta.name + "（JEITA）";
+    const lastPeriod = pcModel.units[pcModel.units.length - 1].period;
+    $("pc-stat").innerHTML = "直近 " + esc(ym(lastPeriod)) + "　<b>" + esc(meta.last) + "</b>";
+    $("pc-caption").innerHTML = esc("出典: JEITA パーソナルコンピュータ国内出荷実績 " + pcModel.range + "（" + pcModel.retrieved + "取得）。" + meta.note)
+      + ' <a href="' + esc(pcModel.source) + '" target="_blank" rel="noopener noreferrer">直近月</a>';
+    document.querySelectorAll(".seg button").forEach((btn) => {
+      btn.setAttribute("aria-pressed", btn.dataset.metric === key ? "true" : "false");
+    });
+    drawChart($("chart-pc"), {
+      type: "line",
+      labels,
+      series: [{ name: meta.name, color: COLORS[0], values: meta.values }],
+      kind: meta.kind,
+      floor0: !!meta.floor0,
+      include0: !!meta.include0,
+      suffix: meta.suffix,
+      decimals: meta.decimals,
+      aria: "国内PC出荷の" + meta.name,
+    });
+  }
+
+  function bindPc() {
+    const group = document.querySelector(".seg");
+    group.querySelectorAll("button").forEach((btn) => {
+      btn.addEventListener("click", () => drawPc(btn.dataset.metric));
+    });
+    group.addEventListener("keydown", (e) => {
+      const buttons = Array.from(group.querySelectorAll("button"));
+      const i = buttons.indexOf(document.activeElement);
+      if (i < 0) return;
+      if (e.key !== "ArrowRight" && e.key !== "ArrowLeft") return;
+      e.preventDefault();
+      const next = buttons[(i + (e.key === "ArrowRight" ? 1 : -1) + buttons.length) % buttons.length];
+      next.focus();
+      next.click();
+    });
+  }
+
+  let worldModel = null;
+  function renderWorld(world, pcQ) {
+    const idcU = byPeriod(world.filter((r) => r.metric.startsWith("世界PC出荷台数(IDC")));
+    const idcY = byPeriod(world.filter((r) => r.metric.startsWith("世界PC出荷台数 前年同期比(IDC")));
+    const gU = metric(world, "世界PC出荷台数(Gartner)");
+    const gY = metric(world, "世界PC出荷台数 前年同期比(Gartner)");
+    const oU = metric(world, "世界PC出荷台数(Omdia)");
+    const oY = metric(world, "世界PC出荷台数 前年同期比(Omdia)");
+    useAll(idcU); useAll(idcY); useAll(gU); useAll(gY); useAll(oU); useAll(oY);
+    const jU = byPeriod(metric(pcQ, "国内PC出荷台数(JEITA 暦四半期)"));
+    const jY = byPeriod(metric(pcQ, "国内PC出荷台数 前年比(前年同期=100)"));
+    worldModel = { idcU, idcY, jU, jY };
+
+    const rev = idcY.find((r) => r.metric.includes("速報"));
+    let revSentence = "";
+    if (rev) {
+      const found = rev.metric.match(/速報\s*(\d+)\/(\d+)は\s*([+-]?\d+(?:\.\d+)?)[\s\S]*?(\d+)\/(\d+)に\s*([+-]?\d+(?:\.\d+)?)/);
+      if (found) {
+        const pad = (n) => String(n).padStart(2, "0");
+        revSentence = quarterParts(rev.period).text + "のIDCは" + pad(found[4]) + "-" + pad(found[5])
+          + "の改定値（" + found[6] + "%、" + pad(found[1]) + "-" + pad(found[2]) + "の速報は" + found[3] + "%）。";
+      }
+    }
+    const cap = "出典: IDC 世界PC出荷（2026-01-12、04-08、07-08、10-08発表）、JEITA 国内出荷（暦四半期）。取得 "
+      + retrievedOf(idcY) + "。" + revSentence;
+
+    const compare = idcU.map((r) => {
+      const y = findPeriod(idcY, r.period);
+      const ju = jU.find((row) => dateKey(row.period) === dateKey(r.period));
+      const jy = jY.find((row) => dateKey(row.period) === dateKey(r.period));
+      return kv(
+        quarterParts(r.period).text,
+        "世界 " + esc(r.value) + "百万台 " + pctSpan(asChangePct(y.value, y.metric))
+          + "<br>日本 " + esc(ju.value) + "千台 " + pctSpan(asChangePct(jy.value, jy.metric))
+      );
+    }).join("");
+
+    const crossRows = [
+      ["IDC（2026-10-08）", idcU.filter((r) => r.period === "2026-3Q")[0], idcY.filter((r) => r.period === "2026-3Q")[0]],
+      ["Gartner（2026-10-12）", gU[0], gY[0]],
+      ["Omdia（2026-10報道）", oU[0], oY[0]],
+    ];
+    const cross = crossRows.map(([label, u, y]) =>
+      kv(label, esc(u.value) + "百万台 " + pctSpan(asChangePct(y.value, y.metric)), linkify(u.source_url, "出典"))
+    ).join("");
+
+    const links = [];
+    idcY.forEach((r) => {
+      if (!links.some((l) => l.href === r.source_url)) links.push({ href: r.source_url, label: quarterParts(r.period).text });
+    });
+
+    return '<section class="section" id="world"><h2>日本と世界のPC出荷</h2>'
+      + card("PC出荷台数の前年同期比（世界と日本・%）",
+        legend(["世界（IDC）", "日本（JEITA）"]) + '<div class="chart" id="chart-world"></div>' + caption(cap, links))
+      + card("台数の対照", '<div class="rows">' + compare + "</div>"
+        + '<p class="note">IDCは全世界のPC、JEITAは会員企業の国内出荷で、集計範囲が違います。台数どうしは比べず、前年同期比の動きを並べています。</p>')
+      + card("2026年7-9月の世界出荷", '<div class="rows">' + cross + "</div>")
+      + "</section>";
+  }
+
+  function drawWorld() {
+    const { idcY, jY } = worldModel;
+    const labels = idcY.map((r) => quarterParts(r.period).chart);
+    const jMap = new Map(jY.map((r) => [dateKey(r.period), parseNumber(asChangePct(r.value, r.metric))]));
+    drawChart($("chart-world"), {
+      type: "line",
+      labels,
+      series: [
+        { name: "世界（IDC）", color: COLORS[0], values: idcY.map((r) => parseNumber(asChangePct(r.value, r.metric))) },
+        { name: "日本（JEITA）", color: COLORS[1], values: idcY.map((r) => jMap.get(dateKey(r.period)) ?? null) },
+      ],
+      kind: "pct",
+      include0: true,
+      decimals: 1,
+      suffix: "%",
+      aria: "PC出荷台数の前年同期比、世界と日本",
+    });
+  }
+
+  function renderCamera(cam) {
+    const worldU = byPeriod(metric(cam, "デジタルカメラ総出荷台数(世界)"));
+    const worldY = byPeriod(metric(cam, "デジタルカメラ総出荷 前年同月比(前年同月=100)"));
+    const jpU = byPeriod(metric(cam, "デジタルカメラ日本向け出荷台数"));
+    const jpY = byPeriod(metric(cam, "デジタルカメラ日本向け 前年同月比(前年同月=100)"));
+    window.__cam = { worldY, jpY };
+    const rows = worldU.map((r) => {
+      const wy = findPeriod(worldY, r.period);
+      const ju = findPeriod(jpU, r.period);
+      const jy = findPeriod(jpY, r.period);
+      return kv(
+        monthNum(r.period) + "月",
+        "世界 " + esc(r.value) + "台 " + pctSpan(asChangePct(wy.value, wy.metric))
+          + "<br>日本 " + esc(ju.value) + "台 " + pctSpan(asChangePct(jy.value, jy.metric))
+      );
+    }).join("");
+    const cap = "出典: CIPA デジタルカメラ生産出荷実績表 " + ym(worldU[0].period) + "〜" + ym(worldU[worldU.length - 1].period)
+      + "（" + CIPA_PUBLISHED + "公表、取得 " + retrievedOf(worldU)
+      + "）。前年同月比は公表の前年同月比（前年=100）から100を引いた増減率。2026年1月から集計対象が1社増えています。";
+    return '<section class="section" id="cam"><h2>カメラ</h2>'
+      + card("デジタルカメラ出荷の前年同月比（世界と日本向け・%）",
+        legend(["世界（総出荷）", "日本向け"]) + '<div class="chart" id="chart-cam"></div>'
+        + caption(cap, [{ href: worldU[worldU.length - 1].source_url, label: "直近月の統計" }])
+        + '<p class="note">日本向け以外、中国向け、レンズ交換式、ミラーレス、レンズ一体型、および1〜10月累計は data.json に行がないため載せていません。</p>')
+      + card("月次（総出荷と日本向け）", '<div class="rows">' + rows + "</div>")
+      + "</section>";
+  }
+
+  function drawCamera() {
+    const { worldY, jpY } = window.__cam;
+    const labels = worldY.map((r) => monthNum(r.period) + "月");
+    drawChart($("chart-cam"), {
+      type: "line",
+      labels,
+      series: [
+        { name: "世界（総出荷）", color: COLORS[0], values: worldY.map((r) => parseNumber(asChangePct(r.value, r.metric))) },
+        { name: "日本向け", color: COLORS[1], values: jpY.map((r) => parseNumber(asChangePct(r.value, r.metric))) },
+      ],
+      kind: "pct",
+      include0: true,
+      decimals: 1,
+      suffix: "%",
+      aria: "デジタルカメラ出荷の前年同月比",
+    });
+  }
+
+  function renderPrinter(printer) {
+    const keys = [
+      ["日本向け", "プリンター出荷台数 日本向け(JEITA)", "プリンター出荷台数 日本向け 前年度比(前年同期=100)"],
+      ["海外向け", "プリンター出荷台数 海外向け(JEITA)", "プリンター出荷台数 海外向け 前年度比(前年同期=100)"],
+      ["合計", "プリンター出荷台数 合計(JEITA)", "プリンター出荷台数 合計 前年度比(前年同期=100)"],
+    ];
+    const periods = byPeriod(metric(printer, keys[0][1])).map((r) => r.period);
+    keys.forEach(([, a, b]) => { useAll(metric(printer, a)); useAll(metric(printer, b)); });
+    const blocks = periods.map((p) => {
+      const body = keys.map(([label, uName, yName]) => {
+        const u = findPeriod(metric(printer, uName), p);
+        const y = findPeriod(metric(printer, yName), p);
+        return kv(label, esc(u.value) + "台 " + pctSpan(asChangePct(y.value, y.metric)));
+      }).join("");
+      const q = p.match(/(\d{4})-(\d)Q/);
+      const title = q ? (q[2] === "1" ? q[1] + "年1-3月" : q[2] === "2" ? q[1] + "年4-6月" : q[1] + "年" + q[2] + "Q") : p;
+      return "<h3>" + esc(title) + "</h3><div class=\"rows\">" + body + "</div>";
+    }).join("");
+    const retrieved = retrievedOf(printer);
+    const jeita = printer.find((r) => r.source_url.includes("jeita"));
+    const idcU = metric(printer, "世界ハードコピー周辺機器出荷台数(IDC)")[0];
+    const idcV = metric(printer, "世界ハードコピー周辺機器出荷額(IDC)")[0];
+    use(idcU); use(idcV);
+    const idcRows = [idcU, idcV].map((r) => {
+      const parts = splitAnnotated(r.value);
+      return kv(r.metric.replace("世界ハードコピー周辺機器", "").replace("(IDC)", "").trim(),
+        esc(parts.main) + " " + esc(r.unit) + " " + pctSpan(noteToPercent(parts.note)));
+    }).join("");
+    return '<section class="section" id="prt"><h2>プリンター</h2>'
+      + card("JEITA プリンター出荷", blocks
+        + caption("出典: JEITA プリンター出荷統計 2026年（会員企業の出荷。前年同期比は公表の前年度比から100を引いた増減率。取得 "
+          + retrieved + "）。7-9月分は" + retrieved + "時点で未公表です。", [
+          { href: jeita.source_url, label: "JEITA" },
+        ]))
+      + card("IDC 世界ハードコピー周辺機器（2026年4-6月）", '<div class="rows">' + idcRows + "</div>"
+        + caption("出典: IDC Worldwide Quarterly Hardcopy Peripherals Tracker（2026-09-08発表、取得 " + idcU.retrieved
+          + "）。IDCとJEITAは集計範囲が異なるため、台数は比べていません。", [
+          { href: idcU.source_url, label: "IDC" },
+        ]))
+      + "</section>";
+  }
+
+  let carModel = null;
+  function renderCar(car) {
+    const amounts = byPeriod(metric(car, "カーAVC機器 国内出荷金額"));
+    const yoys = byPeriod(metric(car, "カーAVC機器 国内出荷金額 前年比(前年同月=100)"));
+    useAll(amounts); useAll(yoys);
+    const sales = metric(car, "国内新車販売台数(Jiji Press)")[0];
+    use(sales);
+    const y2025 = amounts.filter((r) => r.period.startsWith("2025-") && monthIn1to10(r.period));
+    const y2026 = amounts.filter((r) => r.period.startsWith("2026-") && monthIn1to10(r.period));
+    carModel = { y2025, y2026 };
+    const cap = "出典: JEITA 民生用電子機器国内出荷統計 "
+      + yearSpan(y2025) + "・" + yearSpan(y2026) + "（取得 " + retrievedOf(amounts) + "）。2025年は当時の公表値。";
+    const highlight = ["2026-08", "2026-09", "2026-10"].map((p) => {
+      const a = findPeriod(amounts, p);
+      const y = findPeriod(yoys, p);
+      if (!a || !y) return "";
+      return kv(ym(p), esc(a.value) + "億円 " + pctSpan(asChangePct(y.value, y.metric)));
+    }).join("");
+    const all = amounts.map((r) => {
+      const y = findPeriod(yoys, r.period);
+      return kv(ym(r.period), esc(r.value) + "億円 " + (y ? pctSpan(asChangePct(y.value, y.metric)) : ""));
+    }).join("");
+    const saleParts = splitAnnotated(sales.value);
+    const salePct = noteToPercent(saleParts.note);
+    const published = jijiDate(sales.source_url);
+    const saleNote = "参考: " + ym(sales.period) + "の国内新車販売は" + saleParts.main + "台で前年同月比" + salePct
+      + "（出典: 時事通信" + (published ? " " + published : "") + "、取得 " + sales.retrieved
+      + "）。世界の車載市場は公開された時系列を確認できず、パネルを置いていません。";
+    return '<section class="section" id="car"><h2>車載</h2>'
+      + card("カーAVC機器 国内出荷金額の月別比較（億円）",
+        legend([{ name: "2025年", color: "#7d8b99" }, { name: "2026年", color: COLORS[0] }], "bar") + '<div class="chart" id="chart-car"></div>'
+        + caption(cap, [{ href: y2026[y2026.length - 1].source_url, label: "2026年直近月" }]))
+      + card("2026年8〜10月", '<div class="rows">' + highlight + "</div>")
+      + card("月次の全件", '<div class="rows mini">' + all + "</div>")
+      + '<p class="note">' + esc(saleNote) + " " + linkify(sales.source_url, "時事通信") + "</p>"
+      + "</section>";
+  }
+
+  function monthIn1to10(period) {
+    const m = Number(period.slice(5, 7));
+    return m >= 1 && m <= 10;
+  }
+
+  function yearSpan(rows) {
+    if (!rows.length) return "";
+    const y = rows[0].period.slice(0, 4);
+    const a = Number(rows[0].period.slice(5, 7));
+    const b = Number(rows[rows.length - 1].period.slice(5, 7));
+    return y + "年" + a + "〜" + b + "月";
+  }
+
+  function drawCar() {
+    const labels = carModel.y2025.map((r) => monthNum(r.period) + "月");
+    const map26 = new Map(carModel.y2026.map((r) => [r.period.slice(5), parseNumber(r.value)]));
+    drawChart($("chart-car"), {
+      type: "column",
+      labels,
+      series: [
+        { name: "2025年", color: "#7d8b99", values: carModel.y2025.map((r) => parseNumber(r.value)) },
+        { name: "2026年", color: COLORS[0], values: carModel.y2025.map((r) => map26.get(r.period.slice(5)) ?? null) },
+      ],
+      kind: "int",
+      floor0: true,
+      suffix: "億円",
+      aria: "カーAVC機器の国内出荷金額、2025年と2026年",
+    });
+  }
+
+  function renderMissing() {
+    const items = [
+      ["世界の車載（電装・車載ディスプレイなど）市場", "公開された数値を確認できませんでした。"],
+      ["IDC Japan 国内PC出荷（四半期）", "公開ページから数値を取得できませんでした。"],
+      ["BCN 販売台数・メーカー別シェア", "公開はランキング順位のみです。"],
+      ["DRAM・NANDの長期の契約価格時系列", "TrendForceの履歴は有料会員向けで、四半期予測とスナップショットのみ掲載しています。"],
+      ["プリンター 2026年7-9月（JEITA）", "2026-12-06時点で未公表です。"],
+    ];
+    return '<section class="section" id="miss"><h2>データ未取得のパネル</h2>'
+      + items.map(([title, detail]) =>
+        '<div class="miss"><span class="badge">データ未取得</span><p>' + esc(title) + '</p><p class="miss-detail">' + esc(detail) + "</p></div>"
+      ).join("")
+      + "</section>";
+  }
+
+  function renderSources(data) {
+    const cards = [
+      ["市場ダッシュボード データ（Notion・全数値と出典URL）", "https://app.notion.com/p/42ec9a8661138146b27cfd618b56e5f6"],
+      ["X係 知識ログ（Notion）", "https://app.notion.com/p/42ec9a866113812c937dde40419d1e32"],
+      ["AKIBA PC Hotline! メモリ価格 相場調査", "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2158920.html"],
+      ["TrendForce DRAM Price Trends", "https://www.trendforce.com/price/dram/dram_spot"],
+      ["TrendForce NAND Flash Price Trends", "https://www.trendforce.com/price/flash/flash_spot"],
+      ["TrendForce 4Q26 メモリ価格予測", "https://www.trendforce.com/presscenter/news/20260930-13258.html"],
+      ["JEITA パーソナルコンピュータ国内出荷実績 2026年10月", "https://www.jeita.or.jp/japanese/stat/pc/2026/10.html"],
+      ["IDC 2026年第3四半期 世界PC出荷", "https://www.idc.com/resource-center/press-releases/idc-pc-tracker-3q26/"],
+      ["Gartner 2026年第3四半期 世界PC出荷", "https://www.gartner.com/en/newsroom/press-releases/2026-10-12-gartner-says-worldwide-pc-shipments-declined-22-point-4-percent-in-third-quarter-of-2026-as-component-cost-inflation-raised-asps"],
+      ["BCN＋R ノートPC月間売れ筋ランキング", "https://www.bcnretail.com/ranking/monthly/contents_type=176"],
+      ["CIPA デジタルカメラ統計", "https://www.cipa.jp/j/stats/dc.html"],
+      ["JEITA プリンター出荷統計 2026年", "https://www.jeita.or.jp/japanese/stat/printer/2026.html"],
+      ["IDC 世界ハードコピー周辺機器 2026年第2四半期", "https://www.idc.com/resource-center/press-releases/ink-tank-growth-a-bright-spot-in-q2-as-worldwide-hardcopy-peripherals-decline-overall/"],
+      ["JEITA 民生用電子機器国内出荷統計 2026年10月", "https://www.jeita.or.jp/japanese/stat/shipment/2026/10.html"],
+    ];
+    const seen = new Set();
+    const all = [];
+    data.forEach((r) => {
+      if (seen.has(r.source_url)) return;
+      seen.add(r.source_url);
+      all.push(r.source_url);
+    });
+    return '<section class="section" id="src"><h2>出典とデータ保存先</h2><div class="links">'
+      + cards.map(([title, href]) => {
+        let host = "";
+        try { host = new URL(href).host; } catch (e) { host = ""; }
+        return '<a href="' + esc(href) + '" target="_blank" rel="noopener noreferrer">' + esc(title)
+          + "<span>" + esc(host) + "</span></a>";
+      }).join("")
+      + '</div><details class="sources"><summary>data.json の出典URL（' + all.length + '件）</summary><ul>'
+      + all.map((u) => '<li><a href="' + esc(u) + '" target="_blank" rel="noopener noreferrer">' + esc(u) + "</a></li>").join("")
+      + "</ul></details></section>";
+  }
+
+  function reportCoverage(data) {
+    const missing = data.filter((r) => !used.has(r));
+    const el = $("count");
+    if (missing.length) {
+      console.error("UNRENDERED", missing.map((r) => r.section + " / " + r.metric + " / " + r.period));
+      el.innerHTML = "<strong>" + missing.length + "件が未表示です。</strong> コンソールを確認してください。";
+    } else {
+      el.innerHTML = "data.json の <strong>" + data.length + "</strong> 件を表示しています。数値の追加は data.json の編集だけです。"
+        + " Safari の共有から「ホーム画面に追加」すると、この画面が単体で開きます。";
+    }
+  }
+
+  async function main() {
+    const app = $("app");
+    try {
+      const res = await fetch("data.json", { cache: "no-cache" });
+      if (!res.ok) throw new Error("data.json を読み込めませんでした（" + res.status + "）");
+      const data = await res.json();
+      if (!Array.isArray(data)) throw new Error("data.json は配列である必要があります");
+      render(data);
+    } catch (err) {
+      console.error(err);
+      app.innerHTML = '<p class="error">' + esc(err.message || String(err)) + "</p>";
+    }
+  }
+
+  main();
+}());
