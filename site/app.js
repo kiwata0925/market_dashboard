@@ -1,5 +1,7 @@
 /* 市場ダッシュボード
-   数値は data.json だけを使う。足している計算は次の二つ。
+   数値は data.json の行だけを使う。ファイルは行の配列、または
+   { updated_at, rows } のどちらでも読める。最終更新は updated_at を日本時間で出す。
+   足している計算は次の二つ。
    - 増減率 = 公表の前年比（前年=100）− 100。符号付き（+9.6 など）はそのまま。
    - 平均単価（万円）= 出荷金額（億円）÷ 出荷台数（千台）× 10（小数第1位）。
    キャプションの CIPA 公表日と IDC の発表日一覧はパネル仕様の出典注記。 */
@@ -199,6 +201,38 @@
     const m = String(iso).match(/(\d{4})-(\d{2})-(\d{2})/);
     if (!m) return iso;
     return m[1] + "年" + Number(m[2]) + "月" + Number(m[3]) + "日";
+  }
+
+  function formatUpdatedJst(iso) {
+    if (!iso) return "";
+    if (/^\d{4}-\d{2}-\d{2}$/.test(iso)) return jpDate(iso);
+    const date = new Date(iso);
+    if (Number.isNaN(date.getTime())) return "";
+    const parts = new Intl.DateTimeFormat("ja-JP", {
+      timeZone: "Asia/Tokyo",
+      year: "numeric",
+      month: "numeric",
+      day: "numeric",
+      hour: "2-digit",
+      minute: "2-digit",
+      hourCycle: "h23",
+    }).formatToParts(date);
+    const get = (type) => {
+      const part = parts.find((item) => item.type === type);
+      return part ? part.value : "";
+    };
+    let hour = get("hour");
+    if (hour === "24") hour = "00";
+    return get("year") + "年" + Number(get("month")) + "月" + Number(get("day")) + "日 "
+      + String(Number(hour)) + ":" + get("minute");
+  }
+
+  function latestRetrieved(rows) {
+    let best = "";
+    rows.forEach((row) => {
+      if (row && typeof row.retrieved === "string" && row.retrieved > best) best = row.retrieved;
+    });
+    return best;
   }
 
   function jijiDate(url) {
@@ -464,7 +498,7 @@
     return rows.find((r) => r.period === period);
   }
 
-  function render(data) {
+  function render(data, updatedAt) {
     const memory = sec(data, 1);
     const dram = sec(data, 2);
     const nand = sec(data, 3);
@@ -479,9 +513,10 @@
 
     const retrievedAll = retrievedOf(data);
     const headerDate = retrievedAll.split("、").map(jpDate).join("、");
+    const updatedIso = updatedAt || latestRetrieved(data);
 
     const html = [
-      renderHero(headerDate),
+      renderHero(headerDate, updatedIso, formatUpdatedJst(updatedIso)),
       renderToc(),
       renderPoints(pcM, memory, nand, cam),
       renderMemory(memory, dram, nand, forecast),
@@ -504,11 +539,15 @@
     reportCoverage(data);
   }
 
-  function renderHero(headerDate) {
+  function renderHero(headerDate, updatedIso, updatedLabel) {
+    const updatedHtml = updatedLabel
+      ? '<p class="updated">最終更新: <time datetime="' + esc(updatedIso) + '">' + esc(updatedLabel) + "</time>（日本時間）</p>"
+      : "";
     return '<header class="hero"><img class="hero-mark" src="icons/apple-touch-icon.png" alt="" width="52" height="52">'
       + '<div><p class="kicker">公開データ</p><h1>市場ダッシュボード</h1></div></header>'
       + '<p class="summary">PC・カメラ・プリンター・車載・メモリ。数値は出典の表記のまま転記し、取得日は'
-      + esc(headerDate) + "（日本時間）です。</p>";
+      + esc(headerDate) + "（日本時間）です。</p>"
+      + updatedHtml;
   }
 
   function renderToc() {
@@ -1205,9 +1244,20 @@
       console.error("UNRENDERED", missing.map((r) => r.section + " / " + r.metric + " / " + r.period));
       el.innerHTML = "<strong>" + missing.length + "件が未表示です。</strong> コンソールを確認してください。";
     } else {
-      el.innerHTML = "data.json の <strong>" + data.length + "</strong> 件を表示しています。数値の追加は data.json の編集だけです。"
+      el.innerHTML = "data.json の <strong>" + data.length + "</strong> 件を表示しています。新しい数値は Notion の「市場ダッシュボード データ」に行を足すと、毎日の同期でここに載ります。"
         + " Safari の共有から「ホーム画面に追加」すると、この画面が単体で開きます。";
     }
+  }
+
+  function unpackData(payload) {
+    if (Array.isArray(payload)) return { rows: payload, updatedAt: "" };
+    if (payload && Array.isArray(payload.rows)) {
+      return {
+        rows: payload.rows,
+        updatedAt: typeof payload.updated_at === "string" ? payload.updated_at : "",
+      };
+    }
+    throw new Error("data.json は配列、または rows を持つオブジェクトである必要があります");
   }
 
   async function main() {
@@ -1215,9 +1265,9 @@
     try {
       const res = await fetch("data.json", { cache: "no-cache" });
       if (!res.ok) throw new Error("data.json を読み込めませんでした（" + res.status + "）");
-      const data = await res.json();
-      if (!Array.isArray(data)) throw new Error("data.json は配列である必要があります");
-      render(data);
+      const payload = await res.json();
+      const unpacked = unpackData(payload);
+      render(unpacked.rows, unpacked.updatedAt);
     } catch (err) {
       console.error(err);
       app.innerHTML = '<p class="error">' + esc(err.message || String(err)) + "</p>";
