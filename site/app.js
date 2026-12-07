@@ -525,6 +525,7 @@
       renderCamera(cam),
       renderPrinter(printer),
       renderCar(car),
+      renderExtra(data),
       renderMissing(),
       renderSources(data),
       '<footer class="footer" id="count"></footer>',
@@ -1184,6 +1185,32 @@
       suffix: "億円",
       aria: "カーAVC機器の国内出荷金額、2025年と2026年",
     });
+  }
+
+  function renderExtra(data) {
+    const extra = data.filter((row) => !used.has(row));
+    if (!extra.length) return "";
+    useAll(extra);
+    const groups = [];
+    extra.forEach((row) => {
+      let group = groups.find((item) => item.section === row.section);
+      if (!group) {
+        group = { section: row.section, rows: [] };
+        groups.push(group);
+      }
+      group.rows.push(row);
+    });
+    return '<section class="section" id="extra"><h2>新たに入った数値</h2>'
+      + '<p class="intro">専用のグラフがまだない行です。出典の表記のまま載せています。</p>'
+      + groups.map((group) => card(group.section.replace(/^\d+\.\s*/, ""),
+        '<div class="rows">' + group.rows.map((row) => kv(
+          row.period + " " + row.metric,
+          esc(row.value) + " " + esc(row.unit),
+          linkify(row.source_url, "出典"),
+          true
+        )).join("") + "</div>"
+      )).join("")
+      + "</section>";
   }
 
   function renderMissing() {

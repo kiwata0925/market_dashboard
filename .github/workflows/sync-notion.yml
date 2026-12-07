@@ -10,10 +10,6 @@ on:
     - cron: "30 21 * * *"
     - cron: "30 23 * * *"
   workflow_dispatch:
-  # workflow_dispatch API is not available to the setup token. This push
-  # trigger starts the one-time verification run; remove it after that run.
-  push:
-    branches: ["main"]
 
 permissions:
   contents: write
