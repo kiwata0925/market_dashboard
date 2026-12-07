@@ -72,9 +72,20 @@ h1 {
 }
 
 .summary {
-  margin: 0 0 14px;
+  margin: 0 0 4px;
   color: var(--muted);
   font-size: 14px;
+}
+
+.updated {
+  margin: 0 0 14px;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.updated time {
+  color: var(--ink);
+  font-variant-numeric: tabular-nums;
 }
 
 .toc {

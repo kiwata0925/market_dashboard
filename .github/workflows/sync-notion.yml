@@ -1,0 +1,90 @@
+# Notion の「市場ダッシュボード データ」を site/data.json に取り込む。
+# 21:30 UTC は日本時間の翌日 6:30、23:30 UTC は日本時間の翌日 8:30。
+# GITHUB_TOKEN で main に push しても pages.yml は起動しないため、
+# 差分があったときだけこのワークフローの中で Pages へ公開する。
+
+name: Sync Notion data
+
+on:
+  schedule:
+    - cron: "30 21 * * *"
+    - cron: "30 23 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    outputs:
+      changed: ${{ steps.result.outputs.changed }}
+      sha: ${{ steps.result.outputs.sha }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: true
+
+      - name: Sync, commit, and push
+        id: result
+        env:
+          NOTION_TOKEN: ${{ secrets.NOTION_TOKEN }}
+        run: |
+          set -euo pipefail
+          if [ "${GITHUB_REF}" != "refs/heads/main" ]; then
+            echo "::error::Sync Notion data は main ブランチで実行してください。Run workflow のブランチを main にしてやり直してください。"
+            exit 1
+          fi
+          if [ -z "${NOTION_TOKEN}" ]; then
+            echo "::notice title=Notion sync skipped::NOTION_TOKEN が未設定のため、Notion同期をスキップしました。Settings → Secrets and variables → Actions にシークレット NOTION_TOKEN を追加してください。"
+            echo "NOTION_TOKEN が未設定のため、Notion同期をスキップしました。"
+            echo "リポジトリの Settings → Secrets and variables → Actions に、名前 NOTION_TOKEN でインテグレーションのシークレットを追加してください。"
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          node scripts/sync-notion.mjs
+          if git diff --quiet -- site/data.json; then
+            echo "site/data.json に差分はありません。コミットとデプロイをスキップします。"
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- site/data.json
+          git commit -m "Sync market data from Notion"
+          git push origin HEAD:main
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+          echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+
+  deploy:
+    needs: sync
+    if: needs.sync.outputs.changed == 'true'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ needs.sync.outputs.sha }}
+
+      - name: Configure Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload site
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+      - name: Deploy
+        id: deployment
+        uses: actions/deploy-pages@v4

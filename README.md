@@ -11,9 +11,15 @@ iPhoneのSafariで開き、共有ボタンから「ホーム画面に追加」�
 
 ## データを更新する
 
-1. `site/data.json` を編集する。各要素は `{section, metric, period, value, unit, source_url, retrieved}` です。
+数値の追加は、Notion の「市場ダッシュボード データ」に行を足すのが本線です。毎日、日本時間の 6:30 と 8:30 に GitHub Actions が Notion から `site/data.json` へ取り込み、変わっていればサイトを公開し直します。設定手順は下の「Notion から毎日自動で更新する」です。
+
+手で直すとき:
+
+1. `site/data.json` を編集する。中身は `{ updated_at, rows }` で、`rows` の各要素は `{section, metric, period, value, unit, source_url, retrieved}` です。`updated_at` は最終更新の時刻（日本時間）です。行だけの配列でもサイトは読めます。
 2. `value` は出典の表記のまま書く。カンマや「前年比」の付け方も元のまま残す。ファイルにない数値はサイト側で補間・推計しません。
-3. `main` に push すると GitHub Actions が GitHub Pages へ公開します。ビルド手順はありません。
+3. `main` に push すると GitHub Actions が GitHub Pages へ公開します。ビルド手順はありません。次の自動同期で、Notion 側にない手修正は上書きされます。
+
+列名が Notion と違うときは `scripts/sync-notion.mjs` の先頭にある `CONFIG.properties` だけを直します。確認用のテストは `node --test scripts/sync-notion.test.mjs` です。
 
 ローカルで見るとき:
 
@@ -29,3 +35,20 @@ python3 -m http.server 8765
 GitHub の **Settings → Pages → Build and deployment → Source** を **GitHub Actions** にしてください。`main` への push でワークフロー `.github/workflows/pages.yml` が `site/` を公開します。
 
 初回は Actions の `github-pages` 環境の利用許可を求められることがあります。その画面が出たら許可してください。
+
+## Notion から毎日自動で更新する
+
+スマホのブラウザでも、パソコンでも、同じ操作です。GitHub のアプリではなく、ブラウザで開いてください。Notion もブラウザで開くと確実です。
+
+ワークフロー「Sync Notion data」が `main` にある状態で、次を一度だけ行います。シークレット（`secret_` で始まる文字列）は、チャットやメールに貼らず、GitHub のシークレット欄にだけ入れます。
+
+1. ブラウザで https://www.notion.so/profile/integrations を開く。Notion にログインしていないときは、先にログインする。
+2. 「新しいインテグレーション」または「New integration」を押す。種類は内部（Internal）のまま、名前は「市場ダッシュボード同期」などでよい。作ったら、表示されるシークレット（内部インテグレーションシークレット）をコピーする。一度しか全部を表示しない画面なら、その場でコピーする。
+3. 「市場ダッシュボード データ」のページを開く。 https://app.notion.com/p/42ec9a8661138146b27cfd618b56e5f6
+4. ページ右上の「…」（点が三つ）を押す。メニューの「コネクト」または「Connections」を開き、いま作ったインテグレーションを選んで追加する。これをしないと、同期はページを読めません。
+5. GitHub でこのリポジトリを開き、上の「Settings」を押す。左の「Secrets and variables」→「Actions」を開く。
+6. 「New repository secret」を押す。Name に `NOTION_TOKEN` と入れ（この文字そのもの）、Secret にコピーしたシークレットを貼る。「Add secret」を押す。
+7. 上の「Actions」を開き、左の一覧から「Sync Notion data」を選ぶ。「Run workflow」を押し、ブランチが `main` になっていることを確認して、もう一度「Run workflow」を押す。
+8. 実行が終わるまで待つ。緑のチェックで、ログに「差分はありません」と出ていれば接続できています。`site/data.json` が変わったときは、自動でコミットされ、サイトも更新されます。シークレットがまだ無いときは赤くならず、ログに「NOTION_TOKEN が未設定のため、Notion同期をスキップしました」と出ます。そのときは 5 と 6 をやり直してください。
+
+あとは毎日、日本時間の 6:30 と 8:30 に同じ処理が動きます。GitHub の都合で、開始が数分から数十分遅れることがあります。列の名前が合わずに失敗したときは、Actions のログに Notion 側の列名が出ます。`scripts/sync-notion.mjs` の `CONFIG.properties` の該当する配列の先頭に、その列名を足してください。
