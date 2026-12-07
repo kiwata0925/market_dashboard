@@ -2,14 +2,22 @@
 /**
  * Notion「市場ダッシュボード データ」→ site/data.json
  *
+ * ページ 42ec9a8661138146b27cfd618b56e5f6 はデータベースではない。
+ * 見出し（heading_2）のあとに、その節の表（table / table_row）が続く。
+ * 表の1行目が見出しで、列は 指標 | 期間 | 値 | 単位 | 出典URL | 取得日。
+ * 最初の見出しより前の文章と、末尾の「データ未取得」は取り込まない。
+ *
  * 使い方（リポジトリのルートで）:
  *   NOTION_TOKEN=secret node scripts/sync-notion.mjs
  *
  * トークンは環境変数 NOTION_TOKEN だけを読む。ログや引数には出さない。
- * 取得・検証に失敗したとき、件数が空のとき、現在より明らかに少ないときは
+ * 取得・検証に失敗したとき、件数が空のとき、現在の8割未満のときは
  * site/data.json を書き換えずに終了コード 1 で止まる。
  *
- * 列名が違うときは、下の CONFIG.properties だけを直す。
+ * 直す場所はこの CONFIG だけ。
+ * - columns: 表の見出しセルの名前
+ * - sections: 見出し文 → site/data.json の section
+ * - ignoreHeadings: 取り込まない見出し
  *
  * 並び: セクション番号、期間（先頭の四半期を優先）、指標名の文字順。
  * 同じ期間のなかの指標名の順は、いまの data.json と違うことがある。
@@ -21,34 +29,43 @@ import path from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 
 const ROW_FIELDS = ["section", "metric", "period", "value", "unit", "source_url", "retrieved"];
+const TABLE_FIELDS = ["metric", "period", "value", "unit", "source_url", "retrieved"];
 
 /**
- * 列の対応はここだけを見る。上にある名前が優先。
- * 完全一致のあと、空白・記号・全角半角の差を無視して照合する。
- * 実在の列名は実行ログに出るので、違うときはその名前を配列の先頭に足す。
+ * 見出しと列の対応はここだけを見る。
+ * sections のキーは Notion の heading_2 の文、値は site/data.json の section。
+ * キーが無い見出しは、先頭の番号と名前で data.json の既存 section に合わせる。
+ * 見出しの文言が変わったときは、左辺だけ直せばよい。
  */
 export const CONFIG = {
-  // ページでも、インラインデータベースの親でも、データベースそのものでもよい。
   notionRootId: "42ec9a8661138146b27cfd618b56e5f6",
   notionVersion: "2022-06-28",
   timezone: "Asia/Tokyo",
   // 新しい件数が現在のこの割合未満なら書き込まない（0.8 = 8割未満は中止）。
   minRowRatio: 0.8,
   // 現在の (section, metric, period) がこの割合未満しか残っていないときも中止。
-  // 列の取り違えで別データにすり替わるのを防ぐ。
   minExistingKeyRatio: 0.8,
-  // Notion の number 型を文字列にするときの形。
-  // "plain" は 67980 のまま。"grouped" は整数 1000 以上を 67,980 のように桁区切りする。
-  // テキスト列はそのまま写す（「67,980」「165.00」「90〜95」を崩さない）。
-  numberStyle: "plain",
-  properties: {
-    section: ["section", "セクション", "区分", "カテゴリ", "分類", "Section"],
-    metric: ["metric", "指標", "項目", "メトリック", "Metric"],
-    period: ["period", "期間", "時点", "対象期間", "Period"],
-    value: ["value", "値", "数値", "値（原文）", "Value"],
-    unit: ["unit", "単位", "Unit"],
-    source_url: ["source_url", "出典URL", "出典url", "ソースURL", "出典", "URL", "url", "Source URL", "source"],
-    retrieved: ["retrieved", "取得日", "取得日時", "取得", "Retrieved"],
+  ignoreHeadings: ["データ未取得"],
+  columns: {
+    metric: ["指標", "metric", "項目"],
+    period: ["期間", "period", "時点"],
+    value: ["値", "value", "数値"],
+    unit: ["単位", "unit"],
+    source_url: ["出典URL", "出典url", "source_url", "出典", "URL", "url"],
+    retrieved: ["取得日", "retrieved", "取得日時", "取得"],
+  },
+  sections: {
+    "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+    "2. DRAM 契約・スポット(TrendForce 公開価格表)": "2. DRAM 契約・スポット(TrendForce 公開価格表)",
+    "3. NAND Flash(TrendForce 公開価格表)": "3. NAND Flash(TrendForce 公開価格表)",
+    "4. メモリ 契約価格 前期比予測・業界売上(TrendForce)": "4. メモリ 契約価格 前期比予測・業界売上(TrendForce)",
+    "5. 国内PC出荷(JEITA 月次・2024年1月〜)": "5. 国内PC出荷(JEITA 月次・2024年1月〜)",
+    "6. 国内PC出荷 暦四半期・最新月内訳(JEITA)": "6. 国内PC出荷 暦四半期・最新月内訳(JEITA)",
+    "7. 世界PC出荷(IDC / Gartner / Omdia)": "7. 世界PC出荷(IDC / Gartner / Omdia)",
+    "8. BCNランキング(ノートPC 2026年11月)": "8. BCNランキング(ノートPC 2026年11月)",
+    "9. デジタルカメラ出荷 2026年(CIPA)": "9. デジタルカメラ出荷 2026年(CIPA)",
+    "10. プリンター(JEITA / IDC)": "10. プリンター(JEITA / IDC)",
+    "11. 車載(JEITA カーAVC機器 国内出荷金額 / 国内新車販売)": "11. 車載(JEITA カーAVC機器 国内出荷金額 / 国内新車販売)",
   },
 };
 
@@ -77,7 +94,7 @@ export function normName(name) {
 function richToString(items) {
   return (items || [])
     .map((item) => {
-      const text = item?.plain_text ?? "";
+      const text = item?.plain_text ?? item?.text?.content ?? "";
       if (!text && item?.href) return item.href;
       return text;
     })
@@ -87,110 +104,21 @@ function richToString(items) {
 
 function firstHttpUrl(items) {
   for (const item of items || []) {
-    if (item?.href && /^https?:\/\//i.test(item.href)) return item.href.trim();
-    const match = String(item?.plain_text ?? "").match(/https?:\/\/\S+/i);
+    const href = item?.href || item?.text?.link?.url;
+    if (href && /^https?:\/\//i.test(href)) return String(href).trim();
+    const match = String(item?.plain_text ?? item?.text?.content ?? "").match(/https?:\/\/\S+/i);
     if (match) return match[0].replace(/[),.;、。]+$/g, "");
   }
   return "";
 }
 
-export function formatNumber(value, style = CONFIG.numberStyle) {
-  if (value == null || !Number.isFinite(value)) return "";
-  if (style === "grouped" && Number.isInteger(value) && Math.abs(value) >= 1000) {
-    return value.toLocaleString("en-US");
+export function cellText(cell, { url = false } = {}) {
+  const items = Array.isArray(cell) ? cell : [];
+  if (url) {
+    const href = firstHttpUrl(items);
+    if (href) return href;
   }
-  return String(value);
-}
-
-export function propertyToString(prop, { url = false, numberStyle = CONFIG.numberStyle } = {}) {
-  if (!prop || !prop.type) return "";
-  switch (prop.type) {
-    case "title":
-      return url ? firstHttpUrl(prop.title) || richToString(prop.title) : richToString(prop.title);
-    case "rich_text":
-      return url ? firstHttpUrl(prop.rich_text) || richToString(prop.rich_text) : richToString(prop.rich_text);
-    case "number":
-      return formatNumber(prop.number, numberStyle);
-    case "select":
-      return prop.select?.name ?? "";
-    case "multi_select":
-      return (prop.multi_select || []).map((item) => item.name).filter(Boolean).join(", ");
-    case "status":
-      return prop.status?.name ?? "";
-    case "date":
-      return prop.date?.start ?? "";
-    case "url":
-      return String(prop.url ?? "").trim();
-    case "email":
-      return String(prop.email ?? "").trim();
-    case "phone_number":
-      return String(prop.phone_number ?? "").trim();
-    case "checkbox":
-      return prop.checkbox ? "true" : "false";
-    case "formula": {
-      const formula = prop.formula;
-      if (!formula) return "";
-      if (formula.type === "string") return String(formula.string ?? "").trim();
-      if (formula.type === "number") return formatNumber(formula.number, numberStyle);
-      if (formula.type === "boolean") return formula.boolean ? "true" : "false";
-      if (formula.type === "date") return formula.date?.start ?? "";
-      return "";
-    }
-    case "rollup": {
-      const rollup = prop.rollup;
-      if (!rollup) return "";
-      if (rollup.type === "number") return formatNumber(rollup.number, numberStyle);
-      if (rollup.type === "date") return rollup.date?.start ?? "";
-      if (rollup.type === "array") {
-        return (rollup.array || [])
-          .map((item) => propertyToString(item, { url, numberStyle }))
-          .filter(Boolean)
-          .join(", ");
-      }
-      return "";
-    }
-    case "unique_id": {
-      const unique = prop.unique_id;
-      if (!unique || unique.number == null) return "";
-      return unique.prefix ? `${unique.prefix}-${unique.number}` : String(unique.number);
-    }
-    case "created_time":
-      return prop.created_time || "";
-    case "last_edited_time":
-      return prop.last_edited_time || "";
-    case "files":
-      return (prop.files || [])
-        .map((file) => file.external?.url || file.file?.url || "")
-        .filter(Boolean)
-        .join(", ");
-    default:
-      return "";
-  }
-}
-
-export function resolvePropertyMap(properties, config = CONFIG) {
-  const names = Object.keys(properties || {});
-  const byNorm = new Map(names.map((name) => [normName(name), name]));
-  const map = {};
-  const missing = [];
-  for (const field of ROW_FIELDS) {
-    const candidates = config.properties[field] || [];
-    let found = "";
-    for (const candidate of candidates) {
-      if (Object.prototype.hasOwnProperty.call(properties, candidate)) {
-        found = candidate;
-        break;
-      }
-      const normalized = byNorm.get(normName(candidate));
-      if (normalized) {
-        found = normalized;
-        break;
-      }
-    }
-    if (!found) missing.push(field);
-    else map[field] = found;
-  }
-  return { map, missing, names };
+  return richToString(items);
 }
 
 function pad2(value) {
@@ -273,6 +201,88 @@ export function sectionRank(section) {
   return match ? Number(match[1]) : 100000;
 }
 
+export function sectionNumber(text) {
+  const match = String(text ?? "").trim().match(/^(\d+)\s*[.．、]/);
+  return match ? Number(match[1]) : null;
+}
+
+export function sectionLabel(text) {
+  return normName(String(text ?? "").replace(/^\d+\s*[.．、]\s*/, ""));
+}
+
+export function headingPlain(block) {
+  const payload = block?.heading_2 || block?.heading_1 || block?.heading_3 || {};
+  return richToString(payload.rich_text).replace(/^#+\s*/, "").trim();
+}
+
+export function isIgnoredHeading(text, config = CONFIG) {
+  const stripped = String(text ?? "").replace(/^#+\s*/, "").trim();
+  const forms = [stripped, stripped.replace(/^\d+\s*[.．、]\s*/, "")];
+  return (config.ignoreHeadings || []).some((item) => forms.some((form) => {
+    const left = normName(form);
+    const right = normName(item);
+    return left === right || (right && left.includes(right));
+  }));
+}
+
+export function resolveSection(heading, existingSections, config = CONFIG) {
+  const text = String(heading ?? "").replace(/^#+\s*/, "").trim();
+  if (!text) {
+    throw new Error("見出しの無い表があるため、site/data.json は更新しません。");
+  }
+  if (isIgnoredHeading(text, config)) return null;
+
+  const explicit = config.sections || {};
+  if (Object.prototype.hasOwnProperty.call(explicit, text) && explicit[text]) return explicit[text];
+  const explicitHit = Object.entries(explicit).find(([key]) => normName(key) === normName(text));
+  if (explicitHit && explicitHit[1]) return explicitHit[1];
+
+  const known = [...new Set((existingSections || []).filter(Boolean))];
+  const exact = known.find((section) => section === text || normName(section) === normName(text));
+  if (exact) return exact;
+
+  const number = sectionNumber(text);
+  if (number != null) {
+    const byNumber = known.filter((section) => sectionNumber(section) === number);
+    const byNumberAndName = byNumber.filter((section) => sectionLabel(section) === sectionLabel(text));
+    if (byNumberAndName.length === 1) return byNumberAndName[0];
+    if (byNumber.length === 1) return byNumber[0];
+  }
+  const byName = known.filter((section) => sectionLabel(text) && sectionLabel(section) === sectionLabel(text));
+  if (byName.length === 1) return byName[0];
+
+  throw new Error(
+    `見出し「${text}」を site/data.json の section に対応できません。`
+    + "scripts/sync-notion.mjs の CONFIG.sections に、その見出しと既存の section を足してください。"
+    + ` 既存: ${known.join("、") || "(なし)"}`,
+  );
+}
+
+export function columnIndexFromHeader(cells, config = CONFIG) {
+  const titles = (cells || []).map((cell) => cellText(cell));
+  const index = {};
+  const missing = [];
+  for (const field of TABLE_FIELDS) {
+    const candidates = (config.columns && config.columns[field]) || [];
+    const found = titles.findIndex((title) => candidates.some((candidate) => normName(title) === normName(candidate)));
+    if (found < 0) missing.push(field);
+    else index[field] = found;
+  }
+  return { index, missing, titles };
+}
+
+export function tableRowFromBlock(block, columnIndex, section) {
+  const cells = block?.table_row?.cells || [];
+  const row = { section };
+  for (const field of TABLE_FIELDS) {
+    row[field] = cellText(cells[columnIndex[field]] || [], { url: field === "source_url" }).trim();
+  }
+  row.retrieved = normalizeRetrieved(row.retrieved);
+  row.source_url = normalizeUrl(row.source_url);
+  row._edited = block?.last_edited_time || "";
+  return row;
+}
+
 export function periodSortKey(period) {
   const text = String(period);
   // 先頭の四半期を優先する。括弧内の改定日（2026年3Q(更新 2026-08-05) など）では並べない。
@@ -306,23 +316,6 @@ function isBlank(row) {
   return ROW_FIELDS.every((field) => !String(row[field] ?? "").trim());
 }
 
-export function mapPage(page, propertyMap, config = CONFIG) {
-  const props = page.properties || {};
-  const row = {};
-  for (const field of ROW_FIELDS) {
-    const name = propertyMap[field];
-    const prop = name ? props[name] : null;
-    row[field] = propertyToString(prop, {
-      url: field === "source_url",
-      numberStyle: config.numberStyle,
-    }).trim();
-  }
-  row.retrieved = normalizeRetrieved(row.retrieved);
-  row.source_url = normalizeUrl(row.source_url);
-  row._edited = page.last_edited_time || "";
-  return row;
-}
-
 export function validateRow(row) {
   const errors = [];
   for (const field of ROW_FIELDS) {
@@ -344,27 +337,41 @@ function clip(text) {
   return value.length > 80 ? `${value.slice(0, 80)}…` : value;
 }
 
-export function prepareRows(pages, propertyMap, config = CONFIG) {
-  const mapped = [];
-  let skippedEmpty = 0;
+export function rowsFromTable(rowBlocks, section, config = CONFIG) {
+  const dataRows = (rowBlocks || []).filter((block) => block.type === "table_row" && !block.archived && !block.in_trash);
+  if (dataRows.length === 0) {
+    return { rows: [], errors: [`見出し「${section}」の表に行がありません。`], skippedEmpty: 0, header: [] };
+  }
+  const mapped = columnIndexFromHeader(dataRows[0].table_row?.cells || [], config);
+  if (mapped.missing.length) {
+    return {
+      rows: [],
+      skippedEmpty: 0,
+      header: mapped.titles,
+      errors: [
+        `見出し「${section}」の表の列が足りません: ${mapped.missing.join(", ")}。`
+        + `実際の見出し行: ${mapped.titles.join(" | ") || "(なし)"}。`
+        + "CONFIG.columns を合わせてください。",
+      ],
+    };
+  }
+  const rows = [];
   const errors = [];
-  for (let index = 0; index < pages.length; index += 1) {
-    const page = pages[index];
-    if (page.archived || page.in_trash) continue;
-    const row = mapPage(page, propertyMap, config);
+  let skippedEmpty = 0;
+  dataRows.slice(1).forEach((block, index) => {
+    const row = tableRowFromBlock(block, mapped.index, section);
     if (isBlank(row)) {
       skippedEmpty += 1;
-      continue;
+      return;
     }
     const rowErrors = validateRow(row);
     if (rowErrors.length) {
-      errors.push(`行 ${index + 1}（${clip(row.section)} / ${clip(row.metric)} / ${clip(row.period)}）: ${rowErrors.join("、")}`);
-      if (errors.length >= 20) break;
+      errors.push(`「${clip(section)}」の ${index + 1} 行目（${clip(row.metric)} / ${clip(row.period)}）: ${rowErrors.join("、")}`);
     } else {
-      mapped.push(row);
+      rows.push(row);
     }
-  }
-  return { rows: mapped, skippedEmpty, errors };
+  });
+  return { rows, errors, skippedEmpty, header: mapped.titles };
 }
 
 export function dedupeRows(rows) {
@@ -422,7 +429,7 @@ export function guardIncoming(existingRows, incomingRows, config = CONFIG) {
       const percent = Math.round(config.minExistingKeyRatio * 100);
       return {
         ok: false,
-        reason: `現在の行のうち残っているのは ${Math.round(kept * 100)}% だけで、${percent}% 未満のため、site/data.json は更新しません。列の対応がずれている可能性があります。`,
+        reason: `現在の行のうち残っているのは ${Math.round(kept * 100)}% だけで、${percent}% 未満のため、site/data.json は更新しません。見出しや列の対応がずれている可能性があります。`,
       };
     }
   }
@@ -460,115 +467,85 @@ export function readDataFile(raw) {
   throw new Error("site/data.json は配列、または rows 配列を持つオブジェクトである必要があります。");
 }
 
-export function databaseTitle(database) {
-  if (!database) return "";
-  if (typeof database.title === "string") return database.title;
-  if (Array.isArray(database.title)) return richToString(database.title);
-  return "";
-}
-
 function statusHint(status) {
   if (status === 401) return "NOTION_TOKEN が無効です。インテグレーションのシークレットを確認してください。";
-  if (status === 403) return "インテグレーションが「市場ダッシュボード データ」に接続されていません。ページの … → コネクト から追加してください。";
-  if (status === 404) return "ページまたはデータベースが見つかりません。ID とコネクトを確認してください。";
+  if (status === 403) return "インテグレーションが「市場ダッシュボード データ」のページに接続されていません。ページの … → コネクト から追加してください。";
+  if (status === 404) return "ページが見つかりません。ID とコネクトを確認してください。";
   return "";
 }
 
-async function requestOrNull(request, method, pathname, body, allowStatuses) {
-  try {
-    return await request(method, pathname, body);
-  } catch (error) {
-    if (allowStatuses.includes(error.status)) return null;
-    const hint = statusHint(error.status);
-    if (hint) error.message = `${hint}（${error.message}）`;
-    throw error;
-  }
-}
-
-export async function findChildDatabases(request, blockId, depth = 0, seen = new Set()) {
+export async function listChildren(request, blockId) {
   const id = normalizeId(blockId);
-  if (depth > 6 || seen.has(id)) return [];
-  seen.add(id);
-  const found = [];
+  const blocks = [];
   let cursor = "";
   do {
     const query = new URLSearchParams({ page_size: "100" });
     if (cursor) query.set("start_cursor", cursor);
     const page = await request("GET", `/blocks/${id}/children?${query}`);
-    for (const block of page.results || []) {
-      if (block.type === "child_database") {
-        found.push({
-          id: block.id,
-          title: block.child_database?.title || "",
-          kind: "child_database",
-        });
-      } else if (block.type === "linked_database") {
-        found.push({
-          id: block.id,
-          title: block.linked_database?.title || "",
-          kind: "linked_database",
-        });
-      } else if (block.has_children && block.type !== "child_page") {
-        found.push(...await findChildDatabases(request, block.id, depth + 1, seen));
-      }
+    blocks.push(...(page.results || []));
+    if (page.has_more && !page.next_cursor) {
+      throw new Error("Notion の続きのブロックが取れませんでした。");
     }
     cursor = page.has_more ? page.next_cursor : "";
   } while (cursor);
-  return found;
+  return blocks;
 }
 
-export async function resolveDatabase(request, rootId = CONFIG.notionRootId) {
-  const override = process.env.NOTION_DATABASE_ID;
-  const id = normalizeId(override || rootId);
-  if (override) {
-    const database = await request("GET", `/databases/${id}`);
-    return { id, title: databaseTitle(database), properties: database.properties || {}, via: "NOTION_DATABASE_ID" };
-  }
-  const direct = await requestOrNull(request, "GET", `/databases/${id}`, undefined, [400, 404]);
-  if (direct && direct.object === "database") {
-    return { id, title: databaseTitle(direct), properties: direct.properties || {}, via: "database" };
-  }
-  let children = [];
+export async function readPageTables(request, rootId, existingSections, config = CONFIG) {
+  let pageBlocks;
   try {
-    children = await findChildDatabases(request, id);
+    pageBlocks = await listChildren(request, rootId);
   } catch (error) {
     const hint = statusHint(error.status);
-    throw new Error(hint || `ページのブロックを読めませんでした: ${error.message}`);
+    throw new Error(hint ? `${hint}（${error.message}）` : `ページのブロックを読めませんでした: ${error.message}`);
   }
-  const inline = children.filter((item) => item.kind === "child_database");
-  const pool = inline.length ? inline : children;
-  if (pool.length === 0) {
-    throw new Error(
-      `ID ${id} はデータベースではなく、子データベースも見つかりませんでした。ページにインテグレーションを接続しているか確認してください。`,
-    );
+  let heading = "";
+  const rows = [];
+  const errors = [];
+  let skippedEmpty = 0;
+  let ignored = 0;
+  let tables = 0;
+  for (const block of pageBlocks) {
+    if (block.archived || block.in_trash) continue;
+    if (block.type === "heading_2") {
+      heading = headingPlain(block);
+      if (isIgnoredHeading(heading, config)) ignored += 1;
+      continue;
+    }
+    if (block.type !== "table") continue;
+    tables += 1;
+    if (!heading) {
+      errors.push("最初の見出しより前に表があります。");
+      continue;
+    }
+    let section;
+    try {
+      section = resolveSection(heading, existingSections, config);
+    } catch (error) {
+      errors.push(error.message);
+      continue;
+    }
+    if (section == null) continue;
+    let rowBlocks;
+    try {
+      rowBlocks = await listChildren(request, block.id);
+    } catch (error) {
+      errors.push(`見出し「${heading}」の表を読めませんでした: ${error.message}`);
+      continue;
+    }
+    const parsed = rowsFromTable(rowBlocks, section, config);
+    if (parsed.rows.length === 0 && parsed.errors.length === 0 && (existingSections || []).includes(section)) {
+      errors.push(`見出し「${section}」の表にデータ行がありません。`);
+    }
+    errors.push(...parsed.errors);
+    skippedEmpty += parsed.skippedEmpty;
+    rows.push(...parsed.rows);
+    if (errors.length >= 20) break;
   }
-  const preferred = pool.find((item) => item.title.includes("市場ダッシュボード"))
-    || (pool.length === 1 ? pool[0] : null);
-  if (!preferred) {
-    const list = pool.map((item) => `${item.title || "(無題)"} (${item.id})`).join("、");
-    throw new Error(`子データベースが複数あります: ${list}。環境変数 NOTION_DATABASE_ID で一つに決めてください。`);
+  if (tables === 0 && errors.length === 0) {
+    errors.push("ページに表がありません。見出し（heading_2）と表（table）のページか確認してください。");
   }
-  const database = await request("GET", `/databases/${normalizeId(preferred.id)}`);
-  return {
-    id: normalizeId(preferred.id),
-    title: databaseTitle(database) || preferred.title,
-    properties: database.properties || {},
-    via: preferred.kind,
-  };
-}
-
-export async function queryAllPages(request, databaseId) {
-  const id = normalizeId(databaseId);
-  const pages = [];
-  let cursor = "";
-  do {
-    const body = { page_size: 100 };
-    if (cursor) body.start_cursor = cursor;
-    const page = await request("POST", `/databases/${id}/query`, body);
-    pages.push(...(page.results || []));
-    cursor = page.has_more ? page.next_cursor : "";
-  } while (cursor);
-  return pages;
+  return { rows, errors: errors.slice(0, 20), skippedEmpty, ignored, tables };
 }
 
 export function rowsChanged(existing, incomingPublic) {
@@ -601,35 +578,24 @@ export async function runSync({
     throw new Error("NOTION_TOKEN が未設定です。");
   }
   const notionRequest = request || ((method, pathname, body) => notionFetch(token, method, pathname, body, config));
-  const database = await resolveDatabase(notionRequest, config.notionRootId);
-  log(`データベース: ${database.title || "(無題)"} (${database.id}) [${database.via}]`);
-  const schemaNames = Object.entries(database.properties || {})
-    .map(([name, schema]) => `${name} (${schema.type || "?"})`)
-    .join("、");
-  log(`列: ${schemaNames || "(なし)"}`);
-  const resolved = resolvePropertyMap(database.properties, config);
-  if (resolved.missing.length) {
-    throw new Error(
-      `列の対応が足りません: ${resolved.missing.join(", ")}。`
-      + `scripts/sync-notion.mjs の CONFIG.properties を、実在の列名に合わせてください。`
-      + ` データベースの列: ${resolved.names.join("、") || "(なし)"}`,
-    );
+  const existingRaw = fs.readFileSync(dataPath, "utf8");
+  const existing = readDataFile(existingRaw);
+  const page = await readPageTables(
+    notionRequest,
+    config.notionRootId,
+    existing.rows.map((row) => row.section),
+    config,
+  );
+  log(`ページの表 ${page.tables} 件を読みました。無視した見出し ${page.ignored} 件。`);
+  if (page.errors.length) {
+    throw new Error(`表の検証に失敗したため、site/data.json は更新しません。\n${page.errors.join("\n")}`);
   }
-  log(ROW_FIELDS.map((field) => `${field} ← ${resolved.map[field]}`).join("、"));
-  const pages = await queryAllPages(notionRequest, database.id);
-  log(`Notion から ${pages.length} 件のページを取得しました。`);
-  const prepared = prepareRows(pages, resolved.map, config);
-  if (prepared.errors.length) {
-    throw new Error(`行の検証に失敗したため、site/data.json は更新しません。\n${prepared.errors.join("\n")}`);
-  }
-  if (prepared.skippedEmpty) log(`空の行を ${prepared.skippedEmpty} 件スキップしました。`);
-  const deduped = dedupeRows(prepared.rows);
+  if (page.skippedEmpty) log(`空の行を ${page.skippedEmpty} 件スキップしました。`);
+  const deduped = dedupeRows(page.rows);
   for (const warning of deduped.warnings.slice(0, 20)) log(warning);
   if (deduped.warnings.length > 20) log(`ほか ${deduped.warnings.length - 20} 件の重複があります。`);
   if (deduped.dropped) log(`重複 ${deduped.dropped} 件を除きました。`);
   const incoming = sortRows(deduped.rows).map(toPublicRow);
-  const existingRaw = fs.readFileSync(dataPath, "utf8");
-  const existing = readDataFile(existingRaw);
   const guard = guardIncoming(existing.rows, incoming, config);
   if (!guard.ok) throw new Error(guard.reason);
   log(`検証後 ${incoming.length} 件（現在 ${existing.rows.length} 件）。`);
