@@ -1,24 +1,15 @@
 {
-  "updated_at": "2026-12-06",
+  "updated_at": "2026-12-07T14:40:08+09:00",
   "timezone": "Asia/Tokyo",
-  "source": "export",
+  "source": "notion",
   "notion_page_id": "42ec9a8661138146b27cfd618b56e5f6",
-  "row_count": 381,
+  "row_count": 394,
   "rows": [
     {
       "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
-      "metric": "DDR5-6000 16GB×2枚組 最安値",
+      "metric": "DDR4-3200 16GB×2枚組 平均値",
       "period": "調査日終了 2026-01-10",
-      "value": "67,980",
-      "unit": "円(税込)",
-      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2077926.html",
-      "retrieved": "2026-12-06"
-    },
-    {
-      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
-      "metric": "DDR5-6000 16GB×2枚組 平均値",
-      "period": "調査日終了 2026-01-10",
-      "value": "77,603",
+      "value": "38,696",
       "unit": "円(税込)",
       "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2077926.html",
       "retrieved": "2026-12-06"
@@ -34,9 +25,9 @@
     },
     {
       "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
-      "metric": "DDR4-3200 16GB×2枚組 平均値",
+      "metric": "DDR5-6000 16GB×2枚組 平均値",
       "period": "調査日終了 2026-01-10",
-      "value": "38,696",
+      "value": "77,603",
       "unit": "円(税込)",
       "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2077926.html",
       "retrieved": "2026-12-06"
@@ -44,17 +35,17 @@
     {
       "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
       "metric": "DDR5-6000 16GB×2枚組 最安値",
-      "period": "調査日終了 2026-01-24",
-      "value": "59,980",
+      "period": "調査日終了 2026-01-10",
+      "value": "67,980",
       "unit": "円(税込)",
-      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2081690.html",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2077926.html",
       "retrieved": "2026-12-06"
     },
     {
       "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
-      "metric": "DDR5-6000 16GB×2枚組 平均値",
+      "metric": "DDR4-3200 16GB×2枚組 平均値",
       "period": "調査日終了 2026-01-24",
-      "value": "75,356",
+      "value": "38,253",
       "unit": "円(税込)",
       "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2081690.html",
       "retrieved": "2026-12-06"
@@ -70,9 +61,9 @@
     },
     {
       "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
-      "metric": "DDR4-3200 16GB×2枚組 平均値",
+      "metric": "DDR5-6000 16GB×2枚組 平均値",
       "period": "調査日終了 2026-01-24",
-      "value": "38,253",
+      "value": "75,356",
       "unit": "円(税込)",
       "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2081690.html",
       "retrieved": "2026-12-06"
@@ -80,17 +71,17 @@
     {
       "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
       "metric": "DDR5-6000 16GB×2枚組 最安値",
-      "period": "調査日終了 2026-02-07",
-      "value": "59,400",
+      "period": "調査日終了 2026-01-24",
+      "value": "59,980",
       "unit": "円(税込)",
-      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2085166.html",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2081690.html",
       "retrieved": "2026-12-06"
     },
     {
       "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
-      "metric": "DDR5-6000 16GB×2枚組 平均値",
+      "metric": "DDR4-3200 16GB×2枚組 平均値",
       "period": "調査日終了 2026-02-07",
-      "value": "67,626",
+      "value": "38,723",
       "unit": "円(税込)",
       "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2085166.html",
       "retrieved": "2026-12-06"
@@ -106,9 +97,9 @@
     },
     {
       "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
-      "metric": "DDR4-3200 16GB×2枚組 平均値",
+      "metric": "DDR5-6000 16GB×2枚組 平均値",
       "period": "調査日終了 2026-02-07",
-      "value": "38,723",
+      "value": "67,626",
       "unit": "円(税込)",
       "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2085166.html",
       "retrieved": "2026-12-06"
@@ -116,8 +107,26 @@
     {
       "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
       "metric": "DDR5-6000 16GB×2枚組 最安値",
+      "period": "調査日終了 2026-02-07",
+      "value": "59,400",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2085166.html",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR4-3200 16GB×2枚組 平均値",
       "period": "調査日終了 2026-02-21",
-      "value": "54,980",
+      "value": "37,996",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2088314.html",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR4-3200 16GB×2枚組 最安値",
+      "period": "調査日終了 2026-02-21",
+      "value": "34,320",
       "unit": "円(税込)",
       "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2088314.html",
       "retrieved": "2026-12-06"
@@ -133,9 +142,9 @@
     },
     {
       "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
-      "metric": "DDR4-3200 16GB×2枚組 最安値",
+      "metric": "DDR5-6000 16GB×2枚組 最安値",
       "period": "調査日終了 2026-02-21",
-      "value": "34,320",
+      "value": "54,980",
       "unit": "円(税込)",
       "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2088314.html",
       "retrieved": "2026-12-06"
@@ -143,26 +152,8 @@
     {
       "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
       "metric": "DDR4-3200 16GB×2枚組 平均値",
-      "period": "調査日終了 2026-02-21",
-      "value": "37,996",
-      "unit": "円(税込)",
-      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2088314.html",
-      "retrieved": "2026-12-06"
-    },
-    {
-      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
-      "metric": "DDR5-6000 16GB×2枚組 最安値",
       "period": "調査日終了 2026-03-21",
-      "value": "50,800",
-      "unit": "円(税込)",
-      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2096324.html",
-      "retrieved": "2026-12-06"
-    },
-    {
-      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
-      "metric": "DDR5-6000 16GB×2枚組 平均値",
-      "period": "調査日終了 2026-03-21",
-      "value": "61,170",
+      "value": "35,946",
       "unit": "円(税込)",
       "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2096324.html",
       "retrieved": "2026-12-06"
@@ -178,9 +169,9 @@
     },
     {
       "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
-      "metric": "DDR4-3200 16GB×2枚組 平均値",
+      "metric": "DDR5-6000 16GB×2枚組 平均値",
       "period": "調査日終了 2026-03-21",
-      "value": "35,946",
+      "value": "61,170",
       "unit": "円(税込)",
       "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2096324.html",
       "retrieved": "2026-12-06"
@@ -188,17 +179,17 @@
     {
       "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
       "metric": "DDR5-6000 16GB×2枚組 最安値",
-      "period": "調査日終了 2026-04-04",
-      "value": "49,980",
+      "period": "調査日終了 2026-03-21",
+      "value": "50,800",
       "unit": "円(税込)",
-      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2100212.html",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2096324.html",
       "retrieved": "2026-12-06"
     },
     {
       "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
-      "metric": "DDR5-6000 16GB×2枚組 平均値",
+      "metric": "DDR4-3200 16GB×2枚組 平均値",
       "period": "調査日終了 2026-04-04",
-      "value": "63,723",
+      "value": "36,430",
       "unit": "円(税込)",
       "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2100212.html",
       "retrieved": "2026-12-06"
@@ -214,9 +205,9 @@
     },
     {
       "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
-      "metric": "DDR4-3200 16GB×2枚組 平均値",
+      "metric": "DDR5-6000 16GB×2枚組 平均値",
       "period": "調査日終了 2026-04-04",
-      "value": "36,430",
+      "value": "63,723",
       "unit": "円(税込)",
       "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2100212.html",
       "retrieved": "2026-12-06"
@@ -224,17 +215,17 @@
     {
       "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
       "metric": "DDR5-6000 16GB×2枚組 最安値",
-      "period": "調査日終了 2026-04-18",
-      "value": "54,980",
+      "period": "調査日終了 2026-04-04",
+      "value": "49,980",
       "unit": "円(税込)",
-      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2103898.html",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2100212.html",
       "retrieved": "2026-12-06"
     },
     {
       "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
-      "metric": "DDR5-6000 16GB×2枚組 平均値",
+      "metric": "DDR4-3200 16GB×2枚組 平均値",
       "period": "調査日終了 2026-04-18",
-      "value": "62,593",
+      "value": "36,476",
       "unit": "円(税込)",
       "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2103898.html",
       "retrieved": "2026-12-06"
@@ -250,9 +241,9 @@
     },
     {
       "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
-      "metric": "DDR4-3200 16GB×2枚組 平均値",
+      "metric": "DDR5-6000 16GB×2枚組 平均値",
       "period": "調査日終了 2026-04-18",
-      "value": "36,476",
+      "value": "62,593",
       "unit": "円(税込)",
       "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2103898.html",
       "retrieved": "2026-12-06"
@@ -260,17 +251,17 @@
     {
       "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
       "metric": "DDR5-6000 16GB×2枚組 最安値",
-      "period": "調査日終了 2026-05-09",
+      "period": "調査日終了 2026-04-18",
       "value": "54,980",
       "unit": "円(税込)",
-      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2108462.html",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2103898.html",
       "retrieved": "2026-12-06"
     },
     {
       "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
-      "metric": "DDR5-6000 16GB×2枚組 平均値",
+      "metric": "DDR4-3200 16GB×2枚組 平均値",
       "period": "調査日終了 2026-05-09",
-      "value": "62,683",
+      "value": "30,948",
       "unit": "円(税込)",
       "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2108462.html",
       "retrieved": "2026-12-06"
@@ -286,9 +277,9 @@
     },
     {
       "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
-      "metric": "DDR4-3200 16GB×2枚組 平均値",
+      "metric": "DDR5-6000 16GB×2枚組 平均値",
       "period": "調査日終了 2026-05-09",
-      "value": "30,948",
+      "value": "62,683",
       "unit": "円(税込)",
       "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2108462.html",
       "retrieved": "2026-12-06"
@@ -296,17 +287,17 @@
     {
       "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
       "metric": "DDR5-6000 16GB×2枚組 最安値",
-      "period": "調査日終了 2026-05-23",
-      "value": "59,980",
+      "period": "調査日終了 2026-05-09",
+      "value": "54,980",
       "unit": "円(税込)",
-      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2112296.html",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2108462.html",
       "retrieved": "2026-12-06"
     },
     {
       "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
-      "metric": "DDR5-6000 16GB×2枚組 平均値",
+      "metric": "DDR4-3200 16GB×2枚組 平均値",
       "period": "調査日終了 2026-05-23",
-      "value": "65,586",
+      "value": "32,170",
       "unit": "円(税込)",
       "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2112296.html",
       "retrieved": "2026-12-06"
@@ -322,9 +313,9 @@
     },
     {
       "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
-      "metric": "DDR4-3200 16GB×2枚組 平均値",
+      "metric": "DDR5-6000 16GB×2枚組 平均値",
       "period": "調査日終了 2026-05-23",
-      "value": "32,170",
+      "value": "65,586",
       "unit": "円(税込)",
       "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2112296.html",
       "retrieved": "2026-12-06"
@@ -332,17 +323,17 @@
     {
       "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
       "metric": "DDR5-6000 16GB×2枚組 最安値",
-      "period": "調査日終了 2026-06-06",
+      "period": "調査日終了 2026-05-23",
       "value": "59,980",
       "unit": "円(税込)",
-      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2115916.html",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2112296.html",
       "retrieved": "2026-12-06"
     },
     {
       "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
-      "metric": "DDR5-6000 16GB×2枚組 平均値",
+      "metric": "DDR4-3200 16GB×2枚組 平均値",
       "period": "調査日終了 2026-06-06",
-      "value": "65,633",
+      "value": "33,976",
       "unit": "円(税込)",
       "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2115916.html",
       "retrieved": "2026-12-06"
@@ -358,9 +349,9 @@
     },
     {
       "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
-      "metric": "DDR4-3200 16GB×2枚組 平均値",
+      "metric": "DDR5-6000 16GB×2枚組 平均値",
       "period": "調査日終了 2026-06-06",
-      "value": "33,976",
+      "value": "65,633",
       "unit": "円(税込)",
       "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2115916.html",
       "retrieved": "2026-12-06"
@@ -368,17 +359,17 @@
     {
       "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
       "metric": "DDR5-6000 16GB×2枚組 最安値",
-      "period": "調査日終了 2026-06-20",
+      "period": "調査日終了 2026-06-06",
       "value": "59,980",
       "unit": "円(税込)",
-      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2119813.html",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2115916.html",
       "retrieved": "2026-12-06"
     },
     {
       "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
-      "metric": "DDR5-6000 16GB×2枚組 平均値",
+      "metric": "DDR4-3200 16GB×2枚組 平均値",
       "period": "調査日終了 2026-06-20",
-      "value": "67,300",
+      "value": "31,921",
       "unit": "円(税込)",
       "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2119813.html",
       "retrieved": "2026-12-06"
@@ -394,9 +385,9 @@
     },
     {
       "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
-      "metric": "DDR4-3200 16GB×2枚組 平均値",
+      "metric": "DDR5-6000 16GB×2枚組 平均値",
       "period": "調査日終了 2026-06-20",
-      "value": "31,921",
+      "value": "67,300",
       "unit": "円(税込)",
       "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2119813.html",
       "retrieved": "2026-12-06"
@@ -404,8 +395,26 @@
     {
       "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
       "metric": "DDR5-6000 16GB×2枚組 最安値",
-      "period": "調査日終了 2026-07-04",
+      "period": "調査日終了 2026-06-20",
       "value": "59,980",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2119813.html",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR4-3200 16GB×2枚組 平均値",
+      "period": "調査日終了 2026-07-04",
+      "value": "36,898",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2123645.html",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR4-3200 16GB×2枚組 最安値",
+      "period": "調査日終了 2026-07-04",
+      "value": "32,980",
       "unit": "円(税込)",
       "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2123645.html",
       "retrieved": "2026-12-06"
@@ -421,9 +430,9 @@
     },
     {
       "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
-      "metric": "DDR4-3200 16GB×2枚組 最安値",
+      "metric": "DDR5-6000 16GB×2枚組 最安値",
       "period": "調査日終了 2026-07-04",
-      "value": "32,980",
+      "value": "59,980",
       "unit": "円(税込)",
       "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2123645.html",
       "retrieved": "2026-12-06"
@@ -431,17 +440,17 @@
     {
       "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
       "metric": "DDR4-3200 16GB×2枚組 平均値",
-      "period": "調査日終了 2026-07-04",
-      "value": "36,898",
+      "period": "調査日終了 2026-07-18",
+      "value": "35,065",
       "unit": "円(税込)",
-      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2123645.html",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2127087.html",
       "retrieved": "2026-12-06"
     },
     {
       "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
-      "metric": "DDR5-6000 16GB×2枚組 最安値",
+      "metric": "DDR4-3200 16GB×2枚組 最安値",
       "period": "調査日終了 2026-07-18",
-      "value": "49,980",
+      "value": "29,980",
       "unit": "円(税込)",
       "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2127087.html",
       "retrieved": "2026-12-06"
@@ -457,9 +466,9 @@
     },
     {
       "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
-      "metric": "DDR4-3200 16GB×2枚組 最安値",
+      "metric": "DDR5-6000 16GB×2枚組 最安値",
       "period": "調査日終了 2026-07-18",
-      "value": "29,980",
+      "value": "49,980",
       "unit": "円(税込)",
       "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2127087.html",
       "retrieved": "2026-12-06"
@@ -467,26 +476,8 @@
     {
       "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
       "metric": "DDR4-3200 16GB×2枚組 平均値",
-      "period": "調査日終了 2026-07-18",
-      "value": "35,065",
-      "unit": "円(税込)",
-      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2127087.html",
-      "retrieved": "2026-12-06"
-    },
-    {
-      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
-      "metric": "DDR5-6000 16GB×2枚組 最安値",
       "period": "調査日終了 2026-08-01",
-      "value": "60,980",
-      "unit": "円(税込)",
-      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2130945.html",
-      "retrieved": "2026-12-06"
-    },
-    {
-      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
-      "metric": "DDR5-6000 16GB×2枚組 平均値",
-      "period": "調査日終了 2026-08-01",
-      "value": "67,070",
+      "value": "35,146",
       "unit": "円(税込)",
       "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2130945.html",
       "retrieved": "2026-12-06"
@@ -502,9 +493,9 @@
     },
     {
       "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
-      "metric": "DDR4-3200 16GB×2枚組 平均値",
+      "metric": "DDR5-6000 16GB×2枚組 平均値",
       "period": "調査日終了 2026-08-01",
-      "value": "35,146",
+      "value": "67,070",
       "unit": "円(税込)",
       "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2130945.html",
       "retrieved": "2026-12-06"
@@ -512,17 +503,17 @@
     {
       "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
       "metric": "DDR5-6000 16GB×2枚組 最安値",
-      "period": "調査日終了 2026-08-22",
-      "value": "59,980",
+      "period": "調査日終了 2026-08-01",
+      "value": "60,980",
       "unit": "円(税込)",
-      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2135576.html",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2130945.html",
       "retrieved": "2026-12-06"
     },
     {
       "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
-      "metric": "DDR5-6000 16GB×2枚組 平均値",
+      "metric": "DDR4-3200 16GB×2枚組 平均値",
       "period": "調査日終了 2026-08-22",
-      "value": "66,950",
+      "value": "33,643",
       "unit": "円(税込)",
       "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2135576.html",
       "retrieved": "2026-12-06"
@@ -538,9 +529,9 @@
     },
     {
       "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
-      "metric": "DDR4-3200 16GB×2枚組 平均値",
+      "metric": "DDR5-6000 16GB×2枚組 平均値",
       "period": "調査日終了 2026-08-22",
-      "value": "33,643",
+      "value": "66,950",
       "unit": "円(税込)",
       "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2135576.html",
       "retrieved": "2026-12-06"
@@ -548,17 +539,17 @@
     {
       "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
       "metric": "DDR5-6000 16GB×2枚組 最安値",
-      "period": "調査日終了 2026-09-05",
-      "value": "61,480",
+      "period": "調査日終了 2026-08-22",
+      "value": "59,980",
       "unit": "円(税込)",
-      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2139683.html",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2135576.html",
       "retrieved": "2026-12-06"
     },
     {
       "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
-      "metric": "DDR5-6000 16GB×2枚組 平均値",
+      "metric": "DDR4-3200 16GB×2枚組 平均値",
       "period": "調査日終了 2026-09-05",
-      "value": "69,200",
+      "value": "33,806",
       "unit": "円(税込)",
       "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2139683.html",
       "retrieved": "2026-12-06"
@@ -574,9 +565,9 @@
     },
     {
       "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
-      "metric": "DDR4-3200 16GB×2枚組 平均値",
+      "metric": "DDR5-6000 16GB×2枚組 平均値",
       "period": "調査日終了 2026-09-05",
-      "value": "33,806",
+      "value": "69,200",
       "unit": "円(税込)",
       "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2139683.html",
       "retrieved": "2026-12-06"
@@ -584,8 +575,26 @@
     {
       "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
       "metric": "DDR5-6000 16GB×2枚組 最安値",
+      "period": "調査日終了 2026-09-05",
+      "value": "61,480",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2139683.html",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR4-3200 16GB×2枚組 平均値",
       "period": "調査日終了 2026-09-19",
-      "value": "52,990",
+      "value": "33,673",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2142665.html",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR4-3200 16GB×2枚組 最安値",
+      "period": "調査日終了 2026-09-19",
+      "value": "29,980",
       "unit": "円(税込)",
       "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2142665.html",
       "retrieved": "2026-12-06"
@@ -601,9 +610,9 @@
     },
     {
       "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
-      "metric": "DDR4-3200 16GB×2枚組 最安値",
+      "metric": "DDR5-6000 16GB×2枚組 最安値",
       "period": "調査日終了 2026-09-19",
-      "value": "29,980",
+      "value": "52,990",
       "unit": "円(税込)",
       "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2142665.html",
       "retrieved": "2026-12-06"
@@ -611,17 +620,17 @@
     {
       "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
       "metric": "DDR4-3200 16GB×2枚組 平均値",
-      "period": "調査日終了 2026-09-19",
-      "value": "33,673",
+      "period": "調査日終了 2026-10-10",
+      "value": "33,036",
       "unit": "円(税込)",
-      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2142665.html",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2148207.html",
       "retrieved": "2026-12-06"
     },
     {
       "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
-      "metric": "DDR5-6000 16GB×2枚組 最安値",
+      "metric": "DDR4-3200 16GB×2枚組 最安値",
       "period": "調査日終了 2026-10-10",
-      "value": "68,970",
+      "value": "29,980",
       "unit": "円(税込)",
       "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2148207.html",
       "retrieved": "2026-12-06"
@@ -637,9 +646,9 @@
     },
     {
       "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
-      "metric": "DDR4-3200 16GB×2枚組 最安値",
+      "metric": "DDR5-6000 16GB×2枚組 最安値",
       "period": "調査日終了 2026-10-10",
-      "value": "29,980",
+      "value": "68,970",
       "unit": "円(税込)",
       "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2148207.html",
       "retrieved": "2026-12-06"
@@ -647,26 +656,8 @@
     {
       "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
       "metric": "DDR4-3200 16GB×2枚組 平均値",
-      "period": "調査日終了 2026-10-10",
-      "value": "33,036",
-      "unit": "円(税込)",
-      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2148207.html",
-      "retrieved": "2026-12-06"
-    },
-    {
-      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
-      "metric": "DDR5-6000 16GB×2枚組 最安値",
       "period": "調査日終了 2026-10-24",
-      "value": "72,980",
-      "unit": "円(税込)",
-      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2152070.html",
-      "retrieved": "2026-12-06"
-    },
-    {
-      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
-      "metric": "DDR5-6000 16GB×2枚組 平均値",
-      "period": "調査日終了 2026-10-24",
-      "value": "75,621",
+      "value": "33,820",
       "unit": "円(税込)",
       "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2152070.html",
       "retrieved": "2026-12-06"
@@ -682,9 +673,9 @@
     },
     {
       "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
-      "metric": "DDR4-3200 16GB×2枚組 平均値",
+      "metric": "DDR5-6000 16GB×2枚組 平均値",
       "period": "調査日終了 2026-10-24",
-      "value": "33,820",
+      "value": "75,621",
       "unit": "円(税込)",
       "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2152070.html",
       "retrieved": "2026-12-06"
@@ -692,8 +683,26 @@
     {
       "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
       "metric": "DDR5-6000 16GB×2枚組 最安値",
+      "period": "調査日終了 2026-10-24",
+      "value": "72,980",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2152070.html",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR4-3200 16GB×2枚組 平均値",
       "period": "調査日終了 2026-11-07",
-      "value": "72,979",
+      "value": "32,986",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2155702.html",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR4-3200 16GB×2枚組 最安値",
+      "period": "調査日終了 2026-11-07",
+      "value": "29,990",
       "unit": "円(税込)",
       "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2155702.html",
       "retrieved": "2026-12-06"
@@ -709,9 +718,9 @@
     },
     {
       "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
-      "metric": "DDR4-3200 16GB×2枚組 最安値",
+      "metric": "DDR5-6000 16GB×2枚組 最安値",
       "period": "調査日終了 2026-11-07",
-      "value": "29,990",
+      "value": "72,979",
       "unit": "円(税込)",
       "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2155702.html",
       "retrieved": "2026-12-06"
@@ -719,17 +728,17 @@
     {
       "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
       "metric": "DDR4-3200 16GB×2枚組 平均値",
-      "period": "調査日終了 2026-11-07",
-      "value": "32,986",
+      "period": "調査日終了 2026-11-21",
+      "value": "33,491",
       "unit": "円(税込)",
-      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2155702.html",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2158920.html",
       "retrieved": "2026-12-06"
     },
     {
       "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
-      "metric": "DDR5-6000 16GB×2枚組 最安値",
+      "metric": "DDR4-3200 16GB×2枚組 最安値",
       "period": "調査日終了 2026-11-21",
-      "value": "72,980",
+      "value": "29,990",
       "unit": "円(税込)",
       "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2158920.html",
       "retrieved": "2026-12-06"
@@ -745,28 +754,19 @@
     },
     {
       "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
-      "metric": "DDR4-3200 16GB×2枚組 最安値",
+      "metric": "DDR5-6000 16GB×2枚組 最安値",
       "period": "調査日終了 2026-11-21",
-      "value": "29,990",
-      "unit": "円(税込)",
-      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2158920.html",
-      "retrieved": "2026-12-06"
-    },
-    {
-      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
-      "metric": "DDR4-3200 16GB×2枚組 平均値",
-      "period": "調査日終了 2026-11-21",
-      "value": "33,491",
+      "value": "72,980",
       "unit": "円(税込)",
       "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2158920.html",
       "retrieved": "2026-12-06"
     },
     {
       "section": "2. DRAM 契約・スポット(TrendForce 公開価格表)",
-      "metric": "DDR5 16Gb(2Gx8) 4800/5600 スポット平均",
+      "metric": "DDR3 4Gb 512Mx8 1600/1866 スポット平均",
       "period": "2026-12-04 18:10(GMT+8)",
-      "value": "57.833",
-      "unit": "USD(前セッション比 -0.80%)",
+      "value": "13.765",
+      "unit": "USD(前セッション比 0.00%)",
       "source_url": "https://www.trendforce.com/price/dram/dram_spot",
       "retrieved": "2026-12-06"
     },
@@ -790,19 +790,10 @@
     },
     {
       "section": "2. DRAM 契約・スポット(TrendForce 公開価格表)",
-      "metric": "DDR3 4Gb 512Mx8 1600/1866 スポット平均",
+      "metric": "DDR5 16Gb(2Gx8) 4800/5600 スポット平均",
       "period": "2026-12-04 18:10(GMT+8)",
-      "value": "13.765",
-      "unit": "USD(前セッション比 0.00%)",
-      "source_url": "https://www.trendforce.com/price/dram/dram_spot",
-      "retrieved": "2026-12-06"
-    },
-    {
-      "section": "2. DRAM 契約・スポット(TrendForce 公開価格表)",
-      "metric": "DDR5 8GB SO-DIMM 契約価格 平均",
-      "period": "2026年10月後半",
-      "value": "165.00",
-      "unit": "USD(前回比 +24.06%)",
+      "value": "57.833",
+      "unit": "USD(前セッション比 -0.80%)",
       "source_url": "https://www.trendforce.com/price/dram/dram_spot",
       "retrieved": "2026-12-06"
     },
@@ -817,19 +808,19 @@
     },
     {
       "section": "2. DRAM 契約・スポット(TrendForce 公開価格表)",
-      "metric": "DDR4 8GB SO-DIMM 契約価格 平均",
+      "metric": "DDR4 16Gb 2Gx8 契約価格 平均",
       "period": "2026年10月後半",
-      "value": "170.00",
-      "unit": "USD(前回比 +14.87%)",
+      "value": "54.00",
+      "unit": "USD(前回比 +3.85%)",
       "source_url": "https://www.trendforce.com/price/dram/dram_spot",
       "retrieved": "2026-12-06"
     },
     {
       "section": "2. DRAM 契約・スポット(TrendForce 公開価格表)",
-      "metric": "DDR4 16Gb 2Gx8 契約価格 平均",
+      "metric": "DDR4 8GB SO-DIMM 契約価格 平均",
       "period": "2026年10月後半",
-      "value": "54.00",
-      "unit": "USD(前回比 +3.85%)",
+      "value": "170.00",
+      "unit": "USD(前回比 +14.87%)",
       "source_url": "https://www.trendforce.com/price/dram/dram_spot",
       "retrieved": "2026-12-06"
     },
@@ -843,30 +834,12 @@
       "retrieved": "2026-12-06"
     },
     {
-      "section": "3. NAND Flash(TrendForce 公開価格表)",
-      "metric": "512Gb TLC ウエハースポット 平均",
-      "period": "2026-11-23 14:40(GMT+8)",
-      "value": "13.786",
-      "unit": "USD(前セッション比 -3.18%)",
-      "source_url": "https://www.trendforce.com/price/flash/flash_spot",
-      "retrieved": "2026-12-06"
-    },
-    {
-      "section": "3. NAND Flash(TrendForce 公開価格表)",
-      "metric": "256Gb TLC ウエハースポット 平均",
-      "period": "2026-11-23 14:40(GMT+8)",
-      "value": "18.142",
-      "unit": "USD(前セッション比 0.00%)",
-      "source_url": "https://www.trendforce.com/price/flash/flash_spot",
-      "retrieved": "2026-12-06"
-    },
-    {
-      "section": "3. NAND Flash(TrendForce 公開価格表)",
-      "metric": "MLC 64Gb 8GBx8 スポット平均",
-      "period": "2026-11-23 14:40(GMT+8)",
-      "value": "44.713",
-      "unit": "USD(前セッション比 +0.30%)",
-      "source_url": "https://www.trendforce.com/price/flash/flash_spot",
+      "section": "2. DRAM 契約・スポット(TrendForce 公開価格表)",
+      "metric": "DDR5 8GB SO-DIMM 契約価格 平均",
+      "period": "2026年10月後半",
+      "value": "165.00",
+      "unit": "USD(前回比 +24.06%)",
+      "source_url": "https://www.trendforce.com/price/dram/dram_spot",
       "retrieved": "2026-12-06"
     },
     {
@@ -880,18 +853,18 @@
     },
     {
       "section": "3. NAND Flash(TrendForce 公開価格表)",
-      "metric": "PC-Client OEM SSD 512GB TLC PCIe Value 契約価格 平均",
+      "metric": "PC-Client OEM SSD 256GB TLC PCIe Value 契約価格 平均",
       "period": "2026年3Q(更新 2026-08-05)",
-      "value": "201.13",
+      "value": "128.38",
       "unit": "USD",
       "source_url": "https://www.trendforce.com/price/flash/flash_spot",
       "retrieved": "2026-12-06"
     },
     {
       "section": "3. NAND Flash(TrendForce 公開価格表)",
-      "metric": "PC-Client OEM SSD 256GB TLC PCIe Value 契約価格 平均",
+      "metric": "PC-Client OEM SSD 512GB TLC PCIe Value 契約価格 平均",
       "period": "2026年3Q(更新 2026-08-05)",
-      "value": "128.38",
+      "value": "201.13",
       "unit": "USD",
       "source_url": "https://www.trendforce.com/price/flash/flash_spot",
       "retrieved": "2026-12-06"
@@ -915,39 +888,30 @@
       "retrieved": "2026-12-06"
     },
     {
-      "section": "4. メモリ 契約価格 前期比予測・業界売上(TrendForce)",
-      "metric": "従来型DRAM契約価格 前期比 予測",
-      "period": "2026-1Q(2026-02-02改定。1/5時点は55-60%)",
-      "value": "90〜95",
-      "unit": "%",
-      "source_url": "https://www.trendforce.com/presscenter/news/20260202-12911.html",
+      "section": "3. NAND Flash(TrendForce 公開価格表)",
+      "metric": "256Gb TLC ウエハースポット 平均",
+      "period": "2026-11-23 14:40(GMT+8)",
+      "value": "18.142",
+      "unit": "USD(前セッション比 0.00%)",
+      "source_url": "https://www.trendforce.com/price/flash/flash_spot",
       "retrieved": "2026-12-06"
     },
     {
-      "section": "4. メモリ 契約価格 前期比予測・業界売上(TrendForce)",
-      "metric": "従来型DRAM契約価格 前期比 予測",
-      "period": "2026-2Q(2026-03-31)",
-      "value": "58〜63",
-      "unit": "%",
-      "source_url": "https://www.emsnow.com/ai-server-demand-to-drive-memory-contract-price-increases-in-2q26-as-csps-secure-supply-via-long-term-agreements/",
+      "section": "3. NAND Flash(TrendForce 公開価格表)",
+      "metric": "512Gb TLC ウエハースポット 平均",
+      "period": "2026-11-23 14:40(GMT+8)",
+      "value": "13.786",
+      "unit": "USD(前セッション比 -3.18%)",
+      "source_url": "https://www.trendforce.com/price/flash/flash_spot",
       "retrieved": "2026-12-06"
     },
     {
-      "section": "4. メモリ 契約価格 前期比予測・業界売上(TrendForce)",
-      "metric": "従来型DRAM契約価格 前期比 予測",
-      "period": "2026-3Q(2026-07-03)",
-      "value": "13〜18",
-      "unit": "%",
-      "source_url": "https://dramexchange.com/WeeklyResearch/PrinterFriendly/2/12756.html",
-      "retrieved": "2026-12-06"
-    },
-    {
-      "section": "4. メモリ 契約価格 前期比予測・業界売上(TrendForce)",
-      "metric": "従来型DRAM契約価格 前期比 予測",
-      "period": "2026-4Q(2026-09-30)",
-      "value": "10〜15",
-      "unit": "%",
-      "source_url": "https://www.trendforce.com/presscenter/news/20260930-13258.html",
+      "section": "3. NAND Flash(TrendForce 公開価格表)",
+      "metric": "MLC 64Gb 8GBx8 スポット平均",
+      "period": "2026-11-23 14:40(GMT+8)",
+      "value": "44.713",
+      "unit": "USD(前セッション比 +0.30%)",
+      "source_url": "https://www.trendforce.com/price/flash/flash_spot",
       "retrieved": "2026-12-06"
     },
     {
@@ -961,6 +925,24 @@
     },
     {
       "section": "4. メモリ 契約価格 前期比予測・業界売上(TrendForce)",
+      "metric": "従来型DRAM契約価格 前期比 予測",
+      "period": "2026-1Q(2026-02-02改定。1/5時点は55-60%)",
+      "value": "90〜95",
+      "unit": "%",
+      "source_url": "https://www.trendforce.com/presscenter/news/20260202-12911.html",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "section": "4. メモリ 契約価格 前期比予測・業界売上(TrendForce)",
+      "metric": "世界DRAM業界売上 前期比",
+      "period": "2026-2Q",
+      "value": "+59.5(154.73十億米ドル)",
+      "unit": "% / 十億USD(記載のまま)",
+      "source_url": "https://www.trendforce.com/presscenter/news/20260907-13219.html",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "section": "4. メモリ 契約価格 前期比予測・業界売上(TrendForce)",
       "metric": "NAND Flash契約価格 前期比 予測",
       "period": "2026-2Q(2026-03-31)",
       "value": "70〜75",
@@ -970,9 +952,36 @@
     },
     {
       "section": "4. メモリ 契約価格 前期比予測・業界売上(TrendForce)",
+      "metric": "従来型DRAM契約価格 前期比 予測",
+      "period": "2026-2Q(2026-03-31)",
+      "value": "58〜63",
+      "unit": "%",
+      "source_url": "https://www.emsnow.com/ai-server-demand-to-drive-memory-contract-price-increases-in-2q26-as-csps-secure-supply-via-long-term-agreements/",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "section": "4. メモリ 契約価格 前期比予測・業界売上(TrendForce)",
+      "metric": "世界DRAM業界売上 前期比",
+      "period": "2026-3Q",
+      "value": "+24.5(192.6十億米ドル超)",
+      "unit": "% / 十億USD(記載のまま)",
+      "source_url": "https://www.trendforce.com/presscenter/news/20261201-13333.html",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "section": "4. メモリ 契約価格 前期比予測・業界売上(TrendForce)",
       "metric": "NAND Flash契約価格 前期比 予測",
       "period": "2026-3Q(2026-07-03)",
       "value": "10〜15",
+      "unit": "%",
+      "source_url": "https://dramexchange.com/WeeklyResearch/PrinterFriendly/2/12756.html",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "section": "4. メモリ 契約価格 前期比予測・業界売上(TrendForce)",
+      "metric": "従来型DRAM契約価格 前期比 予測",
+      "period": "2026-3Q(2026-07-03)",
+      "value": "13〜18",
       "unit": "%",
       "source_url": "https://dramexchange.com/WeeklyResearch/PrinterFriendly/2/12756.html",
       "retrieved": "2026-12-06"
@@ -988,20 +997,11 @@
     },
     {
       "section": "4. メモリ 契約価格 前期比予測・業界売上(TrendForce)",
-      "metric": "世界DRAM業界売上 前期比",
-      "period": "2026-2Q",
-      "value": "+59.5(154.73十億米ドル)",
-      "unit": "% / 十億USD(記載のまま)",
-      "source_url": "https://www.trendforce.com/presscenter/news/20260907-13219.html",
-      "retrieved": "2026-12-06"
-    },
-    {
-      "section": "4. メモリ 契約価格 前期比予測・業界売上(TrendForce)",
-      "metric": "世界DRAM業界売上 前期比",
-      "period": "2026-3Q",
-      "value": "+24.5(192.6十億米ドル超)",
-      "unit": "% / 十億USD(記載のまま)",
-      "source_url": "https://www.trendforce.com/presscenter/news/20261201-13333.html",
+      "metric": "従来型DRAM契約価格 前期比 予測",
+      "period": "2026-4Q(2026-09-30)",
+      "value": "10〜15",
+      "unit": "%",
+      "source_url": "https://www.trendforce.com/presscenter/news/20260930-13258.html",
       "retrieved": "2026-12-06"
     },
     {
@@ -2230,19 +2230,19 @@
     },
     {
       "section": "6. 国内PC出荷 暦四半期・最新月内訳(JEITA)",
-      "metric": "国内PC出荷台数(JEITA 暦四半期)",
+      "metric": "国内PC出荷台数 前年比(前年同期=100)",
       "period": "2025-4Q(10-12月)",
-      "value": "2,625",
-      "unit": "千台",
+      "value": "118.8",
+      "unit": "%",
       "source_url": "https://www.jeita.or.jp/japanese/stat/pc/2025/12.html",
       "retrieved": "2026-12-06"
     },
     {
       "section": "6. 国内PC出荷 暦四半期・最新月内訳(JEITA)",
-      "metric": "国内PC出荷台数 前年比(前年同期=100)",
+      "metric": "国内PC出荷台数(JEITA 暦四半期)",
       "period": "2025-4Q(10-12月)",
-      "value": "118.8",
-      "unit": "%",
+      "value": "2,625",
+      "unit": "千台",
       "source_url": "https://www.jeita.or.jp/japanese/stat/pc/2025/12.html",
       "retrieved": "2026-12-06"
     },
@@ -2266,19 +2266,19 @@
     },
     {
       "section": "6. 国内PC出荷 暦四半期・最新月内訳(JEITA)",
-      "metric": "国内PC出荷台数(JEITA 暦四半期)",
+      "metric": "国内PC出荷台数 前年比(前年同期=100)",
       "period": "2026-1Q(1-3月)",
-      "value": "2,572",
-      "unit": "千台",
+      "value": "98.5",
+      "unit": "%",
       "source_url": "https://www.jeita.or.jp/japanese/stat/pc/2026/03.html",
       "retrieved": "2026-12-06"
     },
     {
       "section": "6. 国内PC出荷 暦四半期・最新月内訳(JEITA)",
-      "metric": "国内PC出荷台数 前年比(前年同期=100)",
+      "metric": "国内PC出荷台数(JEITA 暦四半期)",
       "period": "2026-1Q(1-3月)",
-      "value": "98.5",
-      "unit": "%",
+      "value": "2,572",
+      "unit": "千台",
       "source_url": "https://www.jeita.or.jp/japanese/stat/pc/2026/03.html",
       "retrieved": "2026-12-06"
     },
@@ -2302,19 +2302,19 @@
     },
     {
       "section": "6. 国内PC出荷 暦四半期・最新月内訳(JEITA)",
-      "metric": "国内PC出荷台数(JEITA 暦四半期)",
+      "metric": "国内PC出荷台数 前年比(前年同期=100)",
       "period": "2026-2Q(4-6月)",
-      "value": "2,023",
-      "unit": "千台",
+      "value": "76.9",
+      "unit": "%",
       "source_url": "https://www.jeita.or.jp/japanese/stat/pc/2026/09.html",
       "retrieved": "2026-12-06"
     },
     {
       "section": "6. 国内PC出荷 暦四半期・最新月内訳(JEITA)",
-      "metric": "国内PC出荷台数 前年比(前年同期=100)",
+      "metric": "国内PC出荷台数(JEITA 暦四半期)",
       "period": "2026-2Q(4-6月)",
-      "value": "76.9",
-      "unit": "%",
+      "value": "2,023",
+      "unit": "千台",
       "source_url": "https://www.jeita.or.jp/japanese/stat/pc/2026/09.html",
       "retrieved": "2026-12-06"
     },
@@ -2338,19 +2338,19 @@
     },
     {
       "section": "6. 国内PC出荷 暦四半期・最新月内訳(JEITA)",
-      "metric": "国内PC出荷台数(JEITA 暦四半期)",
+      "metric": "国内PC出荷台数 前年比(前年同期=100)",
       "period": "2026-3Q(7-9月)",
-      "value": "1,775",
-      "unit": "千台",
+      "value": "57.5",
+      "unit": "%",
       "source_url": "https://www.jeita.or.jp/japanese/stat/pc/2026/09.html",
       "retrieved": "2026-12-06"
     },
     {
       "section": "6. 国内PC出荷 暦四半期・最新月内訳(JEITA)",
-      "metric": "国内PC出荷台数 前年比(前年同期=100)",
+      "metric": "国内PC出荷台数(JEITA 暦四半期)",
       "period": "2026-3Q(7-9月)",
-      "value": "57.5",
-      "unit": "%",
+      "value": "1,775",
+      "unit": "千台",
       "source_url": "https://www.jeita.or.jp/japanese/stat/pc/2026/09.html",
       "retrieved": "2026-12-06"
     },
@@ -2392,15 +2392,6 @@
     },
     {
       "section": "7. 世界PC出荷(IDC / Gartner / Omdia)",
-      "metric": "世界PC出荷台数(IDC)",
-      "period": "2025-4Q",
-      "value": "76.4",
-      "unit": "百万台",
-      "source_url": "https://www.idc.com/?p=107385",
-      "retrieved": "2026-12-06"
-    },
-    {
-      "section": "7. 世界PC出荷(IDC / Gartner / Omdia)",
       "metric": "世界PC出荷台数 前年同期比(IDC)",
       "period": "2025-4Q",
       "value": "+9.6",
@@ -2411,10 +2402,10 @@
     {
       "section": "7. 世界PC出荷(IDC / Gartner / Omdia)",
       "metric": "世界PC出荷台数(IDC)",
-      "period": "2026-1Q",
-      "value": "65.6",
+      "period": "2025-4Q",
+      "value": "76.4",
       "unit": "百万台",
-      "source_url": "https://www.idc.com/resource-center/press-releases/1q26-pc-top5/",
+      "source_url": "https://www.idc.com/?p=107385",
       "retrieved": "2026-12-06"
     },
     {
@@ -2428,11 +2419,11 @@
     },
     {
       "section": "7. 世界PC出荷(IDC / Gartner / Omdia)",
-      "metric": "世界PC出荷台数(IDC(速報 7/8は -4.9。10/8に -3.8へ改定))",
-      "period": "2026-2Q",
-      "value": "68.2",
+      "metric": "世界PC出荷台数(IDC)",
+      "period": "2026-1Q",
+      "value": "65.6",
       "unit": "百万台",
-      "source_url": "https://www.idc.com/?p=117261",
+      "source_url": "https://www.idc.com/resource-center/press-releases/1q26-pc-top5/",
       "retrieved": "2026-12-06"
     },
     {
@@ -2446,29 +2437,11 @@
     },
     {
       "section": "7. 世界PC出荷(IDC / Gartner / Omdia)",
-      "metric": "世界PC出荷台数(IDC)",
-      "period": "2026-3Q",
-      "value": "62.7",
+      "metric": "世界PC出荷台数(IDC(速報 7/8は -4.9。10/8に -3.8へ改定))",
+      "period": "2026-2Q",
+      "value": "68.2",
       "unit": "百万台",
-      "source_url": "https://www.idc.com/resource-center/press-releases/idc-pc-tracker-3q26/",
-      "retrieved": "2026-12-06"
-    },
-    {
-      "section": "7. 世界PC出荷(IDC / Gartner / Omdia)",
-      "metric": "世界PC出荷台数 前年同期比(IDC)",
-      "period": "2026-3Q",
-      "value": "-20.1",
-      "unit": "%",
-      "source_url": "https://www.idc.com/resource-center/press-releases/idc-pc-tracker-3q26/",
-      "retrieved": "2026-12-06"
-    },
-    {
-      "section": "7. 世界PC出荷(IDC / Gartner / Omdia)",
-      "metric": "世界PC出荷台数(Gartner)",
-      "period": "2026-3Q",
-      "value": "55.4",
-      "unit": "百万台",
-      "source_url": "https://www.gartner.com/en/newsroom/press-releases/2026-10-12-gartner-says-worldwide-pc-shipments-declined-22-point-4-percent-in-third-quarter-of-2026-as-component-cost-inflation-raised-asps",
+      "source_url": "https://www.idc.com/?p=117261",
       "retrieved": "2026-12-06"
     },
     {
@@ -2482,11 +2455,11 @@
     },
     {
       "section": "7. 世界PC出荷(IDC / Gartner / Omdia)",
-      "metric": "世界PC出荷台数(Omdia)",
+      "metric": "世界PC出荷台数 前年同期比(IDC)",
       "period": "2026-3Q",
-      "value": "58.1",
-      "unit": "百万台",
-      "source_url": "https://arstechnica.com/information-technology/2026/10/pc-shipments-fall-20-1-percent-in-sharpest-decline-since-q1-2023/",
+      "value": "-20.1",
+      "unit": "%",
+      "source_url": "https://www.idc.com/resource-center/press-releases/idc-pc-tracker-3q26/",
       "retrieved": "2026-12-06"
     },
     {
@@ -2497,6 +2470,114 @@
       "unit": "%",
       "source_url": "https://arstechnica.com/information-technology/2026/10/pc-shipments-fall-20-1-percent-in-sharpest-decline-since-q1-2023/",
       "retrieved": "2026-12-06"
+    },
+    {
+      "section": "7. 世界PC出荷(IDC / Gartner / Omdia)",
+      "metric": "世界PC出荷台数(Gartner)",
+      "period": "2026-3Q",
+      "value": "55.4",
+      "unit": "百万台",
+      "source_url": "https://www.gartner.com/en/newsroom/press-releases/2026-10-12-gartner-says-worldwide-pc-shipments-declined-22-point-4-percent-in-third-quarter-of-2026-as-component-cost-inflation-raised-asps",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "section": "7. 世界PC出荷(IDC / Gartner / Omdia)",
+      "metric": "世界PC出荷台数(IDC)",
+      "period": "2026-3Q",
+      "value": "62.7",
+      "unit": "百万台",
+      "source_url": "https://www.idc.com/resource-center/press-releases/idc-pc-tracker-3q26/",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "section": "7. 世界PC出荷(IDC / Gartner / Omdia)",
+      "metric": "世界PC出荷台数(Omdia)",
+      "period": "2026-3Q",
+      "value": "58.1",
+      "unit": "百万台",
+      "source_url": "https://arstechnica.com/information-technology/2026/10/pc-shipments-fall-20-1-percent-in-sharpest-decline-since-q1-2023/",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "section": "7. 世界PC出荷(IDC / Gartner / Omdia)",
+      "metric": "世界PC ASP 予測 前年同期比(IDC)",
+      "period": "2026-4Q",
+      "value": "+34.8",
+      "unit": "%",
+      "source_url": "https://www.idc.com/resource-center/blog/smartphones-and-pcs-forecast-to-drop-by-double-digits-in-2027/",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "section": "7. 世界PC出荷(IDC / Gartner / Omdia)",
+      "metric": "世界PC ASP(個人向け) 予測 前年同期比(IDC)",
+      "period": "2026-4Q",
+      "value": "+27.8",
+      "unit": "%",
+      "source_url": "https://www.idc.com/resource-center/blog/smartphones-and-pcs-forecast-to-drop-by-double-digits-in-2027/",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "section": "7. 世界PC出荷(IDC / Gartner / Omdia)",
+      "metric": "日本PC出荷 2026-27年2年間の減少率 予測(IDC)",
+      "period": "2026-2027",
+      "value": "-45",
+      "unit": "%",
+      "source_url": "https://www.idc.com/resource-center/blog/smartphones-and-pcs-forecast-to-drop-by-double-digits-in-2027/",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "section": "7. 世界PC出荷(IDC / Gartner / Omdia)",
+      "metric": "世界PC出荷台数 予測 前年比(IDC)",
+      "period": "2026年",
+      "value": "-13.9",
+      "unit": "%",
+      "source_url": "https://www.idc.com/resource-center/blog/smartphones-and-pcs-forecast-to-drop-by-double-digits-in-2027/",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "section": "7. 世界PC出荷(IDC / Gartner / Omdia)",
+      "metric": "世界PC出荷台数 予測(IDC)",
+      "period": "2026年",
+      "value": "255",
+      "unit": "百万台",
+      "source_url": "https://www.idc.com/resource-center/blog/smartphones-and-pcs-forecast-to-drop-by-double-digits-in-2027/",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "section": "7. 世界PC出荷(IDC / Gartner / Omdia)",
+      "metric": "世界PC 平均販売価格(ASP) 予測 前年比(IDC)",
+      "period": "2027年",
+      "value": "+15.7",
+      "unit": "%",
+      "source_url": "https://www.idc.com/resource-center/blog/smartphones-and-pcs-forecast-to-drop-by-double-digits-in-2027/",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "section": "7. 世界PC出荷(IDC / Gartner / Omdia)",
+      "metric": "世界PC出荷台数 予測 前年比(IDC)",
+      "period": "2027年",
+      "value": "-11.2",
+      "unit": "%",
+      "source_url": "https://www.idc.com/resource-center/blog/smartphones-and-pcs-forecast-to-drop-by-double-digits-in-2027/",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "section": "7. 世界PC出荷(IDC / Gartner / Omdia)",
+      "metric": "世界PC出荷台数 予測(IDC)",
+      "period": "2027年",
+      "value": "227",
+      "unit": "百万台",
+      "source_url": "https://www.idc.com/resource-center/blog/smartphones-and-pcs-forecast-to-drop-by-double-digits-in-2027/",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "section": "7. 世界PC出荷(IDC / Gartner / Omdia)",
+      "metric": "世界PC ASP 予測 前年比(IDC)",
+      "period": "2028年",
+      "value": "-2.3",
+      "unit": "%",
+      "source_url": "https://www.idc.com/resource-center/blog/smartphones-and-pcs-forecast-to-drop-by-double-digits-in-2027/",
+      "retrieved": "2026-12-07"
     },
     {
       "section": "8. BCNランキング(ノートPC 2026年11月)",
@@ -2545,18 +2626,9 @@
     },
     {
       "section": "9. デジタルカメラ出荷 2026年(CIPA)",
-      "metric": "デジタルカメラ総出荷台数(世界)",
+      "metric": "デジタルカメラ日本向け 前年同月比(前年同月=100)",
       "period": "2026-01",
-      "value": "622,390",
-      "unit": "台",
-      "source_url": "https://www.cipa.jp/stats/documents/j/d-202601.pdf",
-      "retrieved": "2026-12-06"
-    },
-    {
-      "section": "9. デジタルカメラ出荷 2026年(CIPA)",
-      "metric": "デジタルカメラ総出荷 前年同月比(前年同月=100)",
-      "period": "2026-01",
-      "value": "115.6",
+      "value": "158.5",
       "unit": "%",
       "source_url": "https://www.cipa.jp/stats/documents/j/d-202601.pdf",
       "retrieved": "2026-12-06"
@@ -2572,9 +2644,9 @@
     },
     {
       "section": "9. デジタルカメラ出荷 2026年(CIPA)",
-      "metric": "デジタルカメラ日本向け 前年同月比(前年同月=100)",
+      "metric": "デジタルカメラ総出荷 前年同月比(前年同月=100)",
       "period": "2026-01",
-      "value": "158.5",
+      "value": "115.6",
       "unit": "%",
       "source_url": "https://www.cipa.jp/stats/documents/j/d-202601.pdf",
       "retrieved": "2026-12-06"
@@ -2582,17 +2654,17 @@
     {
       "section": "9. デジタルカメラ出荷 2026年(CIPA)",
       "metric": "デジタルカメラ総出荷台数(世界)",
-      "period": "2026-02",
-      "value": "604,822",
+      "period": "2026-01",
+      "value": "622,390",
       "unit": "台",
-      "source_url": "https://www.cipa.jp/stats/documents/j/d-202602.pdf",
+      "source_url": "https://www.cipa.jp/stats/documents/j/d-202601.pdf",
       "retrieved": "2026-12-06"
     },
     {
       "section": "9. デジタルカメラ出荷 2026年(CIPA)",
-      "metric": "デジタルカメラ総出荷 前年同月比(前年同月=100)",
+      "metric": "デジタルカメラ日本向け 前年同月比(前年同月=100)",
       "period": "2026-02",
-      "value": "99.7",
+      "value": "130.9",
       "unit": "%",
       "source_url": "https://www.cipa.jp/stats/documents/j/d-202602.pdf",
       "retrieved": "2026-12-06"
@@ -2608,9 +2680,9 @@
     },
     {
       "section": "9. デジタルカメラ出荷 2026年(CIPA)",
-      "metric": "デジタルカメラ日本向け 前年同月比(前年同月=100)",
+      "metric": "デジタルカメラ総出荷 前年同月比(前年同月=100)",
       "period": "2026-02",
-      "value": "130.9",
+      "value": "99.7",
       "unit": "%",
       "source_url": "https://www.cipa.jp/stats/documents/j/d-202602.pdf",
       "retrieved": "2026-12-06"
@@ -2618,17 +2690,17 @@
     {
       "section": "9. デジタルカメラ出荷 2026年(CIPA)",
       "metric": "デジタルカメラ総出荷台数(世界)",
-      "period": "2026-03",
-      "value": "714,498",
+      "period": "2026-02",
+      "value": "604,822",
       "unit": "台",
-      "source_url": "https://www.cipa.jp/stats/documents/j/d-202603.pdf",
+      "source_url": "https://www.cipa.jp/stats/documents/j/d-202602.pdf",
       "retrieved": "2026-12-06"
     },
     {
       "section": "9. デジタルカメラ出荷 2026年(CIPA)",
-      "metric": "デジタルカメラ総出荷 前年同月比(前年同月=100)",
+      "metric": "デジタルカメラ日本向け 前年同月比(前年同月=100)",
       "period": "2026-03",
-      "value": "109.4",
+      "value": "116.4",
       "unit": "%",
       "source_url": "https://www.cipa.jp/stats/documents/j/d-202603.pdf",
       "retrieved": "2026-12-06"
@@ -2644,9 +2716,9 @@
     },
     {
       "section": "9. デジタルカメラ出荷 2026年(CIPA)",
-      "metric": "デジタルカメラ日本向け 前年同月比(前年同月=100)",
+      "metric": "デジタルカメラ総出荷 前年同月比(前年同月=100)",
       "period": "2026-03",
-      "value": "116.4",
+      "value": "109.4",
       "unit": "%",
       "source_url": "https://www.cipa.jp/stats/documents/j/d-202603.pdf",
       "retrieved": "2026-12-06"
@@ -2654,17 +2726,17 @@
     {
       "section": "9. デジタルカメラ出荷 2026年(CIPA)",
       "metric": "デジタルカメラ総出荷台数(世界)",
-      "period": "2026-04",
-      "value": "950,651",
+      "period": "2026-03",
+      "value": "714,498",
       "unit": "台",
-      "source_url": "https://www.cipa.jp/stats/documents/j/d-202604.pdf",
+      "source_url": "https://www.cipa.jp/stats/documents/j/d-202603.pdf",
       "retrieved": "2026-12-06"
     },
     {
       "section": "9. デジタルカメラ出荷 2026年(CIPA)",
-      "metric": "デジタルカメラ総出荷 前年同月比(前年同月=100)",
+      "metric": "デジタルカメラ日本向け 前年同月比(前年同月=100)",
       "period": "2026-04",
-      "value": "120.2",
+      "value": "103.7",
       "unit": "%",
       "source_url": "https://www.cipa.jp/stats/documents/j/d-202604.pdf",
       "retrieved": "2026-12-06"
@@ -2680,9 +2752,9 @@
     },
     {
       "section": "9. デジタルカメラ出荷 2026年(CIPA)",
-      "metric": "デジタルカメラ日本向け 前年同月比(前年同月=100)",
+      "metric": "デジタルカメラ総出荷 前年同月比(前年同月=100)",
       "period": "2026-04",
-      "value": "103.7",
+      "value": "120.2",
       "unit": "%",
       "source_url": "https://www.cipa.jp/stats/documents/j/d-202604.pdf",
       "retrieved": "2026-12-06"
@@ -2690,17 +2762,17 @@
     {
       "section": "9. デジタルカメラ出荷 2026年(CIPA)",
       "metric": "デジタルカメラ総出荷台数(世界)",
-      "period": "2026-05",
-      "value": "751,208",
+      "period": "2026-04",
+      "value": "950,651",
       "unit": "台",
-      "source_url": "https://www.cipa.jp/stats/documents/j/d-202605.pdf",
+      "source_url": "https://www.cipa.jp/stats/documents/j/d-202604.pdf",
       "retrieved": "2026-12-06"
     },
     {
       "section": "9. デジタルカメラ出荷 2026年(CIPA)",
-      "metric": "デジタルカメラ総出荷 前年同月比(前年同月=100)",
+      "metric": "デジタルカメラ日本向け 前年同月比(前年同月=100)",
       "period": "2026-05",
-      "value": "82.4",
+      "value": "110.2",
       "unit": "%",
       "source_url": "https://www.cipa.jp/stats/documents/j/d-202605.pdf",
       "retrieved": "2026-12-06"
@@ -2716,9 +2788,9 @@
     },
     {
       "section": "9. デジタルカメラ出荷 2026年(CIPA)",
-      "metric": "デジタルカメラ日本向け 前年同月比(前年同月=100)",
+      "metric": "デジタルカメラ総出荷 前年同月比(前年同月=100)",
       "period": "2026-05",
-      "value": "110.2",
+      "value": "82.4",
       "unit": "%",
       "source_url": "https://www.cipa.jp/stats/documents/j/d-202605.pdf",
       "retrieved": "2026-12-06"
@@ -2726,17 +2798,17 @@
     {
       "section": "9. デジタルカメラ出荷 2026年(CIPA)",
       "metric": "デジタルカメラ総出荷台数(世界)",
-      "period": "2026-06",
-      "value": "713,059",
+      "period": "2026-05",
+      "value": "751,208",
       "unit": "台",
-      "source_url": "https://www.cipa.jp/stats/documents/j/d-202606.pdf",
+      "source_url": "https://www.cipa.jp/stats/documents/j/d-202605.pdf",
       "retrieved": "2026-12-06"
     },
     {
       "section": "9. デジタルカメラ出荷 2026年(CIPA)",
-      "metric": "デジタルカメラ総出荷 前年同月比(前年同月=100)",
+      "metric": "デジタルカメラ日本向け 前年同月比(前年同月=100)",
       "period": "2026-06",
-      "value": "85.4",
+      "value": "114.0",
       "unit": "%",
       "source_url": "https://www.cipa.jp/stats/documents/j/d-202606.pdf",
       "retrieved": "2026-12-06"
@@ -2752,9 +2824,9 @@
     },
     {
       "section": "9. デジタルカメラ出荷 2026年(CIPA)",
-      "metric": "デジタルカメラ日本向け 前年同月比(前年同月=100)",
+      "metric": "デジタルカメラ総出荷 前年同月比(前年同月=100)",
       "period": "2026-06",
-      "value": "114.0",
+      "value": "85.4",
       "unit": "%",
       "source_url": "https://www.cipa.jp/stats/documents/j/d-202606.pdf",
       "retrieved": "2026-12-06"
@@ -2762,17 +2834,17 @@
     {
       "section": "9. デジタルカメラ出荷 2026年(CIPA)",
       "metric": "デジタルカメラ総出荷台数(世界)",
-      "period": "2026-07",
-      "value": "665,214",
+      "period": "2026-06",
+      "value": "713,059",
       "unit": "台",
-      "source_url": "https://www.cipa.jp/stats/documents/j/d-202607.pdf",
+      "source_url": "https://www.cipa.jp/stats/documents/j/d-202606.pdf",
       "retrieved": "2026-12-06"
     },
     {
       "section": "9. デジタルカメラ出荷 2026年(CIPA)",
-      "metric": "デジタルカメラ総出荷 前年同月比(前年同月=100)",
+      "metric": "デジタルカメラ日本向け 前年同月比(前年同月=100)",
       "period": "2026-07",
-      "value": "76.7",
+      "value": "117.5",
       "unit": "%",
       "source_url": "https://www.cipa.jp/stats/documents/j/d-202607.pdf",
       "retrieved": "2026-12-06"
@@ -2788,9 +2860,9 @@
     },
     {
       "section": "9. デジタルカメラ出荷 2026年(CIPA)",
-      "metric": "デジタルカメラ日本向け 前年同月比(前年同月=100)",
+      "metric": "デジタルカメラ総出荷 前年同月比(前年同月=100)",
       "period": "2026-07",
-      "value": "117.5",
+      "value": "76.7",
       "unit": "%",
       "source_url": "https://www.cipa.jp/stats/documents/j/d-202607.pdf",
       "retrieved": "2026-12-06"
@@ -2798,17 +2870,17 @@
     {
       "section": "9. デジタルカメラ出荷 2026年(CIPA)",
       "metric": "デジタルカメラ総出荷台数(世界)",
-      "period": "2026-08",
-      "value": "681,670",
+      "period": "2026-07",
+      "value": "665,214",
       "unit": "台",
-      "source_url": "https://www.cipa.jp/stats/documents/j/d-202608.pdf",
+      "source_url": "https://www.cipa.jp/stats/documents/j/d-202607.pdf",
       "retrieved": "2026-12-06"
     },
     {
       "section": "9. デジタルカメラ出荷 2026年(CIPA)",
-      "metric": "デジタルカメラ総出荷 前年同月比(前年同月=100)",
+      "metric": "デジタルカメラ日本向け 前年同月比(前年同月=100)",
       "period": "2026-08",
-      "value": "99.4",
+      "value": "98.2",
       "unit": "%",
       "source_url": "https://www.cipa.jp/stats/documents/j/d-202608.pdf",
       "retrieved": "2026-12-06"
@@ -2824,9 +2896,9 @@
     },
     {
       "section": "9. デジタルカメラ出荷 2026年(CIPA)",
-      "metric": "デジタルカメラ日本向け 前年同月比(前年同月=100)",
+      "metric": "デジタルカメラ総出荷 前年同月比(前年同月=100)",
       "period": "2026-08",
-      "value": "98.2",
+      "value": "99.4",
       "unit": "%",
       "source_url": "https://www.cipa.jp/stats/documents/j/d-202608.pdf",
       "retrieved": "2026-12-06"
@@ -2834,17 +2906,17 @@
     {
       "section": "9. デジタルカメラ出荷 2026年(CIPA)",
       "metric": "デジタルカメラ総出荷台数(世界)",
-      "period": "2026-09",
-      "value": "748,169",
+      "period": "2026-08",
+      "value": "681,670",
       "unit": "台",
-      "source_url": "https://www.cipa.jp/stats/documents/j/d-202609.pdf",
+      "source_url": "https://www.cipa.jp/stats/documents/j/d-202608.pdf",
       "retrieved": "2026-12-06"
     },
     {
       "section": "9. デジタルカメラ出荷 2026年(CIPA)",
-      "metric": "デジタルカメラ総出荷 前年同月比(前年同月=100)",
+      "metric": "デジタルカメラ日本向け 前年同月比(前年同月=100)",
       "period": "2026-09",
-      "value": "87.9",
+      "value": "122.9",
       "unit": "%",
       "source_url": "https://www.cipa.jp/stats/documents/j/d-202609.pdf",
       "retrieved": "2026-12-06"
@@ -2860,9 +2932,9 @@
     },
     {
       "section": "9. デジタルカメラ出荷 2026年(CIPA)",
-      "metric": "デジタルカメラ日本向け 前年同月比(前年同月=100)",
+      "metric": "デジタルカメラ総出荷 前年同月比(前年同月=100)",
       "period": "2026-09",
-      "value": "122.9",
+      "value": "87.9",
       "unit": "%",
       "source_url": "https://www.cipa.jp/stats/documents/j/d-202609.pdf",
       "retrieved": "2026-12-06"
@@ -2870,17 +2942,17 @@
     {
       "section": "9. デジタルカメラ出荷 2026年(CIPA)",
       "metric": "デジタルカメラ総出荷台数(世界)",
-      "period": "2026-10",
-      "value": "780,863",
+      "period": "2026-09",
+      "value": "748,169",
       "unit": "台",
-      "source_url": "https://www.cipa.jp/stats/documents/j/d-202610.pdf",
+      "source_url": "https://www.cipa.jp/stats/documents/j/d-202609.pdf",
       "retrieved": "2026-12-06"
     },
     {
       "section": "9. デジタルカメラ出荷 2026年(CIPA)",
-      "metric": "デジタルカメラ総出荷 前年同月比(前年同月=100)",
+      "metric": "デジタルカメラ日本向け 前年同月比(前年同月=100)",
       "period": "2026-10",
-      "value": "77.0",
+      "value": "100.7",
       "unit": "%",
       "source_url": "https://www.cipa.jp/stats/documents/j/d-202610.pdf",
       "retrieved": "2026-12-06"
@@ -2896,43 +2968,25 @@
     },
     {
       "section": "9. デジタルカメラ出荷 2026年(CIPA)",
-      "metric": "デジタルカメラ日本向け 前年同月比(前年同月=100)",
+      "metric": "デジタルカメラ総出荷 前年同月比(前年同月=100)",
       "period": "2026-10",
-      "value": "100.7",
+      "value": "77.0",
       "unit": "%",
       "source_url": "https://www.cipa.jp/stats/documents/j/d-202610.pdf",
       "retrieved": "2026-12-06"
     },
     {
-      "section": "10. プリンター(JEITA / IDC)",
-      "metric": "プリンター出荷台数 日本向け(JEITA)",
-      "period": "2026-1Q",
-      "value": "786,301",
+      "section": "9. デジタルカメラ出荷 2026年(CIPA)",
+      "metric": "デジタルカメラ総出荷台数(世界)",
+      "period": "2026-10",
+      "value": "780,863",
       "unit": "台",
-      "source_url": "https://www.jeita.or.jp/japanese/stat/printer/2026.html",
+      "source_url": "https://www.cipa.jp/stats/documents/j/d-202610.pdf",
       "retrieved": "2026-12-06"
     },
     {
       "section": "10. プリンター(JEITA / IDC)",
-      "metric": "プリンター出荷台数 日本向け 前年度比(前年同期=100)",
-      "period": "2026-1Q",
-      "value": "93",
-      "unit": "%",
-      "source_url": "https://www.jeita.or.jp/japanese/stat/printer/2026.html",
-      "retrieved": "2026-12-06"
-    },
-    {
-      "section": "10. プリンター(JEITA / IDC)",
-      "metric": "プリンター出荷台数 海外向け(JEITA)",
-      "period": "2026-1Q",
-      "value": "10,056,686",
-      "unit": "台",
-      "source_url": "https://www.jeita.or.jp/japanese/stat/printer/2026.html",
-      "retrieved": "2026-12-06"
-    },
-    {
-      "section": "10. プリンター(JEITA / IDC)",
-      "metric": "プリンター出荷台数 海外向け 前年度比(前年同期=100)",
+      "metric": "プリンター出荷台数 合計 前年度比(前年同期=100)",
       "period": "2026-1Q",
       "value": "97",
       "unit": "%",
@@ -2950,7 +3004,25 @@
     },
     {
       "section": "10. プリンター(JEITA / IDC)",
-      "metric": "プリンター出荷台数 合計 前年度比(前年同期=100)",
+      "metric": "プリンター出荷台数 日本向け 前年度比(前年同期=100)",
+      "period": "2026-1Q",
+      "value": "93",
+      "unit": "%",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/printer/2026.html",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "section": "10. プリンター(JEITA / IDC)",
+      "metric": "プリンター出荷台数 日本向け(JEITA)",
+      "period": "2026-1Q",
+      "value": "786,301",
+      "unit": "台",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/printer/2026.html",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "section": "10. プリンター(JEITA / IDC)",
+      "metric": "プリンター出荷台数 海外向け 前年度比(前年同期=100)",
       "period": "2026-1Q",
       "value": "97",
       "unit": "%",
@@ -2959,36 +3031,18 @@
     },
     {
       "section": "10. プリンター(JEITA / IDC)",
-      "metric": "プリンター出荷台数 日本向け(JEITA)",
-      "period": "2026-2Q",
-      "value": "690,985",
-      "unit": "台",
-      "source_url": "https://www.jeita.or.jp/japanese/stat/printer/2026.html",
-      "retrieved": "2026-12-06"
-    },
-    {
-      "section": "10. プリンター(JEITA / IDC)",
-      "metric": "プリンター出荷台数 日本向け 前年度比(前年同期=100)",
-      "period": "2026-2Q",
-      "value": "96",
-      "unit": "%",
-      "source_url": "https://www.jeita.or.jp/japanese/stat/printer/2026.html",
-      "retrieved": "2026-12-06"
-    },
-    {
-      "section": "10. プリンター(JEITA / IDC)",
       "metric": "プリンター出荷台数 海外向け(JEITA)",
-      "period": "2026-2Q",
-      "value": "10,210,421",
+      "period": "2026-1Q",
+      "value": "10,056,686",
       "unit": "台",
       "source_url": "https://www.jeita.or.jp/japanese/stat/printer/2026.html",
       "retrieved": "2026-12-06"
     },
     {
       "section": "10. プリンター(JEITA / IDC)",
-      "metric": "プリンター出荷台数 海外向け 前年度比(前年同期=100)",
+      "metric": "プリンター出荷台数 合計 前年度比(前年同期=100)",
       "period": "2026-2Q",
-      "value": "88",
+      "value": "89",
       "unit": "%",
       "source_url": "https://www.jeita.or.jp/japanese/stat/printer/2026.html",
       "retrieved": "2026-12-06"
@@ -3004,10 +3058,37 @@
     },
     {
       "section": "10. プリンター(JEITA / IDC)",
-      "metric": "プリンター出荷台数 合計 前年度比(前年同期=100)",
+      "metric": "プリンター出荷台数 日本向け 前年度比(前年同期=100)",
       "period": "2026-2Q",
-      "value": "89",
+      "value": "96",
       "unit": "%",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/printer/2026.html",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "section": "10. プリンター(JEITA / IDC)",
+      "metric": "プリンター出荷台数 日本向け(JEITA)",
+      "period": "2026-2Q",
+      "value": "690,985",
+      "unit": "台",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/printer/2026.html",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "section": "10. プリンター(JEITA / IDC)",
+      "metric": "プリンター出荷台数 海外向け 前年度比(前年同期=100)",
+      "period": "2026-2Q",
+      "value": "88",
+      "unit": "%",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/printer/2026.html",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "section": "10. プリンター(JEITA / IDC)",
+      "metric": "プリンター出荷台数 海外向け(JEITA)",
+      "period": "2026-2Q",
+      "value": "10,210,421",
+      "unit": "台",
       "source_url": "https://www.jeita.or.jp/japanese/stat/printer/2026.html",
       "retrieved": "2026-12-06"
     },
@@ -3028,6 +3109,42 @@
       "unit": "十億USD",
       "source_url": "https://www.idc.com/resource-center/press-releases/ink-tank-growth-a-bright-spot-in-q2-as-worldwide-hardcopy-peripherals-decline-overall/",
       "retrieved": "2026-12-06"
+    },
+    {
+      "section": "10. プリンター(JEITA / IDC)",
+      "metric": "世界インクジェット出荷 前年同期比(IDC)",
+      "period": "2026-3Q",
+      "value": "+1.9",
+      "unit": "%",
+      "source_url": "https://www.idc.com/promo/hardcopy-peripherals/",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "section": "10. プリンター(JEITA / IDC)",
+      "metric": "世界ハードコピー周辺機器出荷台数(IDC)",
+      "period": "2026-3Q",
+      "value": "19.4 (前年同期比 +2.6%)",
+      "unit": "百万台",
+      "source_url": "https://www.idc.com/promo/hardcopy-peripherals/",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "section": "10. プリンター(JEITA / IDC)",
+      "metric": "世界ハードコピー周辺機器出荷額(IDC)",
+      "period": "2026-3Q",
+      "value": "8.7 (前年同期比 -0.9%)",
+      "unit": "十億USD",
+      "source_url": "https://www.idc.com/promo/hardcopy-peripherals/",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "section": "10. プリンター(JEITA / IDC)",
+      "metric": "世界レーザー出荷 前年同期比(IDC)",
+      "period": "2026-3Q",
+      "value": "+4.3",
+      "unit": "%",
+      "source_url": "https://www.idc.com/promo/hardcopy-peripherals/",
+      "retrieved": "2026-12-07"
     },
     {
       "section": "11. 車載(JEITA カーAVC機器 国内出荷金額 / 国内新車販売)",
