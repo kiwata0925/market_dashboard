@@ -246,6 +246,19 @@ test("keeps a missing small section without counting it toward the 80% guard", a
   assert.deepEqual(result.document.rows, [...rows, extra]);
 });
 
+test("only resolves explicit source references within one approved table", async () => {
+  const title = "2026-12-15 追記: PCの消費者物価（日米）";
+  const url = "www.stat.go.jp/data/cpi/";
+  const sources = ["同上", url, "〃", "—", "同上", "wrong.example/other", "//data.bls.gov/timeseries/CUUR0000SEEE01"];
+  const store = pageOf([[title, sources.map((source_url, i) => sample({ source_url, metric: String(i) }))]]);
+  const result = await readPageTables(blockRequest(store), ROOT, []);
+  assert.deepEqual(result.rows.map((r) => r.metric), ["1", "2", "6"]);
+  assert.equal(result.rows[0].source_url, "https://" + url);
+  assert.equal(result.rows[1].source_url, result.rows[0].source_url);
+  assert.equal(result.rows[2].source_url, "https://data.bls.gov/timeseries/CUUR0000SEEE01");
+  assert.match(result.warnings[0], /出典なし 1/);
+});
+
 test("preserves a rejected supplement row while updating valid rows in the same table", async () => {
   const section = "12. 輸入物価指数(日銀 企業物価指数・2020年平均=100)";
   const series = [1, 2, 3, 4, 5].map((i) => sample({

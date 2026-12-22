@@ -339,7 +339,8 @@ export function validateRow(row, issues) {
     report("日付形式", `retrieved が YYYY-MM-DD ではありません (${row.retrieved})`);
   }
   if (row.source_url && !/^https?:\/\/\S+$/i.test(row.source_url)) {
-    report("URL形式", "source_url が http(s) の URL ではありません");
+    const missing = /^(?:[-–—―ー−]+|なし|無し|未取得|未公表|不明|N\/A)$/i.test(row.source_url);
+    report(missing ? "出典なし" : "URL形式", "source_url が http(s) の URL ではありません");
   }
   const extra = Object.keys(row).filter((key) => !ROW_FIELDS.includes(key) && key !== "_edited");
   if (extra.length) errors.push(`未知の項目があります: ${extra.join(", ")}`);
@@ -373,14 +374,28 @@ export function rowsFromTable(rowBlocks, section, config = CONFIG) {
   const errors = [];
   // 公開ログに未採用のセルの内容を出さず、不備の種類と件数だけを伝える。
   const issues = new Map();
+  const domains = SUPPLEMENT_SOURCES[section];
+  let previousSource = "";
   let skippedEmpty = 0;
   dataRows.slice(1).forEach((block, index) => {
     const row = tableRowFromBlock(block, mapped.index, section);
     if (isBlank(row)) {
+      previousSource = "";
       skippedEmpty += 1;
       return;
     }
+    // 明示的な同上記号は同じ表の直前の有効な出典のみ参照できる。
+    // 省略されたスキームは、許可したドメインとパスが揃う場合に限り補う。
+    if (domains) {
+      if (previousSource && /^(?:同上|〃)$/.test(row.source_url)) {
+        row.source_url = previousSource;
+      } else if (/^(?:\/\/)?[a-z0-9.-]+\.[a-z]{2,}\/\S+$/i.test(row.source_url)) {
+        const url = "https://" + row.source_url.replace(/^\/\//, "");
+        if (hasPublicSource({ source_url: url }, domains)) row.source_url = url;
+      }
+    }
     const rowErrors = validateRow(row, issues);
+    previousSource = domains && !rowErrors.length && hasPublicSource(row, domains) ? row.source_url : "";
     if (rowErrors.length) {
       errors.push(`「${clip(section)}」の ${index + 1} 行目（${clip(row.metric)} / ${clip(row.period)}）: ${rowErrors.join("、")}`);
     } else {
