@@ -225,6 +225,9 @@ test("accepts only registered supplements with valid rows and matching public so
   assert.deepEqual(result.errors, []);
   assert.deepEqual(result.rows.map((r) => r.section), titles);
   assert.equal(result.warnings.length, 1);
+  assert.match(result.warnings[0], /value 空欄 1/);
+  assert.match(result.warnings[0], /対象外の出典 2/);
+  assert.doesNotMatch(result.warnings[0], /secret|invalid/);
   assert.equal(result.incomplete.has(titles[0]), true);
 });
 

@@ -511,13 +511,13 @@
     const printer = sec(data, 10);
     const car = sec(data, 11);
 
-    const retrievedAll = retrievedOf(data);
-    const headerDate = retrievedAll.split("、").map(jpDate).join("、");
+    const dates = retrievedOf(data).split("、").sort();
+    const headerDate = dates.length > 2
+      ? jpDate(dates[0]) + "〜" + jpDate(dates[dates.length - 1])
+      : dates.map(jpDate).join("、");
     const updatedIso = updatedAt || latestRetrieved(data);
 
-    const html = [
-      renderHero(headerDate, updatedIso, formatUpdatedJst(updatedIso)),
-      renderToc(),
+    const panels = [
       renderPoints(pcM, memory, nand, cam),
       renderMemory(memory, dram, nand, forecast),
       renderPc(pcM, pcQ, bcn),
@@ -525,7 +525,13 @@
       renderCamera(cam),
       renderPrinter(printer),
       renderCar(car),
-      renderExtra(data),
+    ];
+    const extra = renderExtra(data);
+    const html = [
+      renderHero(headerDate, updatedIso, formatUpdatedJst(updatedIso)),
+      renderToc(Boolean(extra)),
+      ...panels,
+      extra,
       renderMissing(),
       renderSources(data),
       '<footer class="footer" id="count"></footer>',
@@ -551,9 +557,10 @@
       + updatedHtml;
   }
 
-  function renderToc() {
+  function renderToc(hasExtra) {
     const items = [
       ["pts", "今月のポイント"],
+      ...(hasExtra ? [["extra", "追加データ"]] : []),
       ["mem", "メモリ価格"],
       ["pc", "国内PC"],
       ["world", "世界と日本"],
@@ -1200,8 +1207,12 @@
       }
       group.rows.push(row);
     });
-    return '<section class="section" id="extra"><h2>新たに入った数値</h2>'
-      + '<p class="intro">専用のグラフがまだない行です。出典の表記のまま載せています。</p>'
+    for (const group of groups) {
+      group.rows.sort((a, b) => b.retrieved.localeCompare(a.retrieved) || dateKey(b.period).localeCompare(dateKey(a.period)));
+    }
+    groups.sort((a, b) => b.rows[0].retrieved.localeCompare(a.rows[0].retrieved));
+    return '<section class="section" id="extra"><h2>追加データ</h2>'
+      + '<p class="intro">専用のグラフがない数値を、表ごとに取得日の新しい順で掲載しています。</p>'
       + groups.map((group) => card(group.section.replace(/^\d+\.\s*/, ""),
         '<div class="rows">' + group.rows.map((row) => kv(
           row.period + " " + row.metric,

@@ -326,16 +326,20 @@ function isBlank(row) {
   return TABLE_FIELDS.every((field) => !String(row[field] ?? "").trim());
 }
 
-export function validateRow(row) {
+export function validateRow(row, issues) {
   const errors = [];
+  function report(key, message) {
+    errors.push(message);
+    if (issues) issues.set(key, (issues.get(key) || 0) + 1);
+  }
   for (const field of ROW_FIELDS) {
-    if (!String(row[field] ?? "").trim()) errors.push(`${field} が空です`);
+    if (!String(row[field] ?? "").trim()) report(field + " 空欄", `${field} が空です`);
   }
   if (row.retrieved && !/^\d{4}-\d{2}-\d{2}$/.test(row.retrieved)) {
-    errors.push(`retrieved が YYYY-MM-DD ではありません (${row.retrieved})`);
+    report("日付形式", `retrieved が YYYY-MM-DD ではありません (${row.retrieved})`);
   }
   if (row.source_url && !/^https?:\/\/\S+$/i.test(row.source_url)) {
-    errors.push("source_url が http(s) の URL ではありません");
+    report("URL形式", "source_url が http(s) の URL ではありません");
   }
   const extra = Object.keys(row).filter((key) => !ROW_FIELDS.includes(key) && key !== "_edited");
   if (extra.length) errors.push(`未知の項目があります: ${extra.join(", ")}`);
@@ -367,6 +371,8 @@ export function rowsFromTable(rowBlocks, section, config = CONFIG) {
   }
   const rows = [];
   const errors = [];
+  // 公開ログに未採用のセルの内容を出さず、不備の種類と件数だけを伝える。
+  const issues = new Map();
   let skippedEmpty = 0;
   dataRows.slice(1).forEach((block, index) => {
     const row = tableRowFromBlock(block, mapped.index, section);
@@ -374,14 +380,14 @@ export function rowsFromTable(rowBlocks, section, config = CONFIG) {
       skippedEmpty += 1;
       return;
     }
-    const rowErrors = validateRow(row);
+    const rowErrors = validateRow(row, issues);
     if (rowErrors.length) {
       errors.push(`「${clip(section)}」の ${index + 1} 行目（${clip(row.metric)} / ${clip(row.period)}）: ${rowErrors.join("、")}`);
     } else {
       rows.push(row);
     }
   });
-  return { rows, errors, skippedEmpty, header: mapped.titles };
+  return { rows, errors, skippedEmpty, header: mapped.titles, issues };
 }
 
 export function dedupeRows(rows) {
@@ -555,7 +561,11 @@ export async function readPageTables(request, rootId, existingSections, config =
       const rejected = parsed.rows.length - valid.length;
       if (parsed.errors.length || rejected || !valid.length) {
         incomplete.add(section);
-        warnings.push(`追加表 #${tables} の一部または全部を保留しました（形式エラー ${parsed.errors.length}、対象外の出典 ${rejected}、採用 ${valid.length}）。`);
+        const reasons = parsed.issues
+          ? [...parsed.issues].map(([item, count]) => item + " " + count)
+          : ["表の見出しまたは列を確認してください"];
+        if (rejected) reasons.push(`対象外の出典 ${rejected}`);
+        warnings.push(`追加表 #${tables} で保留があります（${[...reasons, "採用 " + valid.length].join("、")}）。`);
       }
       rows.push(...valid);
       skippedEmpty += parsed.skippedEmpty;
