@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T09:54:50+09:00",
+  "updated_at": "2026-12-22T09:56:42+09:00",
   "timezone": "Asia/Tokyo",
   "source": "notion",
   "notion_page_id": "42ec9a8661138146b27cfd618b56e5f6",
@@ -6037,7 +6037,7 @@
     },
     {
       "section": "2026-12-15 追記: PCの消費者物価（日米）",
-      "metric": "同",
+      "metric": "米国CPI Computers, peripherals, and smart home assistants 前年同月比（連鎖の段: PC・カメラ／世界）",
       "period": "2025-11",
       "value": "-0.2",
       "unit": "%",
@@ -6046,7 +6046,7 @@
     },
     {
       "section": "2026-12-15 追記: PCの消費者物価（日米）",
-      "metric": "同",
+      "metric": "米国CPI Computers, peripherals, and smart home assistants 前年同月比（連鎖の段: PC・カメラ／世界）",
       "period": "2026-08",
       "value": "8.4",
       "unit": "%",
@@ -6055,7 +6055,7 @@
     },
     {
       "section": "2026-12-15 追記: PCの消費者物価（日米）",
-      "metric": "同",
+      "metric": "米国CPI Computers, peripherals, and smart home assistants 前年同月比（連鎖の段: PC・カメラ／世界）",
       "period": "2026-09",
       "value": "9.7",
       "unit": "%",
@@ -6064,7 +6064,7 @@
     },
     {
       "section": "2026-12-15 追記: PCの消費者物価（日米）",
-      "metric": "同",
+      "metric": "東京都区部CPI ノートPC 前年同月比（連鎖の段: PC・カメラ／日本）",
       "period": "2026-10",
       "value": "2.7（指数103.2）",
       "unit": "%",
