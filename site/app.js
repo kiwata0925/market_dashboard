@@ -510,17 +510,41 @@
     return rows.find((r) => r.period === period);
   }
 
+  // 一部だけ先に公表された期間の行は renderExtra で出典付きで表示する。
+  // 同じ表に含まれる別の系列（月別の内訳など）には影響させない。
+  function completeSeries(rows, names) {
+    const required = new Set(names);
+    const found = new Map();
+    for (const r of rows) {
+      if (!required.has(r.metric)) continue;
+      if (!found.has(r.period)) found.set(r.period, new Set());
+      found.get(r.period).add(r.metric);
+    }
+    return rows.filter((r) => !required.has(r.metric) || found.get(r.period).size === required.size);
+  }
+
   function render(data, updatedAt) {
-    const memory = sec(data, 1);
+    const memory = ["DDR5-6000", "DDR4-3200"].reduce((rows, type) =>
+      completeSeries(rows, ["最安値", "平均値"].map((name) => type + " 16GB×2枚組 " + name)), sec(data, 1));
     const dram = sec(data, 2);
     const nand = sec(data, 3);
     const forecast = data.filter((r) => r.section.startsWith("4. ")
       || /^(?:従来型DRAM|NAND Flash)契約価格 前期比 予測[（(]/.test(r.metric));
-    const pcM = sec(data, 5);
-    const pcQ = sec(data, 6);
+    const pcM = completeSeries(sec(data, 5), [
+      "国内PC出荷台数", "国内PC出荷台数 前年比(前年同月=100)",
+      "国内PC出荷金額", "国内PC出荷金額 前年比(前年同月=100)",
+    ]);
+    const pcQ = completeSeries(sec(data, 6), [
+      "国内PC出荷台数(JEITA 暦四半期)", "国内PC出荷台数 前年比(前年同期=100)",
+      "国内PC出荷金額", "国内PC出荷金額 前年比(前年同期=100)",
+    ]);
     const world = sec(data, 7);
-    const bcn = sec(data, 8);
-    const cam = sec(data, 9);
+    const ranking = sec(data, 8).sort(newestFirst);
+    const bcn = ranking.filter((r) => r.period === ranking[0].period);
+    const cam = completeSeries(sec(data, 9), [
+      "デジタルカメラ総出荷台数(世界)", "デジタルカメラ総出荷 前年同月比(前年同月=100)",
+      "デジタルカメラ日本向け出荷台数", "デジタルカメラ日本向け 前年同月比(前年同月=100)",
+    ]);
     const printer = sec(data, 10);
     const car = sec(data, 11);
 
@@ -998,7 +1022,7 @@
     const gY = metric(world, "世界PC出荷台数 前年同期比(Gartner)");
     const oU = metric(world, "世界PC出荷台数(Omdia)");
     const oY = metric(world, "世界PC出荷台数 前年同期比(Omdia)");
-    useAll(idcU); useAll(idcY); useAll(gU); useAll(gY); useAll(oU); useAll(oY);
+    useAll(idcU); useAll(idcY);
     const jU = byPeriod(metric(pcQ, "国内PC出荷台数(JEITA 暦四半期)"));
     const jY = byPeriod(metric(pcQ, "国内PC出荷台数 前年比(前年同期=100)"));
     worldModel = { idcU, idcY, jU, jY };
@@ -1013,7 +1037,7 @@
           + "の改定値（" + found[6] + "%、" + pad(found[1]) + "-" + pad(found[2]) + "の速報は" + found[3] + "%）。";
       }
     }
-    const cap = "出典: IDC 世界PC出荷（2026-01-12、04-08、07-08、10-08発表）、JEITA 国内出荷（暦四半期）。取得 "
+    const cap = "出典: IDC 世界PC出荷、JEITA 国内出荷（暦四半期）。取得 "
       + retrievedOf(idcY) + "。" + revSentence;
 
     const compare = idcU.map((r) => {
@@ -1022,19 +1046,23 @@
       const jy = jY.find((row) => dateKey(row.period) === dateKey(r.period));
       return kv(
         quarterParts(r.period).text,
-        "世界 " + esc(r.value) + "百万台 " + pctSpan(asChangePct(y.value, y.metric))
-          + "<br>日本 " + esc(ju.value) + "千台 " + pctSpan(asChangePct(jy.value, jy.metric))
+        "世界 " + esc(r.value) + "百万台 " + (y ? pctSpan(asChangePct(y.value, y.metric)) : "")
+          + "<br>日本 " + (ju && jy ? esc(ju.value) + "千台 " + pctSpan(asChangePct(jy.value, jy.metric)) : "未取得")
       );
     }).join("");
 
-    const crossRows = [
-      ["IDC（2026-10-08）", idcU.filter((r) => r.period === "2026-3Q")[0], idcY.filter((r) => r.period === "2026-3Q")[0]],
-      ["Gartner（2026-10-12）", gU[0], gY[0]],
-      ["Omdia（2026-10報道）", oU[0], oY[0]],
-    ];
-    const cross = crossRows.map(([label, u, y]) =>
-      kv(label, esc(u.value) + "百万台 " + pctSpan(asChangePct(y.value, y.metric)), linkify(u.source_url, "出典"))
-    ).join("");
+    const providers = [["IDC", idcU, idcY], ["Gartner", gU, gY], ["Omdia", oU, oY]];
+    const periods = [...new Set(byPeriod(gU.concat(oU)).map((r) => r.period))].reverse();
+    const cross = periods.map((p) => {
+      const rows = providers.map(([label, units, growth]) => {
+        const u = use(findPeriod(units, p));
+        if (!u) return "";
+        const y = use(findPeriod(growth, p));
+        return kv(label, esc(u.value) + "百万台 " + (y ? pctSpan(asChangePct(y.value, y.metric)) : ""),
+          linkify(u.source_url, "出典"));
+      }).join("");
+      return card(quarterParts(p).text + "の世界出荷", '<div class="rows">' + rows + "</div>");
+    }).join("");
 
     const links = [];
     idcY.forEach((r) => {
@@ -1046,7 +1074,7 @@
         legend(["世界（IDC）", "日本（JEITA）"]) + '<div class="chart" id="chart-world"></div>' + caption(cap, links))
       + card("台数の対照", '<div class="rows">' + compare + "</div>"
         + '<p class="note">IDCは全世界のPC、JEITAは会員企業の国内出荷で、集計範囲が違います。台数どうしは比べず、前年同期比の動きを並べています。</p>')
-      + card("2026年7-9月の世界出荷", '<div class="rows">' + cross + "</div>")
+      + cross
       + "</section>";
   }
 
