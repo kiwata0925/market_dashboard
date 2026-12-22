@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-22T09:56:42+09:00",
+  "updated_at": "2026-12-22T10:07:49+09:00",
   "timezone": "Asia/Tokyo",
   "source": "notion",
   "notion_page_id": "42ec9a8661138146b27cfd618b56e5f6",
-  "row_count": 677,
+  "row_count": 729,
   "rows": [
     {
       "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
@@ -798,6 +798,42 @@
       "retrieved": "2026-12-06"
     },
     {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR4-3200 16GB×2枚組 平均値",
+      "period": "調査日終了 2026-12-05",
+      "value": "34,113",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2163416.html",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR4-3200 16GB×2枚組 最安値",
+      "period": "調査日終了 2026-12-05",
+      "value": "30,980",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2163416.html",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR5-6000 16GB×2枚組 平均値",
+      "period": "調査日終了 2026-12-05",
+      "value": "77,035",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2163416.html",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR5-6000 16GB×2枚組 最安値",
+      "period": "調査日終了 2026-12-05",
+      "value": "72,980",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2163416.html",
+      "retrieved": "2026-12-22"
+    },
+    {
       "section": "2. DRAM 契約・スポット(TrendForce 公開価格表)",
       "metric": "DDR3 4Gb 512Mx8 1600/1866 スポット平均",
       "period": "2026-12-04 18:10(GMT+8)",
@@ -832,6 +868,150 @@
       "unit": "USD(前セッション比 -0.80%)",
       "source_url": "https://www.trendforce.com/price/dram/dram_spot",
       "retrieved": "2026-12-06"
+    },
+    {
+      "section": "2. DRAM 契約・スポット(TrendForce 公開価格表)",
+      "metric": "DDR3 4Gb 512Mx8 1600/1866 スポット平均",
+      "period": "2026-12-16（日次、GMT+8）",
+      "value": "14.030",
+      "unit": "USD(前セッション比 +0.97%)",
+      "source_url": "https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?PU=1002&SN=2459546002",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "section": "2. DRAM 契約・スポット(TrendForce 公開価格表)",
+      "metric": "DDR4 16Gb(2Gx8) 3200 スポット平均",
+      "period": "2026-12-16（日次、GMT+8）",
+      "value": "68.500",
+      "unit": "USD(前セッション比 -0.73%)",
+      "source_url": "https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?PU=1002&SN=2459546002",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "section": "2. DRAM 契約・スポット(TrendForce 公開価格表)",
+      "metric": "DDR4 8Gb(1Gx8) 3200 スポット平均",
+      "period": "2026-12-16（日次、GMT+8）",
+      "value": "39.800",
+      "unit": "USD(前セッション比 -0.85%)",
+      "source_url": "https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?PU=1002&SN=2459546002",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "section": "2. DRAM 契約・スポット(TrendForce 公開価格表)",
+      "metric": "DDR5 16Gb(2Gx8) 4800/5600 スポット平均",
+      "period": "2026-12-16（日次、GMT+8）",
+      "value": "52.500",
+      "unit": "USD(前セッション比 -1.32%)",
+      "source_url": "https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?PU=1002&SN=2459546002",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "section": "2. DRAM 契約・スポット(TrendForce 公開価格表)",
+      "metric": "DDR3 4Gb 512Mx8 1600/1866 スポット平均",
+      "period": "2026-12-17（日次、GMT+8）",
+      "value": "13.891",
+      "unit": "USD(前セッション比 -0.99%)",
+      "source_url": "https://ww2.money-link.com.tw/RealtimeNews/NewsContent.aspx?PU=1002&SN=2460122002",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "section": "2. DRAM 契約・スポット(TrendForce 公開価格表)",
+      "metric": "DDR4 16Gb(2Gx8) 3200 スポット平均",
+      "period": "2026-12-17（日次、GMT+8）",
+      "value": "67.500",
+      "unit": "USD(前セッション比 -1.46%)",
+      "source_url": "https://ww2.money-link.com.tw/RealtimeNews/NewsContent.aspx?PU=1002&SN=2460122002",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "section": "2. DRAM 契約・スポット(TrendForce 公開価格表)",
+      "metric": "DDR4 8Gb(1Gx8) 3200 スポット平均",
+      "period": "2026-12-17（日次、GMT+8）",
+      "value": "39.360",
+      "unit": "USD(前セッション比 -1.11%)",
+      "source_url": "https://ww2.money-link.com.tw/RealtimeNews/NewsContent.aspx?PU=1002&SN=2460122002",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "section": "2. DRAM 契約・スポット(TrendForce 公開価格表)",
+      "metric": "DDR5 16Gb(2Gx8) 4800/5600 スポット平均",
+      "period": "2026-12-17（日次、GMT+8）",
+      "value": "52.000",
+      "unit": "USD(前セッション比 -0.95%)",
+      "source_url": "https://ww2.money-link.com.tw/RealtimeNews/NewsContent.aspx?PU=1002&SN=2460122002",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "section": "2. DRAM 契約・スポット(TrendForce 公開価格表)",
+      "metric": "DDR3 4Gb 512Mx8 1600/1866 スポット平均",
+      "period": "2026-12-18 18:10(GMT+8)",
+      "value": "13.849",
+      "unit": "USD(前セッション比 -0.30%)",
+      "source_url": "https://www.trendforce.com/price/dram/gddr_spot",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "section": "2. DRAM 契約・スポット(TrendForce 公開価格表)",
+      "metric": "DDR4 16Gb(2Gx8) 3200 スポット平均",
+      "period": "2026-12-18 18:10(GMT+8)",
+      "value": "67.00",
+      "unit": "USD(前セッション比 -0.74%)",
+      "source_url": "https://www.trendforce.com/price/dram/gddr_spot",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "section": "2. DRAM 契約・スポット(TrendForce 公開価格表)",
+      "metric": "DDR4 8Gb(1Gx8) 3200 スポット平均",
+      "period": "2026-12-18 18:10(GMT+8)",
+      "value": "39.00",
+      "unit": "USD(前セッション比 -0.92%)",
+      "source_url": "https://www.trendforce.com/price/dram/gddr_spot",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "section": "2. DRAM 契約・スポット(TrendForce 公開価格表)",
+      "metric": "DDR5 16Gb(2Gx8) 4800/5600 スポット平均",
+      "period": "2026-12-18 18:10(GMT+8)",
+      "value": "51.333",
+      "unit": "USD(前セッション比 -1.28%)",
+      "source_url": "https://www.trendforce.com/price/dram/gddr_spot",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "section": "2. DRAM 契約・スポット(TrendForce 公開価格表)",
+      "metric": "DDR3 4Gb 512Mx8 1600/1866 スポット平均",
+      "period": "2026-12-21 18:10(GMT+8)",
+      "value": "13.849",
+      "unit": "USD(前セッション比 0.00%)",
+      "source_url": "https://www.trendforce.com/price/dram/dram_spot",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "section": "2. DRAM 契約・スポット(TrendForce 公開価格表)",
+      "metric": "DDR4 16Gb(2Gx8) 3200 スポット平均",
+      "period": "2026-12-21 18:10(GMT+8)",
+      "value": "66.25",
+      "unit": "USD(前セッション比 -1.12%)",
+      "source_url": "https://www.trendforce.com/price/dram/dram_spot",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "section": "2. DRAM 契約・スポット(TrendForce 公開価格表)",
+      "metric": "DDR4 8Gb(1Gx8) 3200 スポット平均",
+      "period": "2026-12-21 18:10(GMT+8)",
+      "value": "38.80",
+      "unit": "USD(前セッション比 -0.51%)",
+      "source_url": "https://www.trendforce.com/price/dram/dram_spot",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "section": "2. DRAM 契約・スポット(TrendForce 公開価格表)",
+      "metric": "DDR5 16Gb(2Gx8) 4800/5600 スポット平均",
+      "period": "2026-12-21 18:10(GMT+8)",
+      "value": "50.833",
+      "unit": "USD(前セッション比 -0.97%)",
+      "source_url": "https://www.trendforce.com/price/dram/dram_spot",
+      "retrieved": "2026-12-22"
     },
     {
       "section": "2. DRAM 契約・スポット(TrendForce 公開価格表)",
@@ -949,6 +1129,33 @@
       "unit": "USD(前セッション比 +0.30%)",
       "source_url": "https://www.trendforce.com/price/flash/flash_spot",
       "retrieved": "2026-12-06"
+    },
+    {
+      "section": "3. NAND Flash(TrendForce 公開価格表)",
+      "metric": "256Gb TLC ウエハースポット 平均",
+      "period": "2026-12-14 14:40(GMT+8)",
+      "value": "11.571",
+      "unit": "USD(前セッション比 -8.86%)",
+      "source_url": "https://www.trendforce.com/price/flash/flash_spot",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "section": "3. NAND Flash(TrendForce 公開価格表)",
+      "metric": "512Gb TLC ウエハースポット 平均",
+      "period": "2026-12-14 14:40(GMT+8)",
+      "value": "9.375",
+      "unit": "USD(前セッション比 -6.89%)",
+      "source_url": "https://www.trendforce.com/price/flash/flash_spot",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "section": "3. NAND Flash(TrendForce 公開価格表)",
+      "metric": "MLC 64Gb 8GBx8 スポット平均",
+      "period": "2026-12-14 14:40(GMT+8)",
+      "value": "45.333",
+      "unit": "USD(前セッション比 +0.55%)",
+      "source_url": "https://www.trendforce.com/price/flash/flash_spot",
+      "retrieved": "2026-12-22"
     },
     {
       "section": "4. メモリ 契約価格 前期比予測・業界売上(TrendForce)",
@@ -2265,6 +2472,42 @@
       "retrieved": "2026-12-06"
     },
     {
+      "section": "5. 国内PC出荷(JEITA 月次・2024年1月〜)",
+      "metric": "国内PC出荷台数",
+      "period": "2026-11",
+      "value": "303",
+      "unit": "千台",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/pc/2026/11.html",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "section": "5. 国内PC出荷(JEITA 月次・2024年1月〜)",
+      "metric": "国内PC出荷台数 前年比(前年同月=100)",
+      "period": "2026-11",
+      "value": "41.3",
+      "unit": "%",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/pc/2026/11.html",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "section": "5. 国内PC出荷(JEITA 月次・2024年1月〜)",
+      "metric": "国内PC出荷金額",
+      "period": "2026-11",
+      "value": "633",
+      "unit": "億円",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/pc/2026/11.html",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "section": "5. 国内PC出荷(JEITA 月次・2024年1月〜)",
+      "metric": "国内PC出荷金額 前年比(前年同月=100)",
+      "period": "2026-11",
+      "value": "80.2",
+      "unit": "%",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/pc/2026/11.html",
+      "retrieved": "2026-12-22"
+    },
+    {
       "section": "6. 国内PC出荷 暦四半期・最新月内訳(JEITA)",
       "metric": "国内PC出荷台数 前年比(前年同期=100)",
       "period": "2025-4Q(10-12月)",
@@ -2425,6 +2668,24 @@
       "unit": "千台",
       "source_url": "https://www.jeita.or.jp/japanese/stat/pc/2026/10.html",
       "retrieved": "2026-12-06"
+    },
+    {
+      "section": "6. 国内PC出荷 暦四半期・最新月内訳(JEITA)",
+      "metric": "国内PC出荷 2026年11月 デスクトップ台数",
+      "period": "2026-11",
+      "value": "46 (前年比 55.2%)",
+      "unit": "千台",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/pc/2026/11.html",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "section": "6. 国内PC出荷 暦四半期・最新月内訳(JEITA)",
+      "metric": "国内PC出荷 2026年11月 ノート型台数",
+      "period": "2026-11",
+      "value": "257 (前年比 39.5%)",
+      "unit": "千台",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/pc/2026/11.html",
+      "retrieved": "2026-12-22"
     },
     {
       "section": "7. 世界PC出荷(IDC / Gartner / Omdia)",
@@ -3033,10 +3294,10 @@
       "section": "10. プリンター(JEITA / IDC)",
       "metric": "プリンター出荷台数 合計(JEITA)",
       "period": "2026-1Q",
-      "value": "10,842,987",
+      "value": "10,900,324",
       "unit": "台",
       "source_url": "https://www.jeita.or.jp/japanese/stat/printer/2026.html",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-22"
     },
     {
       "section": "10. プリンター(JEITA / IDC)",
@@ -3069,10 +3330,10 @@
       "section": "10. プリンター(JEITA / IDC)",
       "metric": "プリンター出荷台数 海外向け(JEITA)",
       "period": "2026-1Q",
-      "value": "10,056,686",
+      "value": "10,114,023",
       "unit": "台",
       "source_url": "https://www.jeita.or.jp/japanese/stat/printer/2026.html",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-22"
     },
     {
       "section": "10. プリンター(JEITA / IDC)",
@@ -3087,10 +3348,10 @@
       "section": "10. プリンター(JEITA / IDC)",
       "metric": "プリンター出荷台数 合計(JEITA)",
       "period": "2026-2Q",
-      "value": "10,901,406",
+      "value": "10,994,276",
       "unit": "台",
       "source_url": "https://www.jeita.or.jp/japanese/stat/printer/2026.html",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-22"
     },
     {
       "section": "10. プリンター(JEITA / IDC)",
@@ -3114,19 +3375,19 @@
       "section": "10. プリンター(JEITA / IDC)",
       "metric": "プリンター出荷台数 海外向け 前年度比(前年同期=100)",
       "period": "2026-2Q",
-      "value": "88",
+      "value": "89",
       "unit": "%",
       "source_url": "https://www.jeita.or.jp/japanese/stat/printer/2026.html",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-22"
     },
     {
       "section": "10. プリンター(JEITA / IDC)",
       "metric": "プリンター出荷台数 海外向け(JEITA)",
       "period": "2026-2Q",
-      "value": "10,210,421",
+      "value": "10,303,291",
       "unit": "台",
       "source_url": "https://www.jeita.or.jp/japanese/stat/printer/2026.html",
-      "retrieved": "2026-12-06"
+      "retrieved": "2026-12-22"
     },
     {
       "section": "10. プリンター(JEITA / IDC)",
@@ -3145,6 +3406,60 @@
       "unit": "十億USD",
       "source_url": "https://www.idc.com/resource-center/press-releases/ink-tank-growth-a-bright-spot-in-q2-as-worldwide-hardcopy-peripherals-decline-overall/",
       "retrieved": "2026-12-06"
+    },
+    {
+      "section": "10. プリンター(JEITA / IDC)",
+      "metric": "プリンター出荷台数 合計 前年度比(前年同期=100)",
+      "period": "2026-3Q",
+      "value": "104",
+      "unit": "%",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/printer/2026.html",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "section": "10. プリンター(JEITA / IDC)",
+      "metric": "プリンター出荷台数 合計(JEITA)",
+      "period": "2026-3Q",
+      "value": "13,527,351",
+      "unit": "台",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/printer/2026.html",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "section": "10. プリンター(JEITA / IDC)",
+      "metric": "プリンター出荷台数 日本向け 前年度比(前年同期=100)",
+      "period": "2026-3Q",
+      "value": "82",
+      "unit": "%",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/printer/2026.html",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "section": "10. プリンター(JEITA / IDC)",
+      "metric": "プリンター出荷台数 日本向け(JEITA)",
+      "period": "2026-3Q",
+      "value": "797,762",
+      "unit": "台",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/printer/2026.html",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "section": "10. プリンター(JEITA / IDC)",
+      "metric": "プリンター出荷台数 海外向け 前年度比(前年同期=100)",
+      "period": "2026-3Q",
+      "value": "105",
+      "unit": "%",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/printer/2026.html",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "section": "10. プリンター(JEITA / IDC)",
+      "metric": "プリンター出荷台数 海外向け(JEITA)",
+      "period": "2026-3Q",
+      "value": "12,729,589",
+      "unit": "台",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/printer/2026.html",
+      "retrieved": "2026-12-22"
     },
     {
       "section": "10. プリンター(JEITA / IDC)",
@@ -3577,6 +3892,24 @@
       "unit": "%",
       "source_url": "https://www.jeita.or.jp/japanese/stat/shipment/2026/10.html",
       "retrieved": "2026-12-06"
+    },
+    {
+      "section": "11. 車載(JEITA カーAVC機器 国内出荷金額 / 国内新車販売)",
+      "metric": "カーAVC機器 国内出荷金額",
+      "period": "2026-11",
+      "value": "375",
+      "unit": "億円",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/shipment/2026/11.html",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "section": "11. 車載(JEITA カーAVC機器 国内出荷金額 / 国内新車販売)",
+      "metric": "カーAVC機器 国内出荷金額 前年比(前年同月=100)",
+      "period": "2026-11",
+      "value": "98.8",
+      "unit": "%",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/shipment/2026/11.html",
+      "retrieved": "2026-12-22"
     },
     {
       "section": "11. 車載(JEITA カーAVC機器 国内出荷金額 / 国内新車販売)",
@@ -5836,6 +6169,141 @@
       "unit": "2020年=100",
       "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2500850043",
       "retrieved": "2026-12-10"
+    },
+    {
+      "section": "14. 消費者物価指数（PC・カメラ・プリンター）",
+      "metric": "CPI カメラ 前年同月比",
+      "period": "2026-11（全国）",
+      "value": "-1.8（指数99.0、2025年=100）",
+      "unit": "%",
+      "source_url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040541455&fileKind=0",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "section": "14. 消費者物価指数（PC・カメラ・プリンター）",
+      "metric": "CPI タブレット 前年同月比",
+      "period": "2026-11（全国）",
+      "value": "+33.3（指数122.6、2025年=100）",
+      "unit": "%",
+      "source_url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040541455&fileKind=0",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "section": "14. 消費者物価指数（PC・カメラ・プリンター）",
+      "metric": "CPI デスクトップPC 前年同月比",
+      "period": "2026-11（全国）",
+      "value": "-7.4（指数90.9、2025年=100）",
+      "unit": "%",
+      "source_url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040541455&fileKind=0",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "section": "14. 消費者物価指数（PC・カメラ・プリンター）",
+      "metric": "CPI ノートPC 前年同月比",
+      "period": "2026-11（全国）",
+      "value": "+6.5（指数102.1、2025年=100）",
+      "unit": "%",
+      "source_url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040541455&fileKind=0",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "section": "14. 消費者物価指数（PC・カメラ・プリンター）",
+      "metric": "CPI プリンタ 前年同月比",
+      "period": "2026-11（全国）",
+      "value": "-1.2（指数99.7、2025年=100）",
+      "unit": "%",
+      "source_url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040541455&fileKind=0",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "section": "14. 消費者物価指数（PC・カメラ・プリンター）",
+      "metric": "CPI プリンタ用インク 前年同月比",
+      "period": "2026-11（全国）",
+      "value": "+5.6（指数106.3、2025年=100）",
+      "unit": "%",
+      "source_url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040541455&fileKind=0",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "section": "14. 消費者物価指数（PC・カメラ・プリンター）",
+      "metric": "CPI 教養娯楽用耐久財 前年同月比",
+      "period": "2026-11（全国）",
+      "value": "+9.9（指数106.7、2025年=100）",
+      "unit": "%",
+      "source_url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040541455&fileKind=0",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "section": "14. 消費者物価指数（PC・カメラ・プリンター）",
+      "metric": "CPI ノートPC 前年同月比",
+      "period": "2026-11（東京都区部・確報）",
+      "value": "+6.5（指数102.1、2025年=100）",
+      "unit": "%",
+      "source_url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040541467&fileKind=0",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "section": "14. 消費者物価指数（PC・カメラ・プリンター）",
+      "metric": "CPI 教養娯楽用耐久財 前年同月比",
+      "period": "2026-11（東京都区部・確報）",
+      "value": "+8.6（指数104.6、2025年=100）",
+      "unit": "%",
+      "source_url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040541467&fileKind=0",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "section": "15. 国内PC出荷（MM総研）",
+      "metric": "国内PC出荷台数 前年度同期比(MM総研)",
+      "period": "2026年度上期(4-9月)",
+      "value": "-30.9",
+      "unit": "%",
+      "source_url": "https://www.m2ri.jp/release/detail.html?id=758",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "section": "15. 国内PC出荷（MM総研）",
+      "metric": "国内PC出荷台数(MM総研)",
+      "period": "2026年度上期(4-9月)",
+      "value": "688.0",
+      "unit": "万台",
+      "source_url": "https://www.m2ri.jp/release/detail.html?id=758",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "section": "15. 国内PC出荷（MM総研）",
+      "metric": "国内PC平均出荷単価 前年度同期比(MM総研)",
+      "period": "2026年度上期(4-9月)",
+      "value": "+28.9",
+      "unit": "%",
+      "source_url": "https://www.m2ri.jp/release/detail.html?id=758",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "section": "15. 国内PC出荷（MM総研）",
+      "metric": "国内PC平均出荷単価(MM総研)",
+      "period": "2026年度上期(4-9月)",
+      "value": "14.7",
+      "unit": "万円",
+      "source_url": "https://www.m2ri.jp/release/detail.html?id=758",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "section": "15. 国内PC出荷（MM総研）",
+      "metric": "国内PC出荷台数 前年度比(MM総研)",
+      "period": "2026年度（予測）",
+      "value": "-34.9",
+      "unit": "%",
+      "source_url": "https://www.m2ri.jp/release/detail.html?id=758",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "section": "15. 国内PC出荷（MM総研）",
+      "metric": "国内PC出荷台数(MM総研)",
+      "period": "2026年度（予測）",
+      "value": "1221.5",
+      "unit": "万台",
+      "source_url": "https://www.m2ri.jp/release/detail.html?id=758",
+      "retrieved": "2026-12-22"
     },
     {
       "section": "2026-12-11 追記: 日銀 企業物価指数 2026年11月速報（発表日2026-12-10）",
