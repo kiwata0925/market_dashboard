@@ -1,10 +1,46 @@
 {
-  "updated_at": "2026-12-07T14:40:08+09:00",
+  "updated_at": "2026-12-22T09:49:35+09:00",
   "timezone": "Asia/Tokyo",
   "source": "notion",
   "notion_page_id": "42ec9a8661138146b27cfd618b56e5f6",
-  "row_count": 394,
+  "row_count": 673,
   "rows": [
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR4-3200 16GB×2枚組 平均値",
+      "period": "調査日 2025-11-08〜2025-11-22（11月後半）",
+      "value": "23,825",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2066586.html",
+      "retrieved": "2026-12-09"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR4-3200 16GB×2枚組 最安値",
+      "period": "調査日 2025-11-08〜2025-11-22（11月後半）",
+      "value": "17,950",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2066586.html",
+      "retrieved": "2026-12-09"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR5-6000 16GB×2枚組 平均値",
+      "period": "調査日 2025-11-08〜2025-11-22（11月後半）",
+      "value": "31,303",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2066586.html",
+      "retrieved": "2026-12-09"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR5-6000 16GB×2枚組 最安値",
+      "period": "調査日 2025-11-08〜2025-11-22（11月後半）",
+      "value": "19,180",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2066586.html",
+      "retrieved": "2026-12-09"
+    },
     {
       "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
       "metric": "DDR4-3200 16GB×2枚組 平均値",
@@ -3550,6 +3586,2481 @@
       "unit": "台",
       "source_url": "https://jen.jiji.com/business/industry/2026120200288/",
       "retrieved": "2026-12-06"
+    },
+    {
+      "section": "12. 輸入物価指数(日銀 企業物価指数・2020年平均=100)",
+      "metric": "輸入物価 モス型メモリ集積回路(円ベース)",
+      "period": "2024-10",
+      "value": "128.5",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2600850005",
+      "retrieved": "2026-12-08"
+    },
+    {
+      "section": "12. 輸入物価指数(日銀 企業物価指数・2020年平均=100)",
+      "metric": "輸入物価 モス型メモリ集積回路(契約通貨ベース)",
+      "period": "2024-10",
+      "value": "91.8",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2500850005",
+      "retrieved": "2026-12-08"
+    },
+    {
+      "section": "12. 輸入物価指数(日銀 企業物価指数・2020年平均=100)",
+      "metric": "輸入物価 電気・電子機器(円ベース)",
+      "period": "2024-10",
+      "value": "131",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2600820001",
+      "retrieved": "2026-12-08"
+    },
+    {
+      "section": "12. 輸入物価指数(日銀 企業物価指数・2020年平均=100)",
+      "metric": "輸入物価 電気・電子機器(契約通貨ベース)",
+      "period": "2024-10",
+      "value": "102.2",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2500820001",
+      "retrieved": "2026-12-08"
+    },
+    {
+      "section": "12. 輸入物価指数(日銀 企業物価指数・2020年平均=100)",
+      "metric": "輸入物価 モス型メモリ集積回路(円ベース)",
+      "period": "2024-11",
+      "value": "130.4",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2600850005",
+      "retrieved": "2026-12-08"
+    },
+    {
+      "section": "12. 輸入物価指数(日銀 企業物価指数・2020年平均=100)",
+      "metric": "輸入物価 モス型メモリ集積回路(契約通貨ベース)",
+      "period": "2024-11",
+      "value": "90.6",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2500850005",
+      "retrieved": "2026-12-08"
+    },
+    {
+      "section": "12. 輸入物価指数(日銀 企業物価指数・2020年平均=100)",
+      "metric": "輸入物価 電気・電子機器(円ベース)",
+      "period": "2024-11",
+      "value": "133.4",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2600820001",
+      "retrieved": "2026-12-08"
+    },
+    {
+      "section": "12. 輸入物価指数(日銀 企業物価指数・2020年平均=100)",
+      "metric": "輸入物価 電気・電子機器(契約通貨ベース)",
+      "period": "2024-11",
+      "value": "102",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2500820001",
+      "retrieved": "2026-12-08"
+    },
+    {
+      "section": "12. 輸入物価指数(日銀 企業物価指数・2020年平均=100)",
+      "metric": "輸入物価 モス型メモリ集積回路(円ベース)",
+      "period": "2024-12",
+      "value": "127.1",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2600850005",
+      "retrieved": "2026-12-08"
+    },
+    {
+      "section": "12. 輸入物価指数(日銀 企業物価指数・2020年平均=100)",
+      "metric": "輸入物価 モス型メモリ集積回路(契約通貨ベース)",
+      "period": "2024-12",
+      "value": "88.3",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2500850005",
+      "retrieved": "2026-12-08"
+    },
+    {
+      "section": "12. 輸入物価指数(日銀 企業物価指数・2020年平均=100)",
+      "metric": "輸入物価 電気・電子機器(円ベース)",
+      "period": "2024-12",
+      "value": "133",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2600820001",
+      "retrieved": "2026-12-08"
+    },
+    {
+      "section": "12. 輸入物価指数(日銀 企業物価指数・2020年平均=100)",
+      "metric": "輸入物価 電気・電子機器(契約通貨ベース)",
+      "period": "2024-12",
+      "value": "101.8",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2500820001",
+      "retrieved": "2026-12-08"
+    },
+    {
+      "section": "12. 輸入物価指数(日銀 企業物価指数・2020年平均=100)",
+      "metric": "輸入物価 モス型メモリ集積回路(円ベース)",
+      "period": "2025-01",
+      "value": "123.5",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2600850005",
+      "retrieved": "2026-12-08"
+    },
+    {
+      "section": "12. 輸入物価指数(日銀 企業物価指数・2020年平均=100)",
+      "metric": "輸入物価 モス型メモリ集積回路(契約通貨ベース)",
+      "period": "2025-01",
+      "value": "84.3",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2500850005",
+      "retrieved": "2026-12-08"
+    },
+    {
+      "section": "12. 輸入物価指数(日銀 企業物価指数・2020年平均=100)",
+      "metric": "輸入物価 電気・電子機器(円ベース)",
+      "period": "2025-01",
+      "value": "134.7",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2600820001",
+      "retrieved": "2026-12-08"
+    },
+    {
+      "section": "12. 輸入物価指数(日銀 企業物価指数・2020年平均=100)",
+      "metric": "輸入物価 電気・電子機器(契約通貨ベース)",
+      "period": "2025-01",
+      "value": "101.8",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2500820001",
+      "retrieved": "2026-12-08"
+    },
+    {
+      "section": "12. 輸入物価指数(日銀 企業物価指数・2020年平均=100)",
+      "metric": "輸入物価 モス型メモリ集積回路(円ベース)",
+      "period": "2025-02",
+      "value": "119.1",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2600850005",
+      "retrieved": "2026-12-08"
+    },
+    {
+      "section": "12. 輸入物価指数(日銀 企業物価指数・2020年平均=100)",
+      "metric": "輸入物価 モス型メモリ集積回路(契約通貨ベース)",
+      "period": "2025-02",
+      "value": "83.7",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2500850005",
+      "retrieved": "2026-12-08"
+    },
+    {
+      "section": "12. 輸入物価指数(日銀 企業物価指数・2020年平均=100)",
+      "metric": "輸入物価 電気・電子機器(円ベース)",
+      "period": "2025-02",
+      "value": "129.7",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2600820001",
+      "retrieved": "2026-12-08"
+    },
+    {
+      "section": "12. 輸入物価指数(日銀 企業物価指数・2020年平均=100)",
+      "metric": "輸入物価 電気・電子機器(契約通貨ベース)",
+      "period": "2025-02",
+      "value": "100.2",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2500820001",
+      "retrieved": "2026-12-08"
+    },
+    {
+      "section": "12. 輸入物価指数(日銀 企業物価指数・2020年平均=100)",
+      "metric": "輸入物価 モス型メモリ集積回路(円ベース)",
+      "period": "2025-03",
+      "value": "115.4",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2600850005",
+      "retrieved": "2026-12-08"
+    },
+    {
+      "section": "12. 輸入物価指数(日銀 企業物価指数・2020年平均=100)",
+      "metric": "輸入物価 モス型メモリ集積回路(契約通貨ベース)",
+      "period": "2025-03",
+      "value": "82.7",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2500850005",
+      "retrieved": "2026-12-08"
+    },
+    {
+      "section": "12. 輸入物価指数(日銀 企業物価指数・2020年平均=100)",
+      "metric": "輸入物価 電気・電子機器(円ベース)",
+      "period": "2025-03",
+      "value": "127.9",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2600820001",
+      "retrieved": "2026-12-08"
+    },
+    {
+      "section": "12. 輸入物価指数(日銀 企業物価指数・2020年平均=100)",
+      "metric": "輸入物価 電気・電子機器(契約通貨ベース)",
+      "period": "2025-03",
+      "value": "100.1",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2500820001",
+      "retrieved": "2026-12-08"
+    },
+    {
+      "section": "12. 輸入物価指数(日銀 企業物価指数・2020年平均=100)",
+      "metric": "輸入物価 モス型メモリ集積回路(円ベース)",
+      "period": "2025-04",
+      "value": "113.4",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2600850005",
+      "retrieved": "2026-12-08"
+    },
+    {
+      "section": "12. 輸入物価指数(日銀 企業物価指数・2020年平均=100)",
+      "metric": "輸入物価 モス型メモリ集積回路(契約通貨ベース)",
+      "period": "2025-04",
+      "value": "83.9",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2500850005",
+      "retrieved": "2026-12-08"
+    },
+    {
+      "section": "12. 輸入物価指数(日銀 企業物価指数・2020年平均=100)",
+      "metric": "輸入物価 電気・電子機器(円ベース)",
+      "period": "2025-04",
+      "value": "124.3",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2600820001",
+      "retrieved": "2026-12-08"
+    },
+    {
+      "section": "12. 輸入物価指数(日銀 企業物価指数・2020年平均=100)",
+      "metric": "輸入物価 電気・電子機器(契約通貨ベース)",
+      "period": "2025-04",
+      "value": "99.6",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2500820001",
+      "retrieved": "2026-12-08"
+    },
+    {
+      "section": "12. 輸入物価指数(日銀 企業物価指数・2020年平均=100)",
+      "metric": "輸入物価 モス型メモリ集積回路(円ベース)",
+      "period": "2025-05",
+      "value": "114.5",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2600850005",
+      "retrieved": "2026-12-08"
+    },
+    {
+      "section": "12. 輸入物価指数(日銀 企業物価指数・2020年平均=100)",
+      "metric": "輸入物価 モス型メモリ集積回路(契約通貨ベース)",
+      "period": "2025-05",
+      "value": "84.5",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2500850005",
+      "retrieved": "2026-12-08"
+    },
+    {
+      "section": "12. 輸入物価指数(日銀 企業物価指数・2020年平均=100)",
+      "metric": "輸入物価 電気・電子機器(円ベース)",
+      "period": "2025-05",
+      "value": "124.8",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2600820001",
+      "retrieved": "2026-12-08"
+    },
+    {
+      "section": "12. 輸入物価指数(日銀 企業物価指数・2020年平均=100)",
+      "metric": "輸入物価 電気・電子機器(契約通貨ベース)",
+      "period": "2025-05",
+      "value": "99.8",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2500820001",
+      "retrieved": "2026-12-08"
+    },
+    {
+      "section": "12. 輸入物価指数(日銀 企業物価指数・2020年平均=100)",
+      "metric": "輸入物価 モス型メモリ集積回路(円ベース)",
+      "period": "2025-06",
+      "value": "119.2",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2600850005",
+      "retrieved": "2026-12-08"
+    },
+    {
+      "section": "12. 輸入物価指数(日銀 企業物価指数・2020年平均=100)",
+      "metric": "輸入物価 モス型メモリ集積回路(契約通貨ベース)",
+      "period": "2025-06",
+      "value": "88.1",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2500850005",
+      "retrieved": "2026-12-08"
+    },
+    {
+      "section": "12. 輸入物価指数(日銀 企業物価指数・2020年平均=100)",
+      "metric": "輸入物価 電気・電子機器(円ベース)",
+      "period": "2025-06",
+      "value": "124.8",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2600820001",
+      "retrieved": "2026-12-08"
+    },
+    {
+      "section": "12. 輸入物価指数(日銀 企業物価指数・2020年平均=100)",
+      "metric": "輸入物価 電気・電子機器(契約通貨ベース)",
+      "period": "2025-06",
+      "value": "99.8",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2500820001",
+      "retrieved": "2026-12-08"
+    },
+    {
+      "section": "12. 輸入物価指数(日銀 企業物価指数・2020年平均=100)",
+      "metric": "輸入物価 モス型メモリ集積回路(円ベース)",
+      "period": "2025-07",
+      "value": "124.5",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2600850005",
+      "retrieved": "2026-12-08"
+    },
+    {
+      "section": "12. 輸入物価指数(日銀 企業物価指数・2020年平均=100)",
+      "metric": "輸入物価 モス型メモリ集積回路(契約通貨ベース)",
+      "period": "2025-07",
+      "value": "90.7",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2500850005",
+      "retrieved": "2026-12-08"
+    },
+    {
+      "section": "12. 輸入物価指数(日銀 企業物価指数・2020年平均=100)",
+      "metric": "輸入物価 電気・電子機器(円ベース)",
+      "period": "2025-07",
+      "value": "126.3",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2600820001",
+      "retrieved": "2026-12-08"
+    },
+    {
+      "section": "12. 輸入物価指数(日銀 企業物価指数・2020年平均=100)",
+      "metric": "輸入物価 電気・電子機器(契約通貨ベース)",
+      "period": "2025-07",
+      "value": "99.9",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2500820001",
+      "retrieved": "2026-12-08"
+    },
+    {
+      "section": "12. 輸入物価指数(日銀 企業物価指数・2020年平均=100)",
+      "metric": "輸入物価 モス型メモリ集積回路(円ベース)",
+      "period": "2025-08",
+      "value": "125.4",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2600850005",
+      "retrieved": "2026-12-08"
+    },
+    {
+      "section": "12. 輸入物価指数(日銀 企業物価指数・2020年平均=100)",
+      "metric": "輸入物価 モス型メモリ集積回路(契約通貨ベース)",
+      "period": "2025-08",
+      "value": "90.8",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2500850005",
+      "retrieved": "2026-12-08"
+    },
+    {
+      "section": "12. 輸入物価指数(日銀 企業物価指数・2020年平均=100)",
+      "metric": "輸入物価 電気・電子機器(円ベース)",
+      "period": "2025-08",
+      "value": "126.7",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2600820001",
+      "retrieved": "2026-12-08"
+    },
+    {
+      "section": "12. 輸入物価指数(日銀 企業物価指数・2020年平均=100)",
+      "metric": "輸入物価 電気・電子機器(契約通貨ベース)",
+      "period": "2025-08",
+      "value": "99.7",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2500820001",
+      "retrieved": "2026-12-08"
+    },
+    {
+      "section": "12. 輸入物価指数(日銀 企業物価指数・2020年平均=100)",
+      "metric": "輸入物価 モス型メモリ集積回路(円ベース)",
+      "period": "2025-09",
+      "value": "139",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2600850005",
+      "retrieved": "2026-12-08"
+    },
+    {
+      "section": "12. 輸入物価指数(日銀 企業物価指数・2020年平均=100)",
+      "metric": "輸入物価 モス型メモリ集積回路(契約通貨ベース)",
+      "period": "2025-09",
+      "value": "100.3",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2500850005",
+      "retrieved": "2026-12-08"
+    },
+    {
+      "section": "12. 輸入物価指数(日銀 企業物価指数・2020年平均=100)",
+      "metric": "輸入物価 電気・電子機器(円ベース)",
+      "period": "2025-09",
+      "value": "127",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2600820001",
+      "retrieved": "2026-12-08"
+    },
+    {
+      "section": "12. 輸入物価指数(日銀 企業物価指数・2020年平均=100)",
+      "metric": "輸入物価 電気・電子機器(契約通貨ベース)",
+      "period": "2025-09",
+      "value": "99.7",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2500820001",
+      "retrieved": "2026-12-08"
+    },
+    {
+      "section": "12. 輸入物価指数(日銀 企業物価指数・2020年平均=100)",
+      "metric": "輸入物価 モス型メモリ集積回路(円ベース)",
+      "period": "2025-10",
+      "value": "163.3",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2600850005",
+      "retrieved": "2026-12-08"
+    },
+    {
+      "section": "12. 輸入物価指数(日銀 企業物価指数・2020年平均=100)",
+      "metric": "輸入物価 モス型メモリ集積回路(契約通貨ベース)",
+      "period": "2025-10",
+      "value": "115.3",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2500850005",
+      "retrieved": "2026-12-08"
+    },
+    {
+      "section": "12. 輸入物価指数(日銀 企業物価指数・2020年平均=100)",
+      "metric": "輸入物価 電気・電子機器(円ベース)",
+      "period": "2025-10",
+      "value": "129.9",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2600820001",
+      "retrieved": "2026-12-08"
+    },
+    {
+      "section": "12. 輸入物価指数(日銀 企業物価指数・2020年平均=100)",
+      "metric": "輸入物価 電気・電子機器(契約通貨ベース)",
+      "period": "2025-10",
+      "value": "100.2",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2500820001",
+      "retrieved": "2026-12-08"
+    },
+    {
+      "section": "12. 輸入物価指数(日銀 企業物価指数・2020年平均=100)",
+      "metric": "輸入物価 モス型メモリ集積回路(円ベース)",
+      "period": "2025-11",
+      "value": "177.7",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2600850005",
+      "retrieved": "2026-12-08"
+    },
+    {
+      "section": "12. 輸入物価指数(日銀 企業物価指数・2020年平均=100)",
+      "metric": "輸入物価 モス型メモリ集積回路(契約通貨ベース)",
+      "period": "2025-11",
+      "value": "122.4",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2500850005",
+      "retrieved": "2026-12-08"
+    },
+    {
+      "section": "12. 輸入物価指数(日銀 企業物価指数・2020年平均=100)",
+      "metric": "輸入物価 電気・電子機器(円ベース)",
+      "period": "2025-11",
+      "value": "133.2",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2600820001",
+      "retrieved": "2026-12-08"
+    },
+    {
+      "section": "12. 輸入物価指数(日銀 企業物価指数・2020年平均=100)",
+      "metric": "輸入物価 電気・電子機器(契約通貨ベース)",
+      "period": "2025-11",
+      "value": "100.8",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2500820001",
+      "retrieved": "2026-12-08"
+    },
+    {
+      "section": "12. 輸入物価指数(日銀 企業物価指数・2020年平均=100)",
+      "metric": "輸入物価 モス型メモリ集積回路(円ベース)",
+      "period": "2025-12",
+      "value": "202.9",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2600850005",
+      "retrieved": "2026-12-08"
+    },
+    {
+      "section": "12. 輸入物価指数(日銀 企業物価指数・2020年平均=100)",
+      "metric": "輸入物価 モス型メモリ集積回路(契約通貨ベース)",
+      "period": "2025-12",
+      "value": "139",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2500850005",
+      "retrieved": "2026-12-08"
+    },
+    {
+      "section": "12. 輸入物価指数(日銀 企業物価指数・2020年平均=100)",
+      "metric": "輸入物価 電気・電子機器(円ベース)",
+      "period": "2025-12",
+      "value": "136.4",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2600820001",
+      "retrieved": "2026-12-08"
+    },
+    {
+      "section": "12. 輸入物価指数(日銀 企業物価指数・2020年平均=100)",
+      "metric": "輸入物価 電気・電子機器(契約通貨ベース)",
+      "period": "2025-12",
+      "value": "102.5",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2500820001",
+      "retrieved": "2026-12-08"
+    },
+    {
+      "section": "12. 輸入物価指数(日銀 企業物価指数・2020年平均=100)",
+      "metric": "輸入物価 モス型メモリ集積回路(円ベース)",
+      "period": "2026-01",
+      "value": "338.3",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2600850005",
+      "retrieved": "2026-12-08"
+    },
+    {
+      "section": "12. 輸入物価指数(日銀 企業物価指数・2020年平均=100)",
+      "metric": "輸入物価 モス型メモリ集積回路(契約通貨ベース)",
+      "period": "2026-01",
+      "value": "230.6",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2500850005",
+      "retrieved": "2026-12-08"
+    },
+    {
+      "section": "12. 輸入物価指数(日銀 企業物価指数・2020年平均=100)",
+      "metric": "輸入物価 電気・電子機器(円ベース)",
+      "period": "2026-01",
+      "value": "145.5",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2600820001",
+      "retrieved": "2026-12-08"
+    },
+    {
+      "section": "12. 輸入物価指数(日銀 企業物価指数・2020年平均=100)",
+      "metric": "輸入物価 電気・電子機器(契約通貨ベース)",
+      "period": "2026-01",
+      "value": "108.4",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2500820001",
+      "retrieved": "2026-12-08"
+    },
+    {
+      "section": "12. 輸入物価指数(日銀 企業物価指数・2020年平均=100)",
+      "metric": "輸入物価 モス型メモリ集積回路(円ベース)",
+      "period": "2026-02",
+      "value": "350.8",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2600850005",
+      "retrieved": "2026-12-08"
+    },
+    {
+      "section": "12. 輸入物価指数(日銀 企業物価指数・2020年平均=100)",
+      "metric": "輸入物価 モス型メモリ集積回路(契約通貨ベース)",
+      "period": "2026-02",
+      "value": "241.6",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2500850005",
+      "retrieved": "2026-12-08"
+    },
+    {
+      "section": "12. 輸入物価指数(日銀 企業物価指数・2020年平均=100)",
+      "metric": "輸入物価 電気・電子機器(円ベース)",
+      "period": "2026-02",
+      "value": "145.3",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2600820001",
+      "retrieved": "2026-12-08"
+    },
+    {
+      "section": "12. 輸入物価指数(日銀 企業物価指数・2020年平均=100)",
+      "metric": "輸入物価 電気・電子機器(契約通貨ベース)",
+      "period": "2026-02",
+      "value": "109.2",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2500820001",
+      "retrieved": "2026-12-08"
+    },
+    {
+      "section": "12. 輸入物価指数(日銀 企業物価指数・2020年平均=100)",
+      "metric": "輸入物価 モス型メモリ集積回路(円ベース)",
+      "period": "2026-03",
+      "value": "390.6",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2600850005",
+      "retrieved": "2026-12-08"
+    },
+    {
+      "section": "12. 輸入物価指数(日銀 企業物価指数・2020年平均=100)",
+      "metric": "輸入物価 モス型メモリ集積回路(契約通貨ベース)",
+      "period": "2026-03",
+      "value": "263.1",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2500850005",
+      "retrieved": "2026-12-08"
+    },
+    {
+      "section": "12. 輸入物価指数(日銀 企業物価指数・2020年平均=100)",
+      "metric": "輸入物価 電気・電子機器(円ベース)",
+      "period": "2026-03",
+      "value": "150.5",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2600820001",
+      "retrieved": "2026-12-08"
+    },
+    {
+      "section": "12. 輸入物価指数(日銀 企業物価指数・2020年平均=100)",
+      "metric": "輸入物価 電気・電子機器(契約通貨ベース)",
+      "period": "2026-03",
+      "value": "111",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2500820001",
+      "retrieved": "2026-12-08"
+    },
+    {
+      "section": "12. 輸入物価指数(日銀 企業物価指数・2020年平均=100)",
+      "metric": "輸入物価 モス型メモリ集積回路(円ベース)",
+      "period": "2026-04",
+      "value": "448.8",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2600850005",
+      "retrieved": "2026-12-08"
+    },
+    {
+      "section": "12. 輸入物価指数(日銀 企業物価指数・2020年平均=100)",
+      "metric": "輸入物価 モス型メモリ集積回路(契約通貨ベース)",
+      "period": "2026-04",
+      "value": "301",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2500850005",
+      "retrieved": "2026-12-08"
+    },
+    {
+      "section": "12. 輸入物価指数(日銀 企業物価指数・2020年平均=100)",
+      "metric": "輸入物価 電気・電子機器(円ベース)",
+      "period": "2026-04",
+      "value": "155.1",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2600820001",
+      "retrieved": "2026-12-08"
+    },
+    {
+      "section": "12. 輸入物価指数(日銀 企業物価指数・2020年平均=100)",
+      "metric": "輸入物価 電気・電子機器(契約通貨ベース)",
+      "period": "2026-04",
+      "value": "113.8",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2500820001",
+      "retrieved": "2026-12-08"
+    },
+    {
+      "section": "12. 輸入物価指数(日銀 企業物価指数・2020年平均=100)",
+      "metric": "輸入物価 モス型メモリ集積回路(円ベース)",
+      "period": "2026-05",
+      "value": "447.2",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2600850005",
+      "retrieved": "2026-12-08"
+    },
+    {
+      "section": "12. 輸入物価指数(日銀 企業物価指数・2020年平均=100)",
+      "metric": "輸入物価 モス型メモリ集積回路(契約通貨ベース)",
+      "period": "2026-05",
+      "value": "301.7",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2500850005",
+      "retrieved": "2026-12-08"
+    },
+    {
+      "section": "12. 輸入物価指数(日銀 企業物価指数・2020年平均=100)",
+      "metric": "輸入物価 電気・電子機器(円ベース)",
+      "period": "2026-05",
+      "value": "154.4",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2600820001",
+      "retrieved": "2026-12-08"
+    },
+    {
+      "section": "12. 輸入物価指数(日銀 企業物価指数・2020年平均=100)",
+      "metric": "輸入物価 電気・電子機器(契約通貨ベース)",
+      "period": "2026-05",
+      "value": "113.9",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2500820001",
+      "retrieved": "2026-12-08"
+    },
+    {
+      "section": "12. 輸入物価指数(日銀 企業物価指数・2020年平均=100)",
+      "metric": "輸入物価 モス型メモリ集積回路(円ベース)",
+      "period": "2026-06",
+      "value": "459",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2600850005",
+      "retrieved": "2026-12-08"
+    },
+    {
+      "section": "12. 輸入物価指数(日銀 企業物価指数・2020年平均=100)",
+      "metric": "輸入物価 モス型メモリ集積回路(契約通貨ベース)",
+      "period": "2026-06",
+      "value": "305.1",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2500850005",
+      "retrieved": "2026-12-08"
+    },
+    {
+      "section": "12. 輸入物価指数(日銀 企業物価指数・2020年平均=100)",
+      "metric": "輸入物価 電気・電子機器(円ベース)",
+      "period": "2026-06",
+      "value": "158.3",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2600820001",
+      "retrieved": "2026-12-08"
+    },
+    {
+      "section": "12. 輸入物価指数(日銀 企業物価指数・2020年平均=100)",
+      "metric": "輸入物価 電気・電子機器(契約通貨ベース)",
+      "period": "2026-06",
+      "value": "115.3",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2500820001",
+      "retrieved": "2026-12-08"
+    },
+    {
+      "section": "12. 輸入物価指数(日銀 企業物価指数・2020年平均=100)",
+      "metric": "輸入物価 モス型メモリ集積回路(円ベース)",
+      "period": "2026-07",
+      "value": "612.9",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2600850005",
+      "retrieved": "2026-12-08"
+    },
+    {
+      "section": "12. 輸入物価指数(日銀 企業物価指数・2020年平均=100)",
+      "metric": "輸入物価 モス型メモリ集積回路(契約通貨ベース)",
+      "period": "2026-07",
+      "value": "402.8",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2500850005",
+      "retrieved": "2026-12-08"
+    },
+    {
+      "section": "12. 輸入物価指数(日銀 企業物価指数・2020年平均=100)",
+      "metric": "輸入物価 電気・電子機器(円ベース)",
+      "period": "2026-07",
+      "value": "167.9",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2600820001",
+      "retrieved": "2026-12-08"
+    },
+    {
+      "section": "12. 輸入物価指数(日銀 企業物価指数・2020年平均=100)",
+      "metric": "輸入物価 電気・電子機器(契約通貨ベース)",
+      "period": "2026-07",
+      "value": "120.8",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2500820001",
+      "retrieved": "2026-12-08"
+    },
+    {
+      "section": "12. 輸入物価指数(日銀 企業物価指数・2020年平均=100)",
+      "metric": "輸入物価 モス型メモリ集積回路(円ベース)",
+      "period": "2026-08",
+      "value": "606.2",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2600850005",
+      "retrieved": "2026-12-08"
+    },
+    {
+      "section": "12. 輸入物価指数(日銀 企業物価指数・2020年平均=100)",
+      "metric": "輸入物価 モス型メモリ集積回路(契約通貨ベース)",
+      "period": "2026-08",
+      "value": "408.1",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2500850005",
+      "retrieved": "2026-12-08"
+    },
+    {
+      "section": "12. 輸入物価指数(日銀 企業物価指数・2020年平均=100)",
+      "metric": "輸入物価 電気・電子機器(円ベース)",
+      "period": "2026-08",
+      "value": "165.4",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2600820001",
+      "retrieved": "2026-12-08"
+    },
+    {
+      "section": "12. 輸入物価指数(日銀 企業物価指数・2020年平均=100)",
+      "metric": "輸入物価 電気・電子機器(契約通貨ベース)",
+      "period": "2026-08",
+      "value": "121.3",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2500820001",
+      "retrieved": "2026-12-08"
+    },
+    {
+      "section": "12. 輸入物価指数(日銀 企業物価指数・2020年平均=100)",
+      "metric": "輸入物価 モス型メモリ集積回路(円ベース)",
+      "period": "2026-09",
+      "value": "610.9",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2600850005",
+      "retrieved": "2026-12-08"
+    },
+    {
+      "section": "12. 輸入物価指数(日銀 企業物価指数・2020年平均=100)",
+      "metric": "輸入物価 モス型メモリ集積回路(契約通貨ベース)",
+      "period": "2026-09",
+      "value": "417.4",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2500850005",
+      "retrieved": "2026-12-08"
+    },
+    {
+      "section": "12. 輸入物価指数(日銀 企業物価指数・2020年平均=100)",
+      "metric": "輸入物価 電気・電子機器(円ベース)",
+      "period": "2026-09",
+      "value": "164.9",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2600820001",
+      "retrieved": "2026-12-08"
+    },
+    {
+      "section": "12. 輸入物価指数(日銀 企業物価指数・2020年平均=100)",
+      "metric": "輸入物価 電気・電子機器(契約通貨ベース)",
+      "period": "2026-09",
+      "value": "122.3",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2500820001",
+      "retrieved": "2026-12-08"
+    },
+    {
+      "section": "12. 輸入物価指数(日銀 企業物価指数・2020年平均=100)",
+      "metric": "輸入物価 モス型メモリ集積回路(円ベース)",
+      "period": "2026-10",
+      "value": "698",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2600850005",
+      "retrieved": "2026-12-08"
+    },
+    {
+      "section": "12. 輸入物価指数(日銀 企業物価指数・2020年平均=100)",
+      "metric": "輸入物価 モス型メモリ集積回路(契約通貨ベース)",
+      "period": "2026-10",
+      "value": "472.2",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2500850005",
+      "retrieved": "2026-12-08"
+    },
+    {
+      "section": "12. 輸入物価指数(日銀 企業物価指数・2020年平均=100)",
+      "metric": "輸入物価 電気・電子機器(円ベース)",
+      "period": "2026-10",
+      "value": "171",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2600820001",
+      "retrieved": "2026-12-08"
+    },
+    {
+      "section": "12. 輸入物価指数(日銀 企業物価指数・2020年平均=100)",
+      "metric": "輸入物価 電気・電子機器(契約通貨ベース)",
+      "period": "2026-10",
+      "value": "125.6",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2500820001",
+      "retrieved": "2026-12-08"
+    },
+    {
+      "section": "13. 企業物価指数 PC・カメラ（日銀 企業物価指数・2020年平均=100）",
+      "metric": "国内企業物価 パーソナルコンピュータ",
+      "period": "2024-10",
+      "value": "111.1",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2201750007",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "section": "13. 企業物価指数 PC・カメラ（日銀 企業物価指数・2020年平均=100）",
+      "metric": "国内企業物価 ビデオ機器・デジタルカメラ",
+      "period": "2024-10",
+      "value": "119.2",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2201750005",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "section": "13. 企業物価指数 PC・カメラ（日銀 企業物価指数・2020年平均=100）",
+      "metric": "輸入物価 デジタルカメラ・ビデオカメラ(円ベース)",
+      "period": "2024-10",
+      "value": "144.1",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2600850040",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "section": "13. 企業物価指数 PC・カメラ（日銀 企業物価指数・2020年平均=100）",
+      "metric": "輸入物価 デジタルカメラ・ビデオカメラ(契約通貨ベース)",
+      "period": "2024-10",
+      "value": "114.3",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2500850040",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "section": "13. 企業物価指数 PC・カメラ（日銀 企業物価指数・2020年平均=100）",
+      "metric": "輸入物価 パーソナルコンピュータ(円ベース)",
+      "period": "2024-10",
+      "value": "125.5",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2600850043",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "section": "13. 企業物価指数 PC・カメラ（日銀 企業物価指数・2020年平均=100）",
+      "metric": "輸入物価 パーソナルコンピュータ(契約通貨ベース)",
+      "period": "2024-10",
+      "value": "102.2",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2500850043",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "section": "13. 企業物価指数 PC・カメラ（日銀 企業物価指数・2020年平均=100）",
+      "metric": "国内企業物価 パーソナルコンピュータ",
+      "period": "2024-11",
+      "value": "109.9",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2201750007",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "section": "13. 企業物価指数 PC・カメラ（日銀 企業物価指数・2020年平均=100）",
+      "metric": "国内企業物価 ビデオ機器・デジタルカメラ",
+      "period": "2024-11",
+      "value": "119.2",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2201750005",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "section": "13. 企業物価指数 PC・カメラ（日銀 企業物価指数・2020年平均=100）",
+      "metric": "輸入物価 デジタルカメラ・ビデオカメラ(円ベース)",
+      "period": "2024-11",
+      "value": "146.7",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2600850040",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "section": "13. 企業物価指数 PC・カメラ（日銀 企業物価指数・2020年平均=100）",
+      "metric": "輸入物価 デジタルカメラ・ビデオカメラ(契約通貨ベース)",
+      "period": "2024-11",
+      "value": "114.3",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2500850040",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "section": "13. 企業物価指数 PC・カメラ（日銀 企業物価指数・2020年平均=100）",
+      "metric": "輸入物価 パーソナルコンピュータ(円ベース)",
+      "period": "2024-11",
+      "value": "127.8",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2600850043",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "section": "13. 企業物価指数 PC・カメラ（日銀 企業物価指数・2020年平均=100）",
+      "metric": "輸入物価 パーソナルコンピュータ(契約通貨ベース)",
+      "period": "2024-11",
+      "value": "102.2",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2500850043",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "section": "13. 企業物価指数 PC・カメラ（日銀 企業物価指数・2020年平均=100）",
+      "metric": "国内企業物価 パーソナルコンピュータ",
+      "period": "2024-12",
+      "value": "110.2",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2201750007",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "section": "13. 企業物価指数 PC・カメラ（日銀 企業物価指数・2020年平均=100）",
+      "metric": "国内企業物価 ビデオ機器・デジタルカメラ",
+      "period": "2024-12",
+      "value": "118.7",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2201750005",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "section": "13. 企業物価指数 PC・カメラ（日銀 企業物価指数・2020年平均=100）",
+      "metric": "輸入物価 デジタルカメラ・ビデオカメラ(円ベース)",
+      "period": "2024-12",
+      "value": "146",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2600850040",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "section": "13. 企業物価指数 PC・カメラ（日銀 企業物価指数・2020年平均=100）",
+      "metric": "輸入物価 デジタルカメラ・ビデオカメラ(契約通貨ベース)",
+      "period": "2024-12",
+      "value": "113.8",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2500850040",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "section": "13. 企業物価指数 PC・カメラ（日銀 企業物価指数・2020年平均=100）",
+      "metric": "輸入物価 パーソナルコンピュータ(円ベース)",
+      "period": "2024-12",
+      "value": "127.8",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2600850043",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "section": "13. 企業物価指数 PC・カメラ（日銀 企業物価指数・2020年平均=100）",
+      "metric": "輸入物価 パーソナルコンピュータ(契約通貨ベース)",
+      "period": "2024-12",
+      "value": "102.2",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2500850043",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "section": "13. 企業物価指数 PC・カメラ（日銀 企業物価指数・2020年平均=100）",
+      "metric": "国内企業物価 パーソナルコンピュータ",
+      "period": "2025-01",
+      "value": "110.1",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2201750007",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "section": "13. 企業物価指数 PC・カメラ（日銀 企業物価指数・2020年平均=100）",
+      "metric": "国内企業物価 ビデオ機器・デジタルカメラ",
+      "period": "2025-01",
+      "value": "121.5",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2201750005",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "section": "13. 企業物価指数 PC・カメラ（日銀 企業物価指数・2020年平均=100）",
+      "metric": "輸入物価 デジタルカメラ・ビデオカメラ(円ベース)",
+      "period": "2025-01",
+      "value": "151.5",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2600850040",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "section": "13. 企業物価指数 PC・カメラ（日銀 企業物価指数・2020年平均=100）",
+      "metric": "輸入物価 デジタルカメラ・ビデオカメラ(契約通貨ベース)",
+      "period": "2025-01",
+      "value": "116.6",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2500850040",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "section": "13. 企業物価指数 PC・カメラ（日銀 企業物価指数・2020年平均=100）",
+      "metric": "輸入物価 パーソナルコンピュータ(円ベース)",
+      "period": "2025-01",
+      "value": "131.1",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2600850043",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "section": "13. 企業物価指数 PC・カメラ（日銀 企業物価指数・2020年平均=100）",
+      "metric": "輸入物価 パーソナルコンピュータ(契約通貨ベース)",
+      "period": "2025-01",
+      "value": "103.5",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2500850043",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "section": "13. 企業物価指数 PC・カメラ（日銀 企業物価指数・2020年平均=100）",
+      "metric": "国内企業物価 パーソナルコンピュータ",
+      "period": "2025-02",
+      "value": "110.4",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2201750007",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "section": "13. 企業物価指数 PC・カメラ（日銀 企業物価指数・2020年平均=100）",
+      "metric": "国内企業物価 ビデオ機器・デジタルカメラ",
+      "period": "2025-02",
+      "value": "115.8",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2201750005",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "section": "13. 企業物価指数 PC・カメラ（日銀 企業物価指数・2020年平均=100）",
+      "metric": "輸入物価 デジタルカメラ・ビデオカメラ(円ベース)",
+      "period": "2025-02",
+      "value": "148.4",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2600850040",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "section": "13. 企業物価指数 PC・カメラ（日銀 企業物価指数・2020年平均=100）",
+      "metric": "輸入物価 デジタルカメラ・ビデオカメラ(契約通貨ベース)",
+      "period": "2025-02",
+      "value": "116.6",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2500850040",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "section": "13. 企業物価指数 PC・カメラ（日銀 企業物価指数・2020年平均=100）",
+      "metric": "輸入物価 パーソナルコンピュータ(円ベース)",
+      "period": "2025-02",
+      "value": "128.6",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2600850043",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "section": "13. 企業物価指数 PC・カメラ（日銀 企業物価指数・2020年平均=100）",
+      "metric": "輸入物価 パーソナルコンピュータ(契約通貨ベース)",
+      "period": "2025-02",
+      "value": "103.5",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2500850043",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "section": "13. 企業物価指数 PC・カメラ（日銀 企業物価指数・2020年平均=100）",
+      "metric": "国内企業物価 パーソナルコンピュータ",
+      "period": "2025-03",
+      "value": "110.4",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2201750007",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "section": "13. 企業物価指数 PC・カメラ（日銀 企業物価指数・2020年平均=100）",
+      "metric": "国内企業物価 ビデオ機器・デジタルカメラ",
+      "period": "2025-03",
+      "value": "115.8",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2201750005",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "section": "13. 企業物価指数 PC・カメラ（日銀 企業物価指数・2020年平均=100）",
+      "metric": "輸入物価 デジタルカメラ・ビデオカメラ(円ベース)",
+      "period": "2025-03",
+      "value": "146.4",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2600850040",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "section": "13. 企業物価指数 PC・カメラ（日銀 企業物価指数・2020年平均=100）",
+      "metric": "輸入物価 デジタルカメラ・ビデオカメラ(契約通貨ベース)",
+      "period": "2025-03",
+      "value": "116.6",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2500850040",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "section": "13. 企業物価指数 PC・カメラ（日銀 企業物価指数・2020年平均=100）",
+      "metric": "輸入物価 パーソナルコンピュータ(円ベース)",
+      "period": "2025-03",
+      "value": "127.1",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2600850043",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "section": "13. 企業物価指数 PC・カメラ（日銀 企業物価指数・2020年平均=100）",
+      "metric": "輸入物価 パーソナルコンピュータ(契約通貨ベース)",
+      "period": "2025-03",
+      "value": "103.5",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2500850043",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "section": "13. 企業物価指数 PC・カメラ（日銀 企業物価指数・2020年平均=100）",
+      "metric": "国内企業物価 パーソナルコンピュータ",
+      "period": "2025-04",
+      "value": "110.4",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2201750007",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "section": "13. 企業物価指数 PC・カメラ（日銀 企業物価指数・2020年平均=100）",
+      "metric": "国内企業物価 ビデオ機器・デジタルカメラ",
+      "period": "2025-04",
+      "value": "117.2",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2201750005",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "section": "13. 企業物価指数 PC・カメラ（日銀 企業物価指数・2020年平均=100）",
+      "metric": "輸入物価 デジタルカメラ・ビデオカメラ(円ベース)",
+      "period": "2025-04",
+      "value": "142.1",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2600850040",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "section": "13. 企業物価指数 PC・カメラ（日銀 企業物価指数・2020年平均=100）",
+      "metric": "輸入物価 デジタルカメラ・ビデオカメラ(契約通貨ベース)",
+      "period": "2025-04",
+      "value": "115.8",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2500850040",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "section": "13. 企業物価指数 PC・カメラ（日銀 企業物価指数・2020年平均=100）",
+      "metric": "輸入物価 パーソナルコンピュータ(円ベース)",
+      "period": "2025-04",
+      "value": "123.8",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2600850043",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "section": "13. 企業物価指数 PC・カメラ（日銀 企業物価指数・2020年平均=100）",
+      "metric": "輸入物価 パーソナルコンピュータ(契約通貨ベース)",
+      "period": "2025-04",
+      "value": "103.4",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2500850043",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "section": "13. 企業物価指数 PC・カメラ（日銀 企業物価指数・2020年平均=100）",
+      "metric": "国内企業物価 パーソナルコンピュータ",
+      "period": "2025-05",
+      "value": "110.4",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2201750007",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "section": "13. 企業物価指数 PC・カメラ（日銀 企業物価指数・2020年平均=100）",
+      "metric": "国内企業物価 ビデオ機器・デジタルカメラ",
+      "period": "2025-05",
+      "value": "117.2",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2201750005",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "section": "13. 企業物価指数 PC・カメラ（日銀 企業物価指数・2020年平均=100）",
+      "metric": "輸入物価 デジタルカメラ・ビデオカメラ(円ベース)",
+      "period": "2025-05",
+      "value": "143.6",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2600850040",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "section": "13. 企業物価指数 PC・カメラ（日銀 企業物価指数・2020年平均=100）",
+      "metric": "輸入物価 デジタルカメラ・ビデオカメラ(契約通貨ベース)",
+      "period": "2025-05",
+      "value": "116",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2500850040",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "section": "13. 企業物価指数 PC・カメラ（日銀 企業物価指数・2020年平均=100）",
+      "metric": "輸入物価 パーソナルコンピュータ(円ベース)",
+      "period": "2025-05",
+      "value": "123.9",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2600850043",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "section": "13. 企業物価指数 PC・カメラ（日銀 企業物価指数・2020年平均=100）",
+      "metric": "輸入物価 パーソナルコンピュータ(契約通貨ベース)",
+      "period": "2025-05",
+      "value": "103.4",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2500850043",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "section": "13. 企業物価指数 PC・カメラ（日銀 企業物価指数・2020年平均=100）",
+      "metric": "国内企業物価 パーソナルコンピュータ",
+      "period": "2025-06",
+      "value": "107.2",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2201750007",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "section": "13. 企業物価指数 PC・カメラ（日銀 企業物価指数・2020年平均=100）",
+      "metric": "国内企業物価 ビデオ機器・デジタルカメラ",
+      "period": "2025-06",
+      "value": "117.2",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2201750005",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "section": "13. 企業物価指数 PC・カメラ（日銀 企業物価指数・2020年平均=100）",
+      "metric": "輸入物価 デジタルカメラ・ビデオカメラ(円ベース)",
+      "period": "2025-06",
+      "value": "143.7",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2600850040",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "section": "13. 企業物価指数 PC・カメラ（日銀 企業物価指数・2020年平均=100）",
+      "metric": "輸入物価 デジタルカメラ・ビデオカメラ(契約通貨ベース)",
+      "period": "2025-06",
+      "value": "115.9",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2500850040",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "section": "13. 企業物価指数 PC・カメラ（日銀 企業物価指数・2020年平均=100）",
+      "metric": "輸入物価 パーソナルコンピュータ(円ベース)",
+      "period": "2025-06",
+      "value": "123.8",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2600850043",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "section": "13. 企業物価指数 PC・カメラ（日銀 企業物価指数・2020年平均=100）",
+      "metric": "輸入物価 パーソナルコンピュータ(契約通貨ベース)",
+      "period": "2025-06",
+      "value": "103.4",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2500850043",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "section": "13. 企業物価指数 PC・カメラ（日銀 企業物価指数・2020年平均=100）",
+      "metric": "国内企業物価 パーソナルコンピュータ",
+      "period": "2025-07",
+      "value": "107.2",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2201750007",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "section": "13. 企業物価指数 PC・カメラ（日銀 企業物価指数・2020年平均=100）",
+      "metric": "国内企業物価 ビデオ機器・デジタルカメラ",
+      "period": "2025-07",
+      "value": "117.2",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2201750005",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "section": "13. 企業物価指数 PC・カメラ（日銀 企業物価指数・2020年平均=100）",
+      "metric": "輸入物価 デジタルカメラ・ビデオカメラ(円ベース)",
+      "period": "2025-07",
+      "value": "146.5",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2600850040",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "section": "13. 企業物価指数 PC・カメラ（日銀 企業物価指数・2020年平均=100）",
+      "metric": "輸入物価 デジタルカメラ・ビデオカメラ(契約通貨ベース)",
+      "period": "2025-07",
+      "value": "116.8",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2500850040",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "section": "13. 企業物価指数 PC・カメラ（日銀 企業物価指数・2020年平均=100）",
+      "metric": "輸入物価 パーソナルコンピュータ(円ベース)",
+      "period": "2025-07",
+      "value": "125.3",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2600850043",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "section": "13. 企業物価指数 PC・カメラ（日銀 企業物価指数・2020年平均=100）",
+      "metric": "輸入物価 パーソナルコンピュータ(契約通貨ベース)",
+      "period": "2025-07",
+      "value": "103.4",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2500850043",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "section": "13. 企業物価指数 PC・カメラ（日銀 企業物価指数・2020年平均=100）",
+      "metric": "国内企業物価 パーソナルコンピュータ",
+      "period": "2025-08",
+      "value": "107.2",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2201750007",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "section": "13. 企業物価指数 PC・カメラ（日銀 企業物価指数・2020年平均=100）",
+      "metric": "国内企業物価 ビデオ機器・デジタルカメラ",
+      "period": "2025-08",
+      "value": "122.3",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2201750005",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "section": "13. 企業物価指数 PC・カメラ（日銀 企業物価指数・2020年平均=100）",
+      "metric": "輸入物価 デジタルカメラ・ビデオカメラ(円ベース)",
+      "period": "2025-08",
+      "value": "146.8",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2600850040",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "section": "13. 企業物価指数 PC・カメラ（日銀 企業物価指数・2020年平均=100）",
+      "metric": "輸入物価 デジタルカメラ・ビデオカメラ(契約通貨ベース)",
+      "period": "2025-08",
+      "value": "116.8",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2500850040",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "section": "13. 企業物価指数 PC・カメラ（日銀 企業物価指数・2020年平均=100）",
+      "metric": "輸入物価 パーソナルコンピュータ(円ベース)",
+      "period": "2025-08",
+      "value": "125.9",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2600850043",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "section": "13. 企業物価指数 PC・カメラ（日銀 企業物価指数・2020年平均=100）",
+      "metric": "輸入物価 パーソナルコンピュータ(契約通貨ベース)",
+      "period": "2025-08",
+      "value": "103.4",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2500850043",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "section": "13. 企業物価指数 PC・カメラ（日銀 企業物価指数・2020年平均=100）",
+      "metric": "国内企業物価 パーソナルコンピュータ",
+      "period": "2025-09",
+      "value": "107.2",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2201750007",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "section": "13. 企業物価指数 PC・カメラ（日銀 企業物価指数・2020年平均=100）",
+      "metric": "国内企業物価 ビデオ機器・デジタルカメラ",
+      "period": "2025-09",
+      "value": "122.7",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2201750005",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "section": "13. 企業物価指数 PC・カメラ（日銀 企業物価指数・2020年平均=100）",
+      "metric": "輸入物価 デジタルカメラ・ビデオカメラ(円ベース)",
+      "period": "2025-09",
+      "value": "146.9",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2600850040",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "section": "13. 企業物価指数 PC・カメラ（日銀 企業物価指数・2020年平均=100）",
+      "metric": "輸入物価 デジタルカメラ・ビデオカメラ(契約通貨ベース)",
+      "period": "2025-09",
+      "value": "116.8",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2500850040",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "section": "13. 企業物価指数 PC・カメラ（日銀 企業物価指数・2020年平均=100）",
+      "metric": "輸入物価 パーソナルコンピュータ(円ベース)",
+      "period": "2025-09",
+      "value": "126.1",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2600850043",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "section": "13. 企業物価指数 PC・カメラ（日銀 企業物価指数・2020年平均=100）",
+      "metric": "輸入物価 パーソナルコンピュータ(契約通貨ベース)",
+      "period": "2025-09",
+      "value": "103.4",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2500850043",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "section": "13. 企業物価指数 PC・カメラ（日銀 企業物価指数・2020年平均=100）",
+      "metric": "国内企業物価 パーソナルコンピュータ",
+      "period": "2025-10",
+      "value": "107.2",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2201750007",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "section": "13. 企業物価指数 PC・カメラ（日銀 企業物価指数・2020年平均=100）",
+      "metric": "国内企業物価 ビデオ機器・デジタルカメラ",
+      "period": "2025-10",
+      "value": "116.5",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2201750005",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "section": "13. 企業物価指数 PC・カメラ（日銀 企業物価指数・2020年平均=100）",
+      "metric": "輸入物価 デジタルカメラ・ビデオカメラ(円ベース)",
+      "period": "2025-10",
+      "value": "153.5",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2600850040",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "section": "13. 企業物価指数 PC・カメラ（日銀 企業物価指数・2020年平均=100）",
+      "metric": "輸入物価 デジタルカメラ・ビデオカメラ(契約通貨ベース)",
+      "period": "2025-10",
+      "value": "120.6",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2500850040",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "section": "13. 企業物価指数 PC・カメラ（日銀 企業物価指数・2020年平均=100）",
+      "metric": "輸入物価 パーソナルコンピュータ(円ベース)",
+      "period": "2025-10",
+      "value": "127.2",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2600850043",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "section": "13. 企業物価指数 PC・カメラ（日銀 企業物価指数・2020年平均=100）",
+      "metric": "輸入物価 パーソナルコンピュータ(契約通貨ベース)",
+      "period": "2025-10",
+      "value": "102.2",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2500850043",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "section": "13. 企業物価指数 PC・カメラ（日銀 企業物価指数・2020年平均=100）",
+      "metric": "国内企業物価 パーソナルコンピュータ",
+      "period": "2025-11",
+      "value": "107.2",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2201750007",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "section": "13. 企業物価指数 PC・カメラ（日銀 企業物価指数・2020年平均=100）",
+      "metric": "国内企業物価 ビデオ機器・デジタルカメラ",
+      "period": "2025-11",
+      "value": "116.5",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2201750005",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "section": "13. 企業物価指数 PC・カメラ（日銀 企業物価指数・2020年平均=100）",
+      "metric": "輸入物価 デジタルカメラ・ビデオカメラ(円ベース)",
+      "period": "2025-11",
+      "value": "155.9",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2600850040",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "section": "13. 企業物価指数 PC・カメラ（日銀 企業物価指数・2020年平均=100）",
+      "metric": "輸入物価 デジタルカメラ・ビデオカメラ(契約通貨ベース)",
+      "period": "2025-11",
+      "value": "120.6",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2500850040",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "section": "13. 企業物価指数 PC・カメラ（日銀 企業物価指数・2020年平均=100）",
+      "metric": "輸入物価 パーソナルコンピュータ(円ベース)",
+      "period": "2025-11",
+      "value": "129.8",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2600850043",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "section": "13. 企業物価指数 PC・カメラ（日銀 企業物価指数・2020年平均=100）",
+      "metric": "輸入物価 パーソナルコンピュータ(契約通貨ベース)",
+      "period": "2025-11",
+      "value": "102.2",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2500850043",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "section": "13. 企業物価指数 PC・カメラ（日銀 企業物価指数・2020年平均=100）",
+      "metric": "国内企業物価 パーソナルコンピュータ",
+      "period": "2025-12",
+      "value": "112.6",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2201750007",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "section": "13. 企業物価指数 PC・カメラ（日銀 企業物価指数・2020年平均=100）",
+      "metric": "国内企業物価 ビデオ機器・デジタルカメラ",
+      "period": "2025-12",
+      "value": "122.5",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2201750005",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "section": "13. 企業物価指数 PC・カメラ（日銀 企業物価指数・2020年平均=100）",
+      "metric": "輸入物価 デジタルカメラ・ビデオカメラ(円ベース)",
+      "period": "2025-12",
+      "value": "156.3",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2600850040",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "section": "13. 企業物価指数 PC・カメラ（日銀 企業物価指数・2020年平均=100）",
+      "metric": "輸入物価 デジタルカメラ・ビデオカメラ(契約通貨ベース)",
+      "period": "2025-12",
+      "value": "120.6",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2500850040",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "section": "13. 企業物価指数 PC・カメラ（日銀 企業物価指数・2020年平均=100）",
+      "metric": "輸入物価 パーソナルコンピュータ(円ベース)",
+      "period": "2025-12",
+      "value": "130.3",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2600850043",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "section": "13. 企業物価指数 PC・カメラ（日銀 企業物価指数・2020年平均=100）",
+      "metric": "輸入物価 パーソナルコンピュータ(契約通貨ベース)",
+      "period": "2025-12",
+      "value": "102.2",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2500850043",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "section": "13. 企業物価指数 PC・カメラ（日銀 企業物価指数・2020年平均=100）",
+      "metric": "国内企業物価 パーソナルコンピュータ",
+      "period": "2026-01",
+      "value": "112.5",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2201750007",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "section": "13. 企業物価指数 PC・カメラ（日銀 企業物価指数・2020年平均=100）",
+      "metric": "国内企業物価 ビデオ機器・デジタルカメラ",
+      "period": "2026-01",
+      "value": "130.6",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2201750005",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "section": "13. 企業物価指数 PC・カメラ（日銀 企業物価指数・2020年平均=100）",
+      "metric": "輸入物価 デジタルカメラ・ビデオカメラ(円ベース)",
+      "period": "2026-01",
+      "value": "155.1",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2600850040",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "section": "13. 企業物価指数 PC・カメラ（日銀 企業物価指数・2020年平均=100）",
+      "metric": "輸入物価 デジタルカメラ・ビデオカメラ(契約通貨ベース)",
+      "period": "2026-01",
+      "value": "119.4",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2500850040",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "section": "13. 企業物価指数 PC・カメラ（日銀 企業物価指数・2020年平均=100）",
+      "metric": "輸入物価 パーソナルコンピュータ(円ベース)",
+      "period": "2026-01",
+      "value": "133.5",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2600850043",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "section": "13. 企業物価指数 PC・カメラ（日銀 企業物価指数・2020年平均=100）",
+      "metric": "輸入物価 パーソナルコンピュータ(契約通貨ベース)",
+      "period": "2026-01",
+      "value": "104.9",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2500850043",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "section": "13. 企業物価指数 PC・カメラ（日銀 企業物価指数・2020年平均=100）",
+      "metric": "国内企業物価 パーソナルコンピュータ",
+      "period": "2026-02",
+      "value": "112.6",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2201750007",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "section": "13. 企業物価指数 PC・カメラ（日銀 企業物価指数・2020年平均=100）",
+      "metric": "国内企業物価 ビデオ機器・デジタルカメラ",
+      "period": "2026-02",
+      "value": "114.5",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2201750005",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "section": "13. 企業物価指数 PC・カメラ（日銀 企業物価指数・2020年平均=100）",
+      "metric": "輸入物価 デジタルカメラ・ビデオカメラ(円ベース)",
+      "period": "2026-02",
+      "value": "153",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2600850040",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "section": "13. 企業物価指数 PC・カメラ（日銀 企業物価指数・2020年平均=100）",
+      "metric": "輸入物価 デジタルカメラ・ビデオカメラ(契約通貨ベース)",
+      "period": "2026-02",
+      "value": "118.4",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2500850040",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "section": "13. 企業物価指数 PC・カメラ（日銀 企業物価指数・2020年平均=100）",
+      "metric": "輸入物価 パーソナルコンピュータ(円ベース)",
+      "period": "2026-02",
+      "value": "133.4",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2600850043",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "section": "13. 企業物価指数 PC・カメラ（日銀 企業物価指数・2020年平均=100）",
+      "metric": "輸入物価 パーソナルコンピュータ(契約通貨ベース)",
+      "period": "2026-02",
+      "value": "105.5",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2500850043",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "section": "13. 企業物価指数 PC・カメラ（日銀 企業物価指数・2020年平均=100）",
+      "metric": "国内企業物価 パーソナルコンピュータ",
+      "period": "2026-03",
+      "value": "146.4",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2201750007",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "section": "13. 企業物価指数 PC・カメラ（日銀 企業物価指数・2020年平均=100）",
+      "metric": "国内企業物価 ビデオ機器・デジタルカメラ",
+      "period": "2026-03",
+      "value": "114.5",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2201750005",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "section": "13. 企業物価指数 PC・カメラ（日銀 企業物価指数・2020年平均=100）",
+      "metric": "輸入物価 デジタルカメラ・ビデオカメラ(円ベース)",
+      "period": "2026-03",
+      "value": "155.4",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2600850040",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "section": "13. 企業物価指数 PC・カメラ（日銀 企業物価指数・2020年平均=100）",
+      "metric": "輸入物価 デジタルカメラ・ビデオカメラ(契約通貨ベース)",
+      "period": "2026-03",
+      "value": "118.5",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2500850040",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "section": "13. 企業物価指数 PC・カメラ（日銀 企業物価指数・2020年平均=100）",
+      "metric": "輸入物価 パーソナルコンピュータ(円ベース)",
+      "period": "2026-03",
+      "value": "135.8",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2600850043",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "section": "13. 企業物価指数 PC・カメラ（日銀 企業物価指数・2020年平均=100）",
+      "metric": "輸入物価 パーソナルコンピュータ(契約通貨ベース)",
+      "period": "2026-03",
+      "value": "105.6",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2500850043",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "section": "13. 企業物価指数 PC・カメラ（日銀 企業物価指数・2020年平均=100）",
+      "metric": "国内企業物価 パーソナルコンピュータ",
+      "period": "2026-04",
+      "value": "190.1",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2201750007",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "section": "13. 企業物価指数 PC・カメラ（日銀 企業物価指数・2020年平均=100）",
+      "metric": "国内企業物価 ビデオ機器・デジタルカメラ",
+      "period": "2026-04",
+      "value": "116.1",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2201750005",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "section": "13. 企業物価指数 PC・カメラ（日銀 企業物価指数・2020年平均=100）",
+      "metric": "輸入物価 デジタルカメラ・ビデオカメラ(円ベース)",
+      "period": "2026-04",
+      "value": "154.5",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2600850040",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "section": "13. 企業物価指数 PC・カメラ（日銀 企業物価指数・2020年平均=100）",
+      "metric": "輸入物価 デジタルカメラ・ビデオカメラ(契約通貨ベース)",
+      "period": "2026-04",
+      "value": "117.2",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2500850040",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "section": "13. 企業物価指数 PC・カメラ（日銀 企業物価指数・2020年平均=100）",
+      "metric": "輸入物価 パーソナルコンピュータ(円ベース)",
+      "period": "2026-04",
+      "value": "139.4",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2600850043",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "section": "13. 企業物価指数 PC・カメラ（日銀 企業物価指数・2020年平均=100）",
+      "metric": "輸入物価 パーソナルコンピュータ(契約通貨ベース)",
+      "period": "2026-04",
+      "value": "108.7",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2500850043",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "section": "13. 企業物価指数 PC・カメラ（日銀 企業物価指数・2020年平均=100）",
+      "metric": "国内企業物価 パーソナルコンピュータ",
+      "period": "2026-05",
+      "value": "186.5",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2201750007",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "section": "13. 企業物価指数 PC・カメラ（日銀 企業物価指数・2020年平均=100）",
+      "metric": "国内企業物価 ビデオ機器・デジタルカメラ",
+      "period": "2026-05",
+      "value": "132.2",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2201750005",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "section": "13. 企業物価指数 PC・カメラ（日銀 企業物価指数・2020年平均=100）",
+      "metric": "輸入物価 デジタルカメラ・ビデオカメラ(円ベース)",
+      "period": "2026-05",
+      "value": "159.4",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2600850040",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "section": "13. 企業物価指数 PC・カメラ（日銀 企業物価指数・2020年平均=100）",
+      "metric": "輸入物価 デジタルカメラ・ビデオカメラ(契約通貨ベース)",
+      "period": "2026-05",
+      "value": "122",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2500850040",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "section": "13. 企業物価指数 PC・カメラ（日銀 企業物価指数・2020年平均=100）",
+      "metric": "輸入物価 パーソナルコンピュータ(円ベース)",
+      "period": "2026-05",
+      "value": "138.8",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2600850043",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "section": "13. 企業物価指数 PC・カメラ（日銀 企業物価指数・2020年平均=100）",
+      "metric": "輸入物価 パーソナルコンピュータ(契約通貨ベース)",
+      "period": "2026-05",
+      "value": "108.7",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2500850043",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "section": "13. 企業物価指数 PC・カメラ（日銀 企業物価指数・2020年平均=100）",
+      "metric": "国内企業物価 パーソナルコンピュータ",
+      "period": "2026-06",
+      "value": "203.6",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2201750007",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "section": "13. 企業物価指数 PC・カメラ（日銀 企業物価指数・2020年平均=100）",
+      "metric": "国内企業物価 ビデオ機器・デジタルカメラ",
+      "period": "2026-06",
+      "value": "137.5",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2201750005",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "section": "13. 企業物価指数 PC・カメラ（日銀 企業物価指数・2020年平均=100）",
+      "metric": "輸入物価 デジタルカメラ・ビデオカメラ(円ベース)",
+      "period": "2026-06",
+      "value": "163.5",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2600850040",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "section": "13. 企業物価指数 PC・カメラ（日銀 企業物価指数・2020年平均=100）",
+      "metric": "輸入物価 デジタルカメラ・ビデオカメラ(契約通貨ベース)",
+      "period": "2026-06",
+      "value": "124.5",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2500850040",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "section": "13. 企業物価指数 PC・カメラ（日銀 企業物価指数・2020年平均=100）",
+      "metric": "輸入物価 パーソナルコンピュータ(円ベース)",
+      "period": "2026-06",
+      "value": "140.4",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2600850043",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "section": "13. 企業物価指数 PC・カメラ（日銀 企業物価指数・2020年平均=100）",
+      "metric": "輸入物価 パーソナルコンピュータ(契約通貨ベース)",
+      "period": "2026-06",
+      "value": "108.7",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2500850043",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "section": "13. 企業物価指数 PC・カメラ（日銀 企業物価指数・2020年平均=100）",
+      "metric": "国内企業物価 パーソナルコンピュータ",
+      "period": "2026-07",
+      "value": "205.2",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2201750007",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "section": "13. 企業物価指数 PC・カメラ（日銀 企業物価指数・2020年平均=100）",
+      "metric": "国内企業物価 ビデオ機器・デジタルカメラ",
+      "period": "2026-07",
+      "value": "137.5",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2201750005",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "section": "13. 企業物価指数 PC・カメラ（日銀 企業物価指数・2020年平均=100）",
+      "metric": "輸入物価 デジタルカメラ・ビデオカメラ(円ベース)",
+      "period": "2026-07",
+      "value": "166.8",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2600850040",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "section": "13. 企業物価指数 PC・カメラ（日銀 企業物価指数・2020年平均=100）",
+      "metric": "輸入物価 デジタルカメラ・ビデオカメラ(契約通貨ベース)",
+      "period": "2026-07",
+      "value": "126.1",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2500850040",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "section": "13. 企業物価指数 PC・カメラ（日銀 企業物価指数・2020年平均=100）",
+      "metric": "輸入物価 パーソナルコンピュータ(円ベース)",
+      "period": "2026-07",
+      "value": "141.6",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2600850043",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "section": "13. 企業物価指数 PC・カメラ（日銀 企業物価指数・2020年平均=100）",
+      "metric": "輸入物価 パーソナルコンピュータ(契約通貨ベース)",
+      "period": "2026-07",
+      "value": "108.7",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2500850043",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "section": "13. 企業物価指数 PC・カメラ（日銀 企業物価指数・2020年平均=100）",
+      "metric": "国内企業物価 パーソナルコンピュータ",
+      "period": "2026-08",
+      "value": "176.9",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2201750007",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "section": "13. 企業物価指数 PC・カメラ（日銀 企業物価指数・2020年平均=100）",
+      "metric": "国内企業物価 ビデオ機器・デジタルカメラ",
+      "period": "2026-08",
+      "value": "138",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2201750005",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "section": "13. 企業物価指数 PC・カメラ（日銀 企業物価指数・2020年平均=100）",
+      "metric": "輸入物価 デジタルカメラ・ビデオカメラ(円ベース)",
+      "period": "2026-08",
+      "value": "164.9",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2600850040",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "section": "13. 企業物価指数 PC・カメラ（日銀 企業物価指数・2020年平均=100）",
+      "metric": "輸入物価 デジタルカメラ・ビデオカメラ(契約通貨ベース)",
+      "period": "2026-08",
+      "value": "126.5",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2500850040",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "section": "13. 企業物価指数 PC・カメラ（日銀 企業物価指数・2020年平均=100）",
+      "metric": "輸入物価 パーソナルコンピュータ(円ベース)",
+      "period": "2026-08",
+      "value": "139",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2600850043",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "section": "13. 企業物価指数 PC・カメラ（日銀 企業物価指数・2020年平均=100）",
+      "metric": "輸入物価 パーソナルコンピュータ(契約通貨ベース)",
+      "period": "2026-08",
+      "value": "108.7",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2500850043",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "section": "13. 企業物価指数 PC・カメラ（日銀 企業物価指数・2020年平均=100）",
+      "metric": "国内企業物価 パーソナルコンピュータ",
+      "period": "2026-09",
+      "value": "182.1",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2201750007",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "section": "13. 企業物価指数 PC・カメラ（日銀 企業物価指数・2020年平均=100）",
+      "metric": "国内企業物価 ビデオ機器・デジタルカメラ",
+      "period": "2026-09",
+      "value": "138.7",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2201750005",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "section": "13. 企業物価指数 PC・カメラ（日銀 企業物価指数・2020年平均=100）",
+      "metric": "輸入物価 デジタルカメラ・ビデオカメラ(円ベース)",
+      "period": "2026-09",
+      "value": "163.4",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2600850040",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "section": "13. 企業物価指数 PC・カメラ（日銀 企業物価指数・2020年平均=100）",
+      "metric": "輸入物価 デジタルカメラ・ビデオカメラ(契約通貨ベース)",
+      "period": "2026-09",
+      "value": "126.5",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2500850040",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "section": "13. 企業物価指数 PC・カメラ（日銀 企業物価指数・2020年平均=100）",
+      "metric": "輸入物価 パーソナルコンピュータ(円ベース)",
+      "period": "2026-09",
+      "value": "137.4",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2600850043",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "section": "13. 企業物価指数 PC・カメラ（日銀 企業物価指数・2020年平均=100）",
+      "metric": "輸入物価 パーソナルコンピュータ(契約通貨ベース)",
+      "period": "2026-09",
+      "value": "108.7",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2500850043",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "section": "13. 企業物価指数 PC・カメラ（日銀 企業物価指数・2020年平均=100）",
+      "metric": "国内企業物価 パーソナルコンピュータ",
+      "period": "2026-10",
+      "value": "182.1",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2201750007",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "section": "13. 企業物価指数 PC・カメラ（日銀 企業物価指数・2020年平均=100）",
+      "metric": "国内企業物価 ビデオ機器・デジタルカメラ",
+      "period": "2026-10",
+      "value": "144.5",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2201750005",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "section": "13. 企業物価指数 PC・カメラ（日銀 企業物価指数・2020年平均=100）",
+      "metric": "輸入物価 デジタルカメラ・ビデオカメラ(円ベース)",
+      "period": "2026-10",
+      "value": "166.3",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2600850040",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "section": "13. 企業物価指数 PC・カメラ（日銀 企業物価指数・2020年平均=100）",
+      "metric": "輸入物価 デジタルカメラ・ビデオカメラ(契約通貨ベース)",
+      "period": "2026-10",
+      "value": "127.7",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2500850040",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "section": "13. 企業物価指数 PC・カメラ（日銀 企業物価指数・2020年平均=100）",
+      "metric": "輸入物価 パーソナルコンピュータ(円ベース)",
+      "period": "2026-10",
+      "value": "138.5",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2600850043",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "section": "13. 企業物価指数 PC・カメラ（日銀 企業物価指数・2020年平均=100）",
+      "metric": "輸入物価 パーソナルコンピュータ(契約通貨ベース)",
+      "period": "2026-10",
+      "value": "108.7",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2500850043",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "section": "2026-12-11 追記: 日銀 企業物価指数 2026年11月速報（発表日2026-12-10）",
+      "metric": "輸入物価 パーソナルコンピュータ(円ベース) 訂正後",
+      "period": "2026-09",
+      "value": "139.3",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202611&code=PRCG20_2600850043",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "section": "2026-12-11 追記: 日銀 企業物価指数 2026年11月速報（発表日2026-12-10）",
+      "metric": "輸入物価 パーソナルコンピュータ(契約通貨ベース) 訂正後",
+      "period": "2026-09",
+      "value": "110.5",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202611&code=PRCG20_2500850043",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "section": "2026-12-11 追記: 日銀 企業物価指数 2026年11月速報（発表日2026-12-10）",
+      "metric": "国内企業物価 パーソナルコンピュータ 訂正後",
+      "period": "2026-10",
+      "value": "182.0",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202611&code=PRCG20_2201750007",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "section": "2026-12-11 追記: 日銀 企業物価指数 2026年11月速報（発表日2026-12-10）",
+      "metric": "輸入物価 デジタルカメラ・ビデオカメラ(円ベース) 訂正後",
+      "period": "2026-10",
+      "value": "165.9",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202611&code=PRCG20_2600850040",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "section": "2026-12-11 追記: 日銀 企業物価指数 2026年11月速報（発表日2026-12-10）",
+      "metric": "輸入物価 デジタルカメラ・ビデオカメラ(契約通貨ベース) 訂正後",
+      "period": "2026-10",
+      "value": "127.5",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202611&code=PRCG20_2500850040",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "section": "2026-12-11 追記: 日銀 企業物価指数 2026年11月速報（発表日2026-12-10）",
+      "metric": "輸入物価 パーソナルコンピュータ(円ベース) 訂正後",
+      "period": "2026-10",
+      "value": "140.3",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202611&code=PRCG20_2600850043",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "section": "2026-12-11 追記: 日銀 企業物価指数 2026年11月速報（発表日2026-12-10）",
+      "metric": "輸入物価 パーソナルコンピュータ(契約通貨ベース) 訂正後",
+      "period": "2026-10",
+      "value": "110.5",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202611&code=PRCG20_2500850043",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "section": "2026-12-11 追記: 日銀 企業物価指数 2026年11月速報（発表日2026-12-10）",
+      "metric": "輸入物価 電気・電子機器(円ベース) 訂正後",
+      "period": "2026-10",
+      "value": "172.2",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202611&code=PRCG20_2600820001",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "section": "2026-12-11 追記: 日銀 企業物価指数 2026年11月速報（発表日2026-12-10）",
+      "metric": "輸入物価 電気・電子機器(契約通貨ベース) 訂正後",
+      "period": "2026-10",
+      "value": "126.5",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202611&code=PRCG20_2500820001",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "section": "2026-12-11 追記: 日銀 企業物価指数 2026年11月速報（発表日2026-12-10）",
+      "metric": "国内企業物価 パーソナルコンピュータ",
+      "period": "2026-11",
+      "value": "182.0",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202611&code=PRCG20_2201750007",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "section": "2026-12-11 追記: 日銀 企業物価指数 2026年11月速報（発表日2026-12-10）",
+      "metric": "国内企業物価 ビデオ機器・デジタルカメラ",
+      "period": "2026-11",
+      "value": "143.1",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202611&code=PRCG20_2201750005",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "section": "2026-12-11 追記: 日銀 企業物価指数 2026年11月速報（発表日2026-12-10）",
+      "metric": "輸入物価 デジタルカメラ・ビデオカメラ(円ベース)",
+      "period": "2026-11",
+      "value": "164.0",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202611&code=PRCG20_2600850040",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "section": "2026-12-11 追記: 日銀 企業物価指数 2026年11月速報（発表日2026-12-10）",
+      "metric": "輸入物価 デジタルカメラ・ビデオカメラ(契約通貨ベース)",
+      "period": "2026-11",
+      "value": "125.5",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202611&code=PRCG20_2500850040",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "section": "2026-12-11 追記: 日銀 企業物価指数 2026年11月速報（発表日2026-12-10）",
+      "metric": "輸入物価 パーソナルコンピュータ(円ベース)",
+      "period": "2026-11",
+      "value": "141.0",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202611&code=PRCG20_2600850043",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "section": "2026-12-11 追記: 日銀 企業物価指数 2026年11月速報（発表日2026-12-10）",
+      "metric": "輸入物価 パーソナルコンピュータ(契約通貨ベース)",
+      "period": "2026-11",
+      "value": "110.5",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202611&code=PRCG20_2500850043",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "section": "2026-12-11 追記: 日銀 企業物価指数 2026年11月速報（発表日2026-12-10）",
+      "metric": "輸入物価 モス型メモリ集積回路(円ベース)",
+      "period": "2026-11",
+      "value": "702.8",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202611&code=PRCG20_2600850005",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "section": "2026-12-11 追記: 日銀 企業物価指数 2026年11月速報（発表日2026-12-10）",
+      "metric": "輸入物価 モス型メモリ集積回路(契約通貨ベース)",
+      "period": "2026-11",
+      "value": "472.3",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202611&code=PRCG20_2500850005",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "section": "2026-12-11 追記: 日銀 企業物価指数 2026年11月速報（発表日2026-12-10）",
+      "metric": "輸入物価 電気・電子機器(円ベース)",
+      "period": "2026-11",
+      "value": "173.1",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202611&code=PRCG20_2600820001",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "section": "2026-12-11 追記: 日銀 企業物価指数 2026年11月速報（発表日2026-12-10）",
+      "metric": "輸入物価 電気・電子機器(契約通貨ベース)",
+      "period": "2026-11",
+      "value": "126.6",
+      "unit": "2020年=100",
+      "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202611&code=PRCG20_2500820001",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "section": "2026-12-14 追記: TrendForce NAND契約価格予測の改定（2026-12-11）",
+      "metric": "128Gb MLC NAND 契約価格（二次情報: 韓国経済新聞がDRAMeXchangeを引用、TrendForce記事より）",
+      "period": "2026-11",
+      "value": "28.2（前月比 -8.0%）",
+      "unit": "USD",
+      "source_url": "https://www.trendforce.com/news/2026/12/11/news-micron-earnings-preview-weakening-nand-prices-challenge-managements-tight-supply-outlook-for-2027-28/",
+      "retrieved": "2026-12-14"
+    },
+    {
+      "section": "2026-12-14 追記: TrendForce NAND契約価格予測の改定（2026-12-11）",
+      "metric": "NAND Flash契約価格 前期比 予測（連鎖の段: 契約価格）",
+      "period": "2026-4Q(2026-12-11改定。9/30時点は15〜20%)",
+      "value": "8〜13",
+      "unit": "%",
+      "source_url": "https://www.trendforce.com/news/2026/12/11/news-sandisk-flags-softer-consumer-demand-over-past-2-3-months-sees-flat-to-slightly-lower-bit-demand-in-2027/",
+      "retrieved": "2026-12-14"
+    },
+    {
+      "section": "2026-12-14 追記: TrendForce NAND契約価格予測の改定（2026-12-11）",
+      "metric": "NAND Flash契約価格 前期比 予測（連鎖の段: 契約価格）",
+      "period": "2027-1Q(2026-12-11)",
+      "value": "-5〜0",
+      "unit": "%",
+      "source_url": "https://www.trendforce.com/news/2026/12/11/news-sandisk-flags-softer-consumer-demand-over-past-2-3-months-sees-flat-to-slightly-lower-bit-demand-in-2027/",
+      "retrieved": "2026-12-14"
+    },
+    {
+      "section": "2026-12-15 追記: PCの消費者物価（日米）",
+      "metric": "米国CPI Computers, peripherals, and smart home assistants 前年同月比（連鎖の段: PC・カメラ／世界）",
+      "period": "2026-11",
+      "value": "10.5",
+      "unit": "%",
+      "source_url": "https://data.bls.gov/timeseries/CUUR0000SEEE01?output_view=pct_12mths",
+      "retrieved": "2026-12-15"
+    },
+    {
+      "section": "2026-12-15 追記: PCの消費者物価（日米）",
+      "metric": "東京都区部CPI ノートPC 前年同月比（連鎖の段: PC・カメラ／日本）",
+      "period": "2026-11（中旬速報）",
+      "value": "8.2（指数103.7、2025年=100）",
+      "unit": "%",
+      "source_url": "https://www.stat.go.jp/data/cpi/sokuhou/tsuki/index-t.html",
+      "retrieved": "2026-12-15"
+    },
+    {
+      "section": "2026-12-15 追記: PCの消費者物価（日米）",
+      "metric": "東京都区部CPI 教養娯楽用耐久財 前年同月比",
+      "period": "2026-11（中旬速報）",
+      "value": "9.7（10月7.3）",
+      "unit": "%",
+      "source_url": "https://www.stat.go.jp/data/cpi/sokuhou/tsuki/pdf/kubu.pdf",
+      "retrieved": "2026-12-15"
     }
   ]
 }
