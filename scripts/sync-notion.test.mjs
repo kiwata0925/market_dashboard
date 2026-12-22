@@ -259,6 +259,23 @@ test("only resolves explicit source references within one approved table", async
   assert.match(result.warnings[0], /出典なし 1/);
 });
 
+test("expands repeated CPI labels before sorting or deduplicating across countries", async () => {
+  const title = "2026-12-15 追記: PCの消費者物価（日米）";
+  const series = (metric, source_url) => [
+    sample({ metric, source_url, period: "2026-11", unit: "%" }),
+    sample({ metric: "同", source_url: "同上", period: "2026-10", unit: "%" }),
+    sample({ metric: "同", source_url: "〃", period: "2026-09", unit: "%" }),
+  ];
+  const store = pageOf([[title, [
+    ...series("日本CPI", "https://www.stat.go.jp/data/cpi/"),
+    ...series("米国CPI", "https://data.bls.gov/timeseries/"),
+  ]]]);
+  const result = await readPageTables(blockRequest(store), ROOT, []);
+  assert.deepEqual(result.warnings, []);
+  assert.deepEqual(result.rows.map((r) => r.metric), ["日本CPI", "日本CPI", "日本CPI", "米国CPI", "米国CPI", "米国CPI"]);
+  assert.equal(dedupeRows(result.rows).dropped, 0);
+});
+
 test("preserves a rejected supplement row while updating valid rows in the same table", async () => {
   const section = "12. 輸入物価指数(日銀 企業物価指数・2020年平均=100)";
   const series = [1, 2, 3, 4, 5].map((i) => sample({

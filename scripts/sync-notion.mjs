@@ -375,27 +375,32 @@ export function rowsFromTable(rowBlocks, section, config = CONFIG) {
   // 公開ログに未採用のセルの内容を出さず、不備の種類と件数だけを伝える。
   const issues = new Map();
   const domains = SUPPLEMENT_SOURCES[section];
-  let previousSource = "";
+  let previous = null;
   let skippedEmpty = 0;
   dataRows.slice(1).forEach((block, index) => {
     const row = tableRowFromBlock(block, mapped.index, section);
     if (isBlank(row)) {
-      previousSource = "";
+      previous = null;
       skippedEmpty += 1;
       return;
     }
     // 明示的な同上記号は同じ表の直前の有効な出典のみ参照できる。
     // 省略されたスキームは、許可したドメインとパスが揃う場合に限り補う。
     if (domains) {
-      if (previousSource && /^(?:同上|〃)$/.test(row.source_url)) {
-        row.source_url = previousSource;
+      if (previous && /^(?:同上|〃)$/.test(row.source_url)) {
+        row.source_url = previous.source_url;
       } else if (/^(?:\/\/)?[a-z0-9.-]+\.[a-z]{2,}\/\S+$/i.test(row.source_url)) {
         const url = "https://" + row.source_url.replace(/^\/\//, "");
         if (hasPublicSource({ source_url: url }, domains)) row.source_url = url;
       }
+      // 「同」は並べ替え・重複判定の前に展開し、別の国や指標の値との混同を防ぐ。
+      if (previous && /^(?:同|同上|〃)$/.test(row.metric)
+          && row.source_url === previous.source_url && row.unit === previous.unit) {
+        row.metric = previous.metric;
+      }
     }
     const rowErrors = validateRow(row, issues);
-    previousSource = domains && !rowErrors.length && hasPublicSource(row, domains) ? row.source_url : "";
+    previous = domains && !rowErrors.length && hasPublicSource(row, domains) ? row : null;
     if (rowErrors.length) {
       errors.push(`「${clip(section)}」の ${index + 1} 行目（${clip(row.metric)} / ${clip(row.period)}）: ${rowErrors.join("、")}`);
     } else {
