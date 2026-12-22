@@ -11,10 +11,10 @@
  *   NOTION_TOKEN=secret node scripts/sync-notion.mjs
  *
  * トークンは環境変数 NOTION_TOKEN だけを読む。ログや引数には出さない。
- * 取得・検証に失敗したとき、件数が空のとき、現在の8割未満のときは
+ * 基本表の取得・検証に失敗したとき、件数が空のとき、現在の8割未満のときは
  * site/data.json を書き換えずに終了コード 1 で止まる。
  *
- * 直す場所はこの CONFIG だけ。
+ * 設定は CONFIG と SUPPLEMENT_SOURCES。
  * - columns: 表の見出しセルの名前
  * - sections: 見出し文 → site/data.json の section
  * - ignoreHeadings: 取り込まない見出し
@@ -31,10 +31,30 @@ import { fileURLToPath, pathToFileURL } from "node:url";
 const ROW_FIELDS = ["section", "metric", "period", "value", "unit", "source_url", "retrieved"];
 const TABLE_FIELDS = ["metric", "period", "value", "unit", "source_url", "retrieved"];
 
+// 追加表は確認した見出しと公開出典の組み合わせだけを許可する。
+// 日付付きの追記を既存のグラフと混ぜず、出典付きの別表として表示する。
+const SUPPLEMENT_SOURCES = {
+  "12. 輸入物価指数(日銀 企業物価指数・2020年平均=100)": ["boj.or.jp"],
+  "13. 企業物価指数 PC・カメラ（日銀 企業物価指数・2020年平均=100）": ["boj.or.jp"],
+  "2026-12-11 追記: 日銀 企業物価指数 2026年11月速報（発表日2026-12-10）": ["boj.or.jp"],
+  "2026-12-14 追記: TrendForce NAND契約価格予測の改定（2026-12-11）": ["trendforce.com", "dramexchange.com"],
+  "2026-12-15 追記: PCの消費者物価（日米）": ["stat.go.jp", "e-stat.go.jp", "bls.gov", "fred.stlouisfed.org"],
+};
+
+function hasPublicSource(row, domains) {
+  try {
+    const url = new URL(row.source_url);
+    return url.protocol === "https:" && !url.username && !url.password && !url.port
+      && domains.some((domain) => url.hostname === domain || url.hostname.endsWith("." + domain));
+  } catch {
+    return false;
+  }
+}
+
 /**
  * 見出しと列の対応はここだけを見る。
  * sections のキーは Notion の heading_2 の文、値は site/data.json の section。
- * キーが無い見出しは、先頭の番号と名前で data.json の既存 section に合わせる。
+ * 番号の一致だけでは別の表を公開しない。
  * 見出しの文言が変わったときは、左辺だけ直せばよい。
  */
 export const CONFIG = {
@@ -66,6 +86,7 @@ export const CONFIG = {
     "9. デジタルカメラ出荷 2026年(CIPA)": "9. デジタルカメラ出荷 2026年(CIPA)",
     "10. プリンター(JEITA / IDC)": "10. プリンター(JEITA / IDC)",
     "11. 車載(JEITA カーAVC機器 国内出荷金額 / 国内新車販売)": "11. 車載(JEITA カーAVC機器 国内出荷金額 / 国内新車販売)",
+    ...Object.fromEntries(Object.keys(SUPPLEMENT_SOURCES).map((name) => [name, name])),
   },
 };
 
@@ -241,21 +262,9 @@ export function resolveSection(heading, existingSections, config = CONFIG) {
   const exact = known.find((section) => section === text || normName(section) === normName(text));
   if (exact) return exact;
 
-  const number = sectionNumber(text);
-  if (number != null) {
-    const byNumber = known.filter((section) => sectionNumber(section) === number);
-    const byNumberAndName = byNumber.filter((section) => sectionLabel(section) === sectionLabel(text));
-    if (byNumberAndName.length === 1) return byNumberAndName[0];
-    if (byNumber.length === 1) return byNumber[0];
-  }
   const byName = known.filter((section) => sectionLabel(text) && sectionLabel(section) === sectionLabel(text));
   if (byName.length === 1) return byName[0];
-
-  throw new Error(
-    `見出し「${text}」を site/data.json の section に対応できません。`
-    + "scripts/sync-notion.mjs の CONFIG.sections に、その見出しと既存の section を足してください。"
-    + ` 既存: ${known.join("、") || "(なし)"}`,
-  );
+  return undefined; // 未登録。公開ログにも見出しや表の中身を出さない。
 }
 
 export function columnIndexFromHeader(cells, config = CONFIG) {
@@ -313,7 +322,8 @@ export function sortRows(rows) {
 }
 
 function isBlank(row) {
-  return ROW_FIELDS.every((field) => !String(row[field] ?? "").trim());
+  // section は見出しから補った値なので、表の空行判定には含めない。
+  return TABLE_FIELDS.every((field) => !String(row[field] ?? "").trim());
 }
 
 export function validateRow(row) {
@@ -505,6 +515,8 @@ export async function readPageTables(request, rootId, existingSections, config =
   let skippedEmpty = 0;
   let ignored = 0;
   let tables = 0;
+  const warnings = [];
+  const incomplete = new Set();
   for (const block of pageBlocks) {
     if (block.archived || block.in_trash) continue;
     if (block.type === "heading_2") {
@@ -518,22 +530,37 @@ export async function readPageTables(request, rootId, existingSections, config =
       errors.push("最初の見出しより前に表があります。");
       continue;
     }
-    let section;
-    try {
-      section = resolveSection(heading, existingSections, config);
-    } catch (error) {
-      errors.push(error.message);
+    const section = resolveSection(heading, existingSections, config);
+    if (section === undefined) {
+      warnings.push(`表 #${tables} は未登録のため保留しました。公開するには出典を確認し、見出しを登録してください。`);
       continue;
     }
     if (section == null) continue;
+    const domains = SUPPLEMENT_SOURCES[section];
     let rowBlocks;
     try {
       rowBlocks = await listChildren(request, block.id);
     } catch (error) {
+      if (domains) {
+        incomplete.add(section);
+        warnings.push(`追加表 #${tables} を取得できなかったため保留しました。`);
+        continue;
+      }
       errors.push(`見出し「${heading}」の表を読めませんでした: ${error.message}`);
       continue;
     }
     const parsed = rowsFromTable(rowBlocks, section, config);
+    if (domains) {
+      const valid = parsed.rows.filter((row) => hasPublicSource(row, domains));
+      const rejected = parsed.rows.length - valid.length;
+      if (parsed.errors.length || rejected || !valid.length) {
+        incomplete.add(section);
+        warnings.push(`追加表 #${tables} の一部または全部を保留しました（形式エラー ${parsed.errors.length}、対象外の出典 ${rejected}、採用 ${valid.length}）。`);
+      }
+      rows.push(...valid);
+      skippedEmpty += parsed.skippedEmpty;
+      continue;
+    }
     if (parsed.rows.length === 0 && parsed.errors.length === 0 && (existingSections || []).includes(section)) {
       errors.push(`見出し「${section}」の表にデータ行がありません。`);
     }
@@ -545,7 +572,7 @@ export async function readPageTables(request, rootId, existingSections, config =
   if (tables === 0 && errors.length === 0) {
     errors.push("ページに表がありません。見出し（heading_2）と表（table）のページか確認してください。");
   }
-  return { rows, errors: errors.slice(0, 20), skippedEmpty, ignored, tables };
+  return { rows, errors: errors.slice(0, 20), warnings, incomplete, skippedEmpty, ignored, tables };
 }
 
 export function rowsChanged(existing, incomingPublic) {
@@ -587,6 +614,7 @@ export async function runSync({
     config,
   );
   log(`ページの表 ${page.tables} 件を読みました。無視した見出し ${page.ignored} 件。`);
+  for (const warning of page.warnings) log(`::warning::${warning}`);
   if (page.errors.length) {
     throw new Error(`表の検証に失敗したため、site/data.json は更新しません。\n${page.errors.join("\n")}`);
   }
@@ -595,9 +623,15 @@ export async function runSync({
   for (const warning of deduped.warnings.slice(0, 20)) log(warning);
   if (deduped.warnings.length > 20) log(`ほか ${deduped.warnings.length - 20} 件の重複があります。`);
   if (deduped.dropped) log(`重複 ${deduped.dropped} 件を除きました。`);
-  const incoming = sortRows(deduped.rows).map(toPublicRow);
-  const guard = guardIncoming(existing.rows, incoming, config);
+  const guard = guardIncoming(existing.rows, deduped.rows, config);
   if (!guard.ok) throw new Error(guard.reason);
+  // 新規取得分だけで8割検査を通った後、丸ごと欠けた小さな表や保留行の前回値を保持する。
+  const received = new Set(deduped.rows.map((row) => row.section));
+  const keys = new Set(deduped.rows.map(rowKey));
+  const retained = existing.rows.filter((row) => !received.has(row.section)
+    || (page.incomplete.has(row.section) && !keys.has(rowKey(row))));
+  if (retained.length) log(`::warning::取得できなかった ${retained.length} 行は前回値を保持します。`);
+  const incoming = sortRows([...deduped.rows, ...retained]).map(toPublicRow);
   log(`検証後 ${incoming.length} 件（現在 ${existing.rows.length} 件）。`);
   if (!rowsChanged(existing, incoming)) {
     log("行に差分はないため、site/data.json はそのままにします。");

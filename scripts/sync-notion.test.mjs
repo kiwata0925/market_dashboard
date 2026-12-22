@@ -176,13 +176,103 @@ test("maps header positions, including a shifted column order", () => {
   assert.equal(mapped.index.source_url, 1);
 });
 
-test("maps a heading onto the existing section by number and by the CONFIG table", () => {
+test("matches configured or known labels without trusting a section number alone", () => {
   const known = Object.values(CONFIG.sections);
   assert.equal(resolveSection("1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)", known), known[0]);
-  assert.equal(resolveSection("1. 別名でも番号が同じ", known, { ...CONFIG, sections: {} }), known[0]);
+  assert.equal(resolveSection("1. 別名でも番号が同じ", known), undefined);
+  assert.equal(resolveSection("2. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)", known), known[0]);
   assert.equal(resolveSection("データ未取得", known), null);
   assert.equal(isIgnoredHeading("## データ未取得"), true);
-  assert.throws(() => resolveSection("12. 新しい節", known, { ...CONFIG, sections: {} }), /CONFIG\.sections/);
+  assert.equal(resolveSection("12. 新しい節", known), undefined);
+});
+
+test("an unknown table does not block other updates or disclose its contents", async () => {
+  const original = sample();
+  const next = sample({ period: "2026-12-08" });
+  const store = pageOf([
+    ["14. 非公開メモ", [sample({ value: "非公開" })]],
+    [original.section, [original, next]],
+  ]);
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), "notion-sync-"));
+  const dataPath = path.join(dir, "data.json");
+  fs.writeFileSync(dataPath, JSON.stringify(buildDocument([original], { updatedAt: "2026-12-07" })));
+  const logs = [];
+  const sync = () => runSync({ token: "test", request: blockRequest(store), dataPath, log: (s) => logs.push(s) });
+  const result = await sync();
+  assert.equal(result.written, true);
+  assert.deepEqual(result.document.rows, sortRows([original, next]));
+  assert.match(logs.join(" "), /::warning::.*未登録/);
+  assert.doesNotMatch(logs.join(" "), /非公開/);
+  assert.equal((await sync()).status, "unchanged");
+});
+
+test("accepts only registered supplements with valid rows and matching public sources", async () => {
+  const titles = [
+    "12. 輸入物価指数(日銀 企業物価指数・2020年平均=100)",
+    "13. 企業物価指数 PC・カメラ（日銀 企業物価指数・2020年平均=100）",
+    "2026-12-11 追記: 日銀 企業物価指数 2026年11月速報（発表日2026-12-10）",
+    "2026-12-14 追記: TrendForce NAND契約価格予測の改定（2026-12-11）",
+    "2026-12-15 追記: PCの消費者物価（日米）",
+  ];
+  const hosts = ["www.boj.or.jp", "www.stat-search.boj.or.jp", "www.boj.or.jp", "www.trendforce.com", "www.bls.gov"];
+  const tables = titles.map((section, i) => [section, [sample({ source_url: "https://" + hosts[i] + "/data" })]]);
+  tables[0][1].push(
+    sample({ source_url: "https://www.boj.or.jp.invalid/" }),
+    sample({ source_url: "https://secret@www.boj.or.jp/" }),
+    sample({ value: "" }),
+  );
+  const result = await readPageTables(blockRequest(pageOf(tables)), ROOT, []);
+  assert.deepEqual(result.errors, []);
+  assert.deepEqual(result.rows.map((r) => r.section), titles);
+  assert.equal(result.warnings.length, 1);
+  assert.equal(result.incomplete.has(titles[0]), true);
+});
+
+test("keeps a missing small section without counting it toward the 80% guard", async () => {
+  const rows = [1, 2, 3, 4].map((i) => sample({ period: "2026-0" + i }));
+  const extra = sample({ section: "10. プリンター(JEITA / IDC)" });
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), "notion-sync-"));
+  const dataPath = path.join(dir, "data.json");
+  fs.writeFileSync(dataPath, JSON.stringify(buildDocument([...rows, extra], { updatedAt: "2026-12-07" })));
+  const sync = (items) => runSync({
+    token: "test", dataPath, request: blockRequest(pageOf([[sample().section, items]])), log: () => {},
+  });
+  await assert.rejects(() => sync(rows.slice(1)), /未満/);
+  rows[0].value = "123";
+  const result = await sync(rows);
+  assert.deepEqual(result.document.rows, [...rows, extra]);
+});
+
+test("preserves a rejected supplement row while updating valid rows in the same table", async () => {
+  const section = "12. 輸入物価指数(日銀 企業物価指数・2020年平均=100)";
+  const series = [1, 2, 3, 4, 5].map((i) => sample({
+    section, metric: "テスト指数", unit: "指数", value: String(i), period: "2026-0" + i,
+    source_url: "https://www.boj.or.jp/statistics/",
+  }));
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), "notion-sync-"));
+  const dataPath = path.join(dir, "data.json");
+  fs.writeFileSync(dataPath, JSON.stringify(buildDocument(series, { updatedAt: "2026-12-07" })));
+  const corrected = { ...series[0], value: "101" };
+  const store = pageOf([[section, [
+    corrected, { ...series[1], source_url: "https://example.org/private" }, ...series.slice(2),
+  ]]]);
+  const result = await runSync({ token: "test", dataPath, request: blockRequest(store), log: () => {} });
+  assert.deepEqual(result.document.rows, [corrected, ...series.slice(1)]);
+});
+
+test("a failed supplemental request and empty cells do not stop a valid base table", async () => {
+  const store = pageOf([
+    ["12. 輸入物価指数(日銀 企業物価指数・2020年平均=100)", []],
+    [sample().section, [sample()]],
+  ]);
+  const tables = store.get(normalizeId(ROOT)).filter((b) => b.type === "table");
+  store.delete(tables[0].id);
+  store.get(tables[1].id).push(tableRow(nextId(), HEADER.map(() => [])));
+  const result = await readPageTables(blockRequest(store), ROOT, [sample().section]);
+  assert.deepEqual(result.errors, []);
+  assert.equal(result.skippedEmpty, 1);
+  assert.equal(result.warnings.length, 1);
+  assert.deepEqual(result.rows.map(toPublicRow), [sample()]);
 });
 
 test("dedupes on section, metric, and period, keeping the newer retrieval", () => {
