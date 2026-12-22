@@ -36,6 +36,8 @@ const TABLE_FIELDS = ["metric", "period", "value", "unit", "source_url", "retrie
 const SUPPLEMENT_SOURCES = {
   "12. 輸入物価指数(日銀 企業物価指数・2020年平均=100)": ["boj.or.jp"],
   "13. 企業物価指数 PC・カメラ（日銀 企業物価指数・2020年平均=100）": ["boj.or.jp"],
+  "14. 消費者物価指数（PC・カメラ・プリンター）": ["stat.go.jp", "e-stat.go.jp", "bls.gov", "fred.stlouisfed.org"],
+  "15. 国内PC出荷（MM総研）": ["m2ri.jp"],
   "2026-12-11 追記: 日銀 企業物価指数 2026年11月速報（発表日2026-12-10）": ["boj.or.jp"],
   "2026-12-14 追記: TrendForce NAND契約価格予測の改定（2026-12-11）": ["trendforce.com", "dramexchange.com"],
   "2026-12-15 追記: PCの消費者物価（日米）": ["stat.go.jp", "e-stat.go.jp", "bls.gov", "fred.stlouisfed.org"],

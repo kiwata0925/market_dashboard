@@ -210,11 +210,14 @@ test("accepts only registered supplements with valid rows and matching public so
   const titles = [
     "12. 輸入物価指数(日銀 企業物価指数・2020年平均=100)",
     "13. 企業物価指数 PC・カメラ（日銀 企業物価指数・2020年平均=100）",
+    "14. 消費者物価指数（PC・カメラ・プリンター）",
+    "15. 国内PC出荷（MM総研）",
     "2026-12-11 追記: 日銀 企業物価指数 2026年11月速報（発表日2026-12-10）",
     "2026-12-14 追記: TrendForce NAND契約価格予測の改定（2026-12-11）",
     "2026-12-15 追記: PCの消費者物価（日米）",
   ];
-  const hosts = ["www.boj.or.jp", "www.stat-search.boj.or.jp", "www.boj.or.jp", "www.trendforce.com", "www.bls.gov"];
+  const hosts = ["www.boj.or.jp", "www.stat-search.boj.or.jp", "www.e-stat.go.jp",
+    "www.m2ri.jp", "www.boj.or.jp", "www.trendforce.com", "www.bls.gov"];
   const tables = titles.map((section, i) => [section, [sample({ source_url: "https://" + hosts[i] + "/data" })]]);
   tables[0][1].push(
     sample({ source_url: "https://www.boj.or.jp.invalid/" }),
