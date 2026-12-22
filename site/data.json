@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-22T09:49:35+09:00",
+  "updated_at": "2026-12-22T09:54:50+09:00",
   "timezone": "Asia/Tokyo",
   "source": "notion",
   "notion_page_id": "42ec9a8661138146b27cfd618b56e5f6",
-  "row_count": 673,
+  "row_count": 677,
   "rows": [
     {
       "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
@@ -6034,6 +6034,42 @@
       "unit": "%",
       "source_url": "https://www.trendforce.com/news/2026/12/11/news-sandisk-flags-softer-consumer-demand-over-past-2-3-months-sees-flat-to-slightly-lower-bit-demand-in-2027/",
       "retrieved": "2026-12-14"
+    },
+    {
+      "section": "2026-12-15 追記: PCの消費者物価（日米）",
+      "metric": "同",
+      "period": "2025-11",
+      "value": "-0.2",
+      "unit": "%",
+      "source_url": "https://data.bls.gov/timeseries/CUUR0000SEEE01?output_view=pct_12mths",
+      "retrieved": "2026-12-15"
+    },
+    {
+      "section": "2026-12-15 追記: PCの消費者物価（日米）",
+      "metric": "同",
+      "period": "2026-08",
+      "value": "8.4",
+      "unit": "%",
+      "source_url": "https://data.bls.gov/timeseries/CUUR0000SEEE01?output_view=pct_12mths",
+      "retrieved": "2026-12-15"
+    },
+    {
+      "section": "2026-12-15 追記: PCの消費者物価（日米）",
+      "metric": "同",
+      "period": "2026-09",
+      "value": "9.7",
+      "unit": "%",
+      "source_url": "https://data.bls.gov/timeseries/CUUR0000SEEE01?output_view=pct_12mths",
+      "retrieved": "2026-12-15"
+    },
+    {
+      "section": "2026-12-15 追記: PCの消費者物価（日米）",
+      "metric": "同",
+      "period": "2026-10",
+      "value": "2.7（指数103.2）",
+      "unit": "%",
+      "source_url": "https://www.stat.go.jp/data/cpi/sokuhou/tsuki/index-t.html",
+      "retrieved": "2026-12-15"
     },
     {
       "section": "2026-12-15 追記: PCの消費者物価（日米）",
