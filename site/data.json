@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-22T10:07:49+09:00",
+  "updated_at": "2026-12-23T10:38:02+09:00",
   "timezone": "Asia/Tokyo",
   "source": "notion",
   "notion_page_id": "42ec9a8661138146b27cfd618b56e5f6",
-  "row_count": 729,
+  "row_count": 780,
   "rows": [
     {
       "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
@@ -40,6 +40,78 @@
       "unit": "円(税込)",
       "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2066586.html",
       "retrieved": "2026-12-09"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR4-3200 16GB×2枚組 平均値",
+      "period": "調査日終了 2025-12-06",
+      "value": "28,418",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2070296.html",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR4-3200 16GB×2枚組 最安値",
+      "period": "調査日終了 2025-12-06",
+      "value": "21,980",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2070296.html",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR5-6000 16GB×2枚組 平均値",
+      "period": "調査日終了 2025-12-06",
+      "value": "40,634",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2070296.html",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR5-6000 16GB×2枚組 最安値",
+      "period": "調査日終了 2025-12-06",
+      "value": "33,988",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2070296.html",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR4-3200 16GB×2枚組 平均値",
+      "period": "調査日終了 2025-12-20",
+      "value": "29,166",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2074218.html",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR4-3200 16GB×2枚組 最安値",
+      "period": "調査日終了 2025-12-20",
+      "value": "21,980",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2074218.html",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR5-6000 16GB×2枚組 平均値",
+      "period": "調査日終了 2025-12-20",
+      "value": "63,169",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2074218.html",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR5-6000 16GB×2枚組 最安値",
+      "period": "調査日終了 2025-12-20",
+      "value": "57,220",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2074218.html",
+      "retrieved": "2026-12-23"
     },
     {
       "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
@@ -184,6 +256,42 @@
       "unit": "円(税込)",
       "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2088314.html",
       "retrieved": "2026-12-06"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR4-3200 16GB×2枚組 平均値",
+      "period": "調査日終了 2026-03-07",
+      "value": "36,446",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/news/news/2092614.html",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR4-3200 16GB×2枚組 最安値",
+      "period": "調査日終了 2026-03-07",
+      "value": "34,320",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/news/news/2092614.html",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR5-6000 16GB×2枚組 平均値",
+      "period": "調査日終了 2026-03-07",
+      "value": "64,086",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/news/news/2092614.html",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR5-6000 16GB×2枚組 最安値",
+      "period": "調査日終了 2026-03-07",
+      "value": "59,980",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/news/news/2092614.html",
+      "retrieved": "2026-12-23"
     },
     {
       "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
@@ -836,6 +944,96 @@
     {
       "section": "2. DRAM 契約・スポット(TrendForce 公開価格表)",
       "metric": "DDR3 4Gb 512Mx8 1600/1866 スポット平均",
+      "period": "2026-11-27 18:00(GMT+8)",
+      "value": "13.765",
+      "unit": "USD",
+      "source_url": "https://dramexchange.com/WeeklyResearch/PrinterFriendly/3/12904.html",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "section": "2. DRAM 契約・スポット(TrendForce 公開価格表)",
+      "metric": "DDR4 8Gb(1Gx8) 3200 スポット平均",
+      "period": "2026-11-27 18:00(GMT+8)",
+      "value": "42.714",
+      "unit": "USD",
+      "source_url": "https://dramexchange.com/WeeklyResearch/PrinterFriendly/3/12904.html",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "section": "2. DRAM 契約・スポット(TrendForce 公開価格表)",
+      "metric": "DDR3 4Gb 512Mx8 1600/1866 スポット平均",
+      "period": "2026-11-30 18:00(GMT+8)",
+      "value": "13.765",
+      "unit": "USD",
+      "source_url": "https://dramexchange.com/WeeklyResearch/PrinterFriendly/3/12906.html",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "section": "2. DRAM 契約・スポット(TrendForce 公開価格表)",
+      "metric": "DDR4 8Gb(1Gx8) 3200 スポット平均",
+      "period": "2026-11-30 18:00(GMT+8)",
+      "value": "42.429",
+      "unit": "USD",
+      "source_url": "https://dramexchange.com/WeeklyResearch/PrinterFriendly/3/12906.html",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "section": "2. DRAM 契約・スポット(TrendForce 公開価格表)",
+      "metric": "DDR3 4Gb 512Mx8 1600/1866 スポット平均",
+      "period": "2026-12-01 18:00(GMT+8)",
+      "value": "13.765",
+      "unit": "USD",
+      "source_url": "https://www.dramexchange.com/WeeklyResearch/PrinterFriendly/3/12908.html",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "section": "2. DRAM 契約・スポット(TrendForce 公開価格表)",
+      "metric": "DDR4 8Gb(1Gx8) 3200 スポット平均",
+      "period": "2026-12-01 18:00(GMT+8)",
+      "value": "42.064",
+      "unit": "USD",
+      "source_url": "https://www.dramexchange.com/WeeklyResearch/PrinterFriendly/3/12908.html",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "section": "2. DRAM 契約・スポット(TrendForce 公開価格表)",
+      "metric": "DDR3 4Gb 512Mx8 1600/1866 スポット平均",
+      "period": "2026-12-02 18:00(GMT+8)",
+      "value": "13.765",
+      "unit": "USD",
+      "source_url": "https://www.dramexchange.com/WeeklyResearch/PrinterFriendly/3/12910.html",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "section": "2. DRAM 契約・スポット(TrendForce 公開価格表)",
+      "metric": "DDR4 8Gb(1Gx8) 3200 スポット平均",
+      "period": "2026-12-02 18:00(GMT+8)",
+      "value": "41.571",
+      "unit": "USD",
+      "source_url": "https://www.dramexchange.com/WeeklyResearch/PrinterFriendly/3/12910.html",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "section": "2. DRAM 契約・スポット(TrendForce 公開価格表)",
+      "metric": "DDR3 4Gb 512Mx8 1600/1866 スポット平均",
+      "period": "2026-12-03 18:00(GMT+8)",
+      "value": "13.765",
+      "unit": "USD",
+      "source_url": "https://www.dramexchange.com/WeeklyResearch/PrinterFriendly/3/12911.html",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "section": "2. DRAM 契約・スポット(TrendForce 公開価格表)",
+      "metric": "DDR4 8Gb(1Gx8) 3200 スポット平均",
+      "period": "2026-12-03 18:00(GMT+8)",
+      "value": "41.196",
+      "unit": "USD",
+      "source_url": "https://www.dramexchange.com/WeeklyResearch/PrinterFriendly/3/12911.html",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "section": "2. DRAM 契約・スポット(TrendForce 公開価格表)",
+      "metric": "DDR3 4Gb 512Mx8 1600/1866 スポット平均",
       "period": "2026-12-04 18:10(GMT+8)",
       "value": "13.765",
       "unit": "USD(前セッション比 0.00%)",
@@ -868,6 +1066,132 @@
       "unit": "USD(前セッション比 -0.80%)",
       "source_url": "https://www.trendforce.com/price/dram/dram_spot",
       "retrieved": "2026-12-06"
+    },
+    {
+      "section": "2. DRAM 契約・スポット(TrendForce 公開価格表)",
+      "metric": "DDR3 4Gb 512Mx8 1600/1866 スポット平均",
+      "period": "2026-12-07 18:00(GMT+8)",
+      "value": "13.765",
+      "unit": "USD",
+      "source_url": "https://www.dramexchange.com/WeeklyResearch/PrinterFriendly/3/12916.html",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "section": "2. DRAM 契約・スポット(TrendForce 公開価格表)",
+      "metric": "DDR4 8Gb(1Gx8) 3200 スポット平均",
+      "period": "2026-12-07 18:00(GMT+8)",
+      "value": "41.018",
+      "unit": "USD",
+      "source_url": "https://www.dramexchange.com/WeeklyResearch/PrinterFriendly/3/12916.html",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "section": "2. DRAM 契約・スポット(TrendForce 公開価格表)",
+      "metric": "DDR3 4Gb 512Mx8 1600/1866 スポット平均",
+      "period": "2026-12-08 18:00(GMT+8)",
+      "value": "13.765",
+      "unit": "USD",
+      "source_url": "https://www.dramexchange.com/WeeklyResearch/PrinterFriendly/3/12917.html",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "section": "2. DRAM 契約・スポット(TrendForce 公開価格表)",
+      "metric": "DDR4 8Gb(1Gx8) 3200 スポット平均",
+      "period": "2026-12-08 18:00(GMT+8)",
+      "value": "40.804",
+      "unit": "USD",
+      "source_url": "https://www.dramexchange.com/WeeklyResearch/PrinterFriendly/3/12917.html",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "section": "2. DRAM 契約・スポット(TrendForce 公開価格表)",
+      "metric": "DDR3 4Gb 512Mx8 1600/1866 スポット平均",
+      "period": "2026-12-09 18:00(GMT+8)",
+      "value": "13.765",
+      "unit": "USD",
+      "source_url": "https://www.dramexchange.com/WeeklyResearch/PrinterFriendly/3/12919.html",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "section": "2. DRAM 契約・スポット(TrendForce 公開価格表)",
+      "metric": "DDR4 8Gb(1Gx8) 3200 スポット平均",
+      "period": "2026-12-09 18:00(GMT+8)",
+      "value": "40.696",
+      "unit": "USD",
+      "source_url": "https://www.dramexchange.com/WeeklyResearch/PrinterFriendly/3/12919.html",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "section": "2. DRAM 契約・スポット(TrendForce 公開価格表)",
+      "metric": "DDR3 4Gb 512Mx8 1600/1866 スポット平均",
+      "period": "2026-12-10 18:00(GMT+8)",
+      "value": "13.765",
+      "unit": "USD",
+      "source_url": "https://www.dramexchange.com/WeeklyResearch/PrinterFriendly/3/12921.html",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "section": "2. DRAM 契約・スポット(TrendForce 公開価格表)",
+      "metric": "DDR4 8Gb(1Gx8) 3200 スポット平均",
+      "period": "2026-12-10 18:00(GMT+8)",
+      "value": "40.607",
+      "unit": "USD",
+      "source_url": "https://www.dramexchange.com/WeeklyResearch/PrinterFriendly/3/12921.html",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "section": "2. DRAM 契約・スポット(TrendForce 公開価格表)",
+      "metric": "DDR3 4Gb 512Mx8 1600/1866 スポット平均",
+      "period": "2026-12-11 18:00(GMT+8)",
+      "value": "13.765",
+      "unit": "USD",
+      "source_url": "https://www.dramexchange.com/WeeklyResearch/PrinterFriendly/3/12922.html",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "section": "2. DRAM 契約・スポット(TrendForce 公開価格表)",
+      "metric": "DDR4 8Gb(1Gx8) 3200 スポット平均",
+      "period": "2026-12-11 18:00(GMT+8)",
+      "value": "40.321",
+      "unit": "USD",
+      "source_url": "https://www.dramexchange.com/WeeklyResearch/PrinterFriendly/3/12922.html",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "section": "2. DRAM 契約・スポット(TrendForce 公開価格表)",
+      "metric": "DDR3 4Gb 512Mx8 1600/1866 スポット平均",
+      "period": "2026-12-14 18:00(GMT+8)",
+      "value": "13.765",
+      "unit": "USD",
+      "source_url": "https://www.dramexchange.com/WeeklyResearch/PrinterFriendly/3/12923.html",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "section": "2. DRAM 契約・スポット(TrendForce 公開価格表)",
+      "metric": "DDR4 8Gb(1Gx8) 3200 スポット平均",
+      "period": "2026-12-14 18:00(GMT+8)",
+      "value": "40.232",
+      "unit": "USD",
+      "source_url": "https://www.dramexchange.com/WeeklyResearch/PrinterFriendly/3/12923.html",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "section": "2. DRAM 契約・スポット(TrendForce 公開価格表)",
+      "metric": "DDR3 4Gb 512Mx8 1600/1866 スポット平均",
+      "period": "2026-12-15 18:00(GMT+8)",
+      "value": "13.895",
+      "unit": "USD",
+      "source_url": "https://www.dramexchange.com/WeeklyResearch/PrinterFriendly/3/12924.html",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "section": "2. DRAM 契約・スポット(TrendForce 公開価格表)",
+      "metric": "DDR4 8Gb(1Gx8) 3200 スポット平均",
+      "period": "2026-12-15 18:00(GMT+8)",
+      "value": "40.143",
+      "unit": "USD",
+      "source_url": "https://www.dramexchange.com/WeeklyResearch/PrinterFriendly/3/12924.html",
+      "retrieved": "2026-12-23"
     },
     {
       "section": "2. DRAM 契約・スポット(TrendForce 公開価格表)",
@@ -1015,6 +1339,42 @@
     },
     {
       "section": "2. DRAM 契約・スポット(TrendForce 公開価格表)",
+      "metric": "DDR3 4Gb 512Mx8 1600/1866 スポット平均",
+      "period": "2026-12-22 18:10(GMT+8)",
+      "value": "13.849",
+      "unit": "USD(前セッション比 0.00%)",
+      "source_url": "https://www.trendforce.com/price/dram/dram_spot",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "section": "2. DRAM 契約・スポット(TrendForce 公開価格表)",
+      "metric": "DDR4 16Gb(2Gx8) 3200 スポット平均",
+      "period": "2026-12-22 18:10(GMT+8)",
+      "value": "66.00",
+      "unit": "USD(前セッション比 -0.38%)",
+      "source_url": "https://www.trendforce.com/price/dram/dram_spot",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "section": "2. DRAM 契約・スポット(TrendForce 公開価格表)",
+      "metric": "DDR4 8Gb(1Gx8) 3200 スポット平均",
+      "period": "2026-12-22 18:10(GMT+8)",
+      "value": "38.56",
+      "unit": "USD(前セッション比 -0.62%)",
+      "source_url": "https://www.trendforce.com/price/dram/dram_spot",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "section": "2. DRAM 契約・スポット(TrendForce 公開価格表)",
+      "metric": "DDR5 16Gb(2Gx8) 4800/5600 スポット平均",
+      "period": "2026-12-22 18:10(GMT+8)",
+      "value": "50.167",
+      "unit": "USD(前セッション比 -1.31%)",
+      "source_url": "https://www.trendforce.com/price/dram/dram_spot",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "section": "2. DRAM 契約・スポット(TrendForce 公開価格表)",
       "metric": "DDR4 16GB SO-DIMM 契約価格 平均",
       "period": "2026年10月後半",
       "value": "310.00",
@@ -1133,6 +1493,60 @@
     {
       "section": "3. NAND Flash(TrendForce 公開価格表)",
       "metric": "256Gb TLC ウエハースポット 平均",
+      "period": "2026-11-30 14:40(GMT+8)",
+      "value": "16.646",
+      "unit": "USD(前セッション比 -8.25%)",
+      "source_url": "https://www.trendforce.com/price/flash/flash_spot",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "section": "3. NAND Flash(TrendForce 公開価格表)",
+      "metric": "512Gb TLC ウエハースポット 平均",
+      "period": "2026-11-30 14:40(GMT+8)",
+      "value": "12.659",
+      "unit": "USD(前セッション比 -8.18%)",
+      "source_url": "https://www.trendforce.com/news/2026/12/02/insights-memory-spot-price-update-512gb-tlc-wafer-spot-prices-fall-8-18-on-weak-nand-demand-outlook-for-the-coming-quarter/",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "section": "3. NAND Flash(TrendForce 公開価格表)",
+      "metric": "MLC 64Gb 8GBx8 スポット平均",
+      "period": "2026-11-30 14:40(GMT+8)",
+      "value": "44.902",
+      "unit": "USD(前セッション比 +0.42%)",
+      "source_url": "https://www.trendforce.com/price/flash/flash_spot",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "section": "3. NAND Flash(TrendForce 公開価格表)",
+      "metric": "256Gb TLC ウエハースポット 平均",
+      "period": "2026-12-07 14:40(GMT+8)",
+      "value": "12.696",
+      "unit": "USD(前セッション比 -23.73%)",
+      "source_url": "https://www.trendforce.com/price/flash/flash_spot",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "section": "3. NAND Flash(TrendForce 公開価格表)",
+      "metric": "512Gb TLC ウエハースポット 平均",
+      "period": "2026-12-07 14:40(GMT+8)",
+      "value": "10.069",
+      "unit": "USD(前セッション比 -20.46%)",
+      "source_url": "https://www.trendforce.com/news/2026/12/09/insights-memory-spot-price-update-512gb-tlc-nand-wafer-spot-prices-tumble-20-46-amid-inventory-sell-offs/",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "section": "3. NAND Flash(TrendForce 公開価格表)",
+      "metric": "MLC 64Gb 8GBx8 スポット平均",
+      "period": "2026-12-07 14:40(GMT+8)",
+      "value": "45.087",
+      "unit": "USD(前セッション比 +0.41%)",
+      "source_url": "https://www.trendforce.com/price/flash/flash_spot",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "section": "3. NAND Flash(TrendForce 公開価格表)",
+      "metric": "256Gb TLC ウエハースポット 平均",
       "period": "2026-12-14 14:40(GMT+8)",
       "value": "11.571",
       "unit": "USD(前セッション比 -8.86%)",
@@ -1156,6 +1570,33 @@
       "unit": "USD(前セッション比 +0.55%)",
       "source_url": "https://www.trendforce.com/price/flash/flash_spot",
       "retrieved": "2026-12-22"
+    },
+    {
+      "section": "3. NAND Flash(TrendForce 公開価格表)",
+      "metric": "PC-Client OEM SSD 1TB TLC PCIe Value 契約価格 平均",
+      "period": "2026年4Q(更新 2026-10-29)",
+      "value": "335.13",
+      "unit": "USD",
+      "source_url": "https://www.trendforce.com/price/flash/flash_spot",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "section": "3. NAND Flash(TrendForce 公開価格表)",
+      "metric": "PC-Client OEM SSD 256GB TLC PCIe Value 契約価格 平均",
+      "period": "2026年4Q(更新 2026-10-29)",
+      "value": "156.50",
+      "unit": "USD",
+      "source_url": "https://www.trendforce.com/price/flash/flash_spot",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "section": "3. NAND Flash(TrendForce 公開価格表)",
+      "metric": "PC-Client OEM SSD 512GB TLC PCIe Value 契約価格 平均",
+      "period": "2026年4Q(更新 2026-10-29)",
+      "value": "206.88",
+      "unit": "USD",
+      "source_url": "https://www.trendforce.com/price/flash/flash_spot",
+      "retrieved": "2026-12-23"
     },
     {
       "section": "4. メモリ 契約価格 前期比予測・業界売上(TrendForce)",
@@ -2680,12 +3121,30 @@
     },
     {
       "section": "6. 国内PC出荷 暦四半期・最新月内訳(JEITA)",
+      "metric": "国内PC出荷 2026年11月 デスクトップ金額",
+      "period": "2026-11",
+      "value": "117 (前年比 106.3%)",
+      "unit": "億円",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/pc/2026/11.html",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "section": "6. 国内PC出荷 暦四半期・最新月内訳(JEITA)",
       "metric": "国内PC出荷 2026年11月 ノート型台数",
       "period": "2026-11",
       "value": "257 (前年比 39.5%)",
       "unit": "千台",
       "source_url": "https://www.jeita.or.jp/japanese/stat/pc/2026/11.html",
       "retrieved": "2026-12-22"
+    },
+    {
+      "section": "6. 国内PC出荷 暦四半期・最新月内訳(JEITA)",
+      "metric": "国内PC出荷 2026年11月 ノート型金額",
+      "period": "2026-11",
+      "value": "516 (前年比 75.9%)",
+      "unit": "億円",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/pc/2026/11.html",
+      "retrieved": "2026-12-23"
     },
     {
       "section": "7. 世界PC出荷(IDC / Gartner / Omdia)",
@@ -4770,19 +5229,19 @@
       "section": "12. 輸入物価指数(日銀 企業物価指数・2020年平均=100)",
       "metric": "輸入物価 電気・電子機器(円ベース)",
       "period": "2026-09",
-      "value": "164.9",
+      "value": "165.1",
       "unit": "2020年=100",
       "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2600820001",
-      "retrieved": "2026-12-08"
+      "retrieved": "2026-12-23"
     },
     {
       "section": "12. 輸入物価指数(日銀 企業物価指数・2020年平均=100)",
       "metric": "輸入物価 電気・電子機器(契約通貨ベース)",
       "period": "2026-09",
-      "value": "122.3",
+      "value": "122.5",
       "unit": "2020年=100",
       "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2500820001",
-      "retrieved": "2026-12-08"
+      "retrieved": "2026-12-23"
     },
     {
       "section": "12. 輸入物価指数(日銀 企業物価指数・2020年平均=100)",
