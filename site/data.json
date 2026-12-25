@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-24T10:44:40+09:00",
+  "updated_at": "2026-12-25T10:38:26+09:00",
   "timezone": "Asia/Tokyo",
   "source": "notion",
   "notion_page_id": "42ec9a8661138146b27cfd618b56e5f6",
-  "row_count": 835,
+  "row_count": 993,
   "rows": [
     {
       "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
@@ -942,6 +942,42 @@
       "retrieved": "2026-12-22"
     },
     {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR4-3200 16GB×2枚組 平均値",
+      "period": "調査日終了 2026-12-19",
+      "value": "34,416",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2167068.html",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR4-3200 16GB×2枚組 最安値",
+      "period": "調査日終了 2026-12-19",
+      "value": "29,990",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2167068.html",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR5-6000 16GB×2枚組 平均値",
+      "period": "調査日終了 2026-12-19",
+      "value": "76,238",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2167068.html",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR5-6000 16GB×2枚組 最安値",
+      "period": "調査日終了 2026-12-19",
+      "value": "64,980",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2167068.html",
+      "retrieved": "2026-12-25"
+    },
+    {
       "section": "2. DRAM 契約・スポット(TrendForce 公開価格表)",
       "metric": "DDR3 4Gb 512Mx8 1600/1866 スポット平均",
       "period": "2026-11-27 18:00(GMT+8)",
@@ -1411,6 +1447,42 @@
     },
     {
       "section": "2. DRAM 契約・スポット(TrendForce 公開価格表)",
+      "metric": "DDR3 4Gb 512Mx8 1600/1866 スポット平均",
+      "period": "2026-12-24 18:10(GMT+8)",
+      "value": "13.849",
+      "unit": "USD(前セッション比 0.00%)",
+      "source_url": "https://www.trendforce.com/price/dram/dram_spot",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "section": "2. DRAM 契約・スポット(TrendForce 公開価格表)",
+      "metric": "DDR4 16Gb(2Gx8) 3200 スポット平均",
+      "period": "2026-12-24 18:10(GMT+8)",
+      "value": "64.875",
+      "unit": "USD(前セッション比 -0.95%)",
+      "source_url": "https://www.trendforce.com/price/dram/dram_spot",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "section": "2. DRAM 契約・スポット(TrendForce 公開価格表)",
+      "metric": "DDR4 8Gb(1Gx8) 3200 スポット平均",
+      "period": "2026-12-24 18:10(GMT+8)",
+      "value": "38.10",
+      "unit": "USD(前セッション比 -0.52%)",
+      "source_url": "https://www.trendforce.com/price/dram/dram_spot",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "section": "2. DRAM 契約・スポット(TrendForce 公開価格表)",
+      "metric": "DDR5 16Gb(2Gx8) 4800/5600 スポット平均",
+      "period": "2026-12-24 18:10(GMT+8)",
+      "value": "49.167",
+      "unit": "USD(前セッション比 -0.67%)",
+      "source_url": "https://www.trendforce.com/price/dram/dram_spot",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "section": "2. DRAM 契約・スポット(TrendForce 公開価格表)",
       "metric": "DDR4 16GB SO-DIMM 契約価格 平均",
       "period": "2026年10月後半",
       "value": "310.00",
@@ -1642,6 +1714,24 @@
       "unit": "USD",
       "source_url": "https://www.trendforce.com/price/flash/flash_spot",
       "retrieved": "2026-12-23"
+    },
+    {
+      "section": "4. メモリ 契約価格 前期比予測・業界売上(TrendForce)",
+      "metric": "世界DRAM業界売上 前期比",
+      "period": "2025-4Q",
+      "value": "+29.4(53.58十億米ドル)",
+      "unit": "% / 十億USD(記載のまま)",
+      "source_url": "https://www.trendforce.com/presscenter/news/20260226-12937.html",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "section": "4. メモリ 契約価格 前期比予測・業界売上(TrendForce)",
+      "metric": "世界DRAM業界売上 前期比",
+      "period": "2026-1Q",
+      "value": "+81(97十億米ドル)",
+      "unit": "% / 十億USD(記載のまま)",
+      "source_url": "https://www.trendforce.com/presscenter/news/20260601-13070.html",
+      "retrieved": "2026-12-25"
     },
     {
       "section": "4. メモリ 契約価格 前期比予測・業界売上(TrendForce)",
@@ -2995,6 +3085,1086 @@
     },
     {
       "section": "6. 国内PC出荷 暦四半期・最新月内訳(JEITA)",
+      "metric": "国内PC出荷 2024年1月 デスクトップ台数",
+      "period": "2024-01",
+      "value": "72 (前年比 67.6%)",
+      "unit": "千台",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/pc/2024/01.html",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "section": "6. 国内PC出荷 暦四半期・最新月内訳(JEITA)",
+      "metric": "国内PC出荷 2024年1月 デスクトップ金額",
+      "period": "2024-01",
+      "value": "90 (前年比 59.7%)",
+      "unit": "億円",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/pc/2024/01.html",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "section": "6. 国内PC出荷 暦四半期・最新月内訳(JEITA)",
+      "metric": "国内PC出荷 2024年1月 ノート型台数",
+      "period": "2024-01",
+      "value": "440 (前年比 104.5%)",
+      "unit": "千台",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/pc/2024/01.html",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "section": "6. 国内PC出荷 暦四半期・最新月内訳(JEITA)",
+      "metric": "国内PC出荷 2024年1月 ノート型金額",
+      "period": "2024-01",
+      "value": "517 (前年比 102.7%)",
+      "unit": "億円",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/pc/2024/01.html",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "section": "6. 国内PC出荷 暦四半期・最新月内訳(JEITA)",
+      "metric": "国内PC出荷 2024年2月 デスクトップ台数",
+      "period": "2024-02",
+      "value": "78 (前年比 78.6%)",
+      "unit": "千台",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/pc/2024/02.html",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "section": "6. 国内PC出荷 暦四半期・最新月内訳(JEITA)",
+      "metric": "国内PC出荷 2024年2月 デスクトップ金額",
+      "period": "2024-02",
+      "value": "107 (前年比 78.7%)",
+      "unit": "億円",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/pc/2024/02.html",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "section": "6. 国内PC出荷 暦四半期・最新月内訳(JEITA)",
+      "metric": "国内PC出荷 2024年2月 ノート型台数",
+      "period": "2024-02",
+      "value": "486 (前年比 109.6%)",
+      "unit": "千台",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/pc/2024/02.html",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "section": "6. 国内PC出荷 暦四半期・最新月内訳(JEITA)",
+      "metric": "国内PC出荷 2024年2月 ノート型金額",
+      "period": "2024-02",
+      "value": "581 (前年比 111.8%)",
+      "unit": "億円",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/pc/2024/02.html",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "section": "6. 国内PC出荷 暦四半期・最新月内訳(JEITA)",
+      "metric": "国内PC出荷台数 前年比(前年同期=100)",
+      "period": "2024-1Q(1-3月)",
+      "value": "100.8",
+      "unit": "%",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/pc/2024/03.html",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "section": "6. 国内PC出荷 暦四半期・最新月内訳(JEITA)",
+      "metric": "国内PC出荷台数(JEITA 暦四半期)",
+      "period": "2024-1Q(1-3月)",
+      "value": "1,923",
+      "unit": "千台",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/pc/2024/03.html",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "section": "6. 国内PC出荷 暦四半期・最新月内訳(JEITA)",
+      "metric": "国内PC出荷金額",
+      "period": "2024-1Q(1-3月)",
+      "value": "2,222",
+      "unit": "億円",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/pc/2024/03.html",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "section": "6. 国内PC出荷 暦四半期・最新月内訳(JEITA)",
+      "metric": "国内PC出荷金額 前年比(前年同期=100)",
+      "period": "2024-1Q(1-3月)",
+      "value": "100.4",
+      "unit": "%",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/pc/2024/03.html",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "section": "6. 国内PC出荷 暦四半期・最新月内訳(JEITA)",
+      "metric": "国内PC出荷 2024年4月 デスクトップ台数",
+      "period": "2024-04",
+      "value": "64 (前年比 80.3%)",
+      "unit": "千台",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/pc/2024/04.html",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "section": "6. 国内PC出荷 暦四半期・最新月内訳(JEITA)",
+      "metric": "国内PC出荷 2024年4月 デスクトップ金額",
+      "period": "2024-04",
+      "value": "89 (前年比 74.4%)",
+      "unit": "億円",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/pc/2024/04.html",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "section": "6. 国内PC出荷 暦四半期・最新月内訳(JEITA)",
+      "metric": "国内PC出荷 2024年4月 ノート型台数",
+      "period": "2024-04",
+      "value": "447 (前年比 121.4%)",
+      "unit": "千台",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/pc/2024/04.html",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "section": "6. 国内PC出荷 暦四半期・最新月内訳(JEITA)",
+      "metric": "国内PC出荷 2024年4月 ノート型金額",
+      "period": "2024-04",
+      "value": "578 (前年比 133.1%)",
+      "unit": "億円",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/pc/2024/04.html",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "section": "6. 国内PC出荷 暦四半期・最新月内訳(JEITA)",
+      "metric": "国内PC出荷 2024年5月 デスクトップ台数",
+      "period": "2024-05",
+      "value": "62 (前年比 79.9%)",
+      "unit": "千台",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/pc/2024/05.html",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "section": "6. 国内PC出荷 暦四半期・最新月内訳(JEITA)",
+      "metric": "国内PC出荷 2024年5月 デスクトップ金額",
+      "period": "2024-05",
+      "value": "79 (前年比 70.7%)",
+      "unit": "億円",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/pc/2024/05.html",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "section": "6. 国内PC出荷 暦四半期・最新月内訳(JEITA)",
+      "metric": "国内PC出荷 2024年5月 ノート型台数",
+      "period": "2024-05",
+      "value": "436 (前年比 144.7%)",
+      "unit": "千台",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/pc/2024/05.html",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "section": "6. 国内PC出荷 暦四半期・最新月内訳(JEITA)",
+      "metric": "国内PC出荷 2024年5月 ノート型金額",
+      "period": "2024-05",
+      "value": "516 (前年比 150.00%)",
+      "unit": "億円",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/pc/2024/05.html",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "section": "6. 国内PC出荷 暦四半期・最新月内訳(JEITA)",
+      "metric": "国内PC出荷 2024年6月 デスクトップ台数",
+      "period": "2024-06",
+      "value": "88 (前年比 87.00%)",
+      "unit": "千台",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/pc/2024/06.html",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "section": "6. 国内PC出荷 暦四半期・最新月内訳(JEITA)",
+      "metric": "国内PC出荷 2024年6月 デスクトップ金額",
+      "period": "2024-06",
+      "value": "101 (前年比 81.6%)",
+      "unit": "億円",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/pc/2024/06.html",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "section": "6. 国内PC出荷 暦四半期・最新月内訳(JEITA)",
+      "metric": "国内PC出荷 2024年6月 ノート型台数",
+      "period": "2024-06",
+      "value": "511 (前年比 90.9%)",
+      "unit": "千台",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/pc/2024/06.html",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "section": "6. 国内PC出荷 暦四半期・最新月内訳(JEITA)",
+      "metric": "国内PC出荷 2024年6月 ノート型金額",
+      "period": "2024-06",
+      "value": "576 (前年比 94.4%)",
+      "unit": "億円",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/pc/2024/06.html",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "section": "6. 国内PC出荷 暦四半期・最新月内訳(JEITA)",
+      "metric": "国内PC出荷台数 前年比(前年同期=100)",
+      "period": "2024-2Q(4-6月)",
+      "value": "107.9",
+      "unit": "%",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/pc/2024/09.html",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "section": "6. 国内PC出荷 暦四半期・最新月内訳(JEITA)",
+      "metric": "国内PC出荷台数(JEITA 暦四半期)",
+      "period": "2024-2Q(4-6月)",
+      "value": "1,609",
+      "unit": "千台",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/pc/2024/09.html",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "section": "6. 国内PC出荷 暦四半期・最新月内訳(JEITA)",
+      "metric": "国内PC出荷金額",
+      "period": "2024-2Q(4-6月)",
+      "value": "1,938",
+      "unit": "億円",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/pc/2024/09.html",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "section": "6. 国内PC出荷 暦四半期・最新月内訳(JEITA)",
+      "metric": "国内PC出荷金額 前年比(前年同期=100)",
+      "period": "2024-2Q(4-6月)",
+      "value": "111.2",
+      "unit": "%",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/pc/2024/09.html",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "section": "6. 国内PC出荷 暦四半期・最新月内訳(JEITA)",
+      "metric": "国内PC出荷 2024年7月 デスクトップ台数",
+      "period": "2024-07",
+      "value": "84 (前年比 112.5%)",
+      "unit": "千台",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/pc/2024/07.html",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "section": "6. 国内PC出荷 暦四半期・最新月内訳(JEITA)",
+      "metric": "国内PC出荷 2024年7月 デスクトップ金額",
+      "period": "2024-07",
+      "value": "105 (前年比 95.2%)",
+      "unit": "億円",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/pc/2024/07.html",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "section": "6. 国内PC出荷 暦四半期・最新月内訳(JEITA)",
+      "metric": "国内PC出荷 2024年7月 ノート型台数",
+      "period": "2024-07",
+      "value": "495 (前年比 143.2%)",
+      "unit": "千台",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/pc/2024/07.html",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "section": "6. 国内PC出荷 暦四半期・最新月内訳(JEITA)",
+      "metric": "国内PC出荷 2024年7月 ノート型金額",
+      "period": "2024-07",
+      "value": "573 (前年比 142.7%)",
+      "unit": "億円",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/pc/2024/07.html",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "section": "6. 国内PC出荷 暦四半期・最新月内訳(JEITA)",
+      "metric": "国内PC出荷 2024年8月 デスクトップ台数",
+      "period": "2024-08",
+      "value": "83 (前年比 121.3%)",
+      "unit": "千台",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/pc/2024/08.html",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "section": "6. 国内PC出荷 暦四半期・最新月内訳(JEITA)",
+      "metric": "国内PC出荷 2024年8月 デスクトップ金額",
+      "period": "2024-08",
+      "value": "107 (前年比 106.4%)",
+      "unit": "億円",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/pc/2024/08.html",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "section": "6. 国内PC出荷 暦四半期・最新月内訳(JEITA)",
+      "metric": "国内PC出荷 2024年8月 ノート型台数",
+      "period": "2024-08",
+      "value": "440 (前年比 119.1%)",
+      "unit": "千台",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/pc/2024/08.html",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "section": "6. 国内PC出荷 暦四半期・最新月内訳(JEITA)",
+      "metric": "国内PC出荷 2024年8月 ノート型金額",
+      "period": "2024-08",
+      "value": "536 (前年比 128.3%)",
+      "unit": "億円",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/pc/2024/08.html",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "section": "6. 国内PC出荷 暦四半期・最新月内訳(JEITA)",
+      "metric": "国内PC出荷 2024年9月 デスクトップ台数",
+      "period": "2024-09",
+      "value": "99 (前年比 94.3%)",
+      "unit": "千台",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/pc/2024/09.html",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "section": "6. 国内PC出荷 暦四半期・最新月内訳(JEITA)",
+      "metric": "国内PC出荷 2024年9月 デスクトップ金額",
+      "period": "2024-09",
+      "value": "113 (前年比 99.2%)",
+      "unit": "億円",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/pc/2024/09.html",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "section": "6. 国内PC出荷 暦四半期・最新月内訳(JEITA)",
+      "metric": "国内PC出荷 2024年9月 ノート型台数",
+      "period": "2024-09",
+      "value": "676 (前年比 108.00%)",
+      "unit": "千台",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/pc/2024/09.html",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "section": "6. 国内PC出荷 暦四半期・最新月内訳(JEITA)",
+      "metric": "国内PC出荷 2024年9月 ノート型金額",
+      "period": "2024-09",
+      "value": "753 (前年比 116.7%)",
+      "unit": "億円",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/pc/2024/09.html",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "section": "6. 国内PC出荷 暦四半期・最新月内訳(JEITA)",
+      "metric": "国内PC出荷台数 前年比(前年同期=100)",
+      "period": "2024-3Q(7-9月)",
+      "value": "118.1",
+      "unit": "%",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/pc/2024/09.html",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "section": "6. 国内PC出荷 暦四半期・最新月内訳(JEITA)",
+      "metric": "国内PC出荷台数(JEITA 暦四半期)",
+      "period": "2024-3Q(7-9月)",
+      "value": "1,878",
+      "unit": "千台",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/pc/2024/09.html",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "section": "6. 国内PC出荷 暦四半期・最新月内訳(JEITA)",
+      "metric": "国内PC出荷金額",
+      "period": "2024-3Q(7-9月)",
+      "value": "2,187",
+      "unit": "億円",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/pc/2024/09.html",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "section": "6. 国内PC出荷 暦四半期・最新月内訳(JEITA)",
+      "metric": "国内PC出荷金額 前年比(前年同期=100)",
+      "period": "2024-3Q(7-9月)",
+      "value": "122.2",
+      "unit": "%",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/pc/2024/09.html",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "section": "6. 国内PC出荷 暦四半期・最新月内訳(JEITA)",
+      "metric": "国内PC出荷 2024年10月 デスクトップ台数",
+      "period": "2024-10",
+      "value": "76 (前年比 112.00%)",
+      "unit": "千台",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/pc/2024/10.html",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "section": "6. 国内PC出荷 暦四半期・最新月内訳(JEITA)",
+      "metric": "国内PC出荷 2024年10月 デスクトップ金額",
+      "period": "2024-10",
+      "value": "92 (前年比 106.2%)",
+      "unit": "億円",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/pc/2024/10.html",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "section": "6. 国内PC出荷 暦四半期・最新月内訳(JEITA)",
+      "metric": "国内PC出荷 2024年10月 ノート型台数",
+      "period": "2024-10",
+      "value": "541 (前年比 157.5%)",
+      "unit": "千台",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/pc/2024/10.html",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "section": "6. 国内PC出荷 暦四半期・最新月内訳(JEITA)",
+      "metric": "国内PC出荷 2024年10月 ノート型金額",
+      "period": "2024-10",
+      "value": "660 (前年比 163.4%)",
+      "unit": "億円",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/pc/2024/10.html",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "section": "6. 国内PC出荷 暦四半期・最新月内訳(JEITA)",
+      "metric": "国内PC出荷 2024年11月 デスクトップ台数",
+      "period": "2024-11",
+      "value": "113 (前年比 150.1%)",
+      "unit": "千台",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/pc/2024/11.html",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "section": "6. 国内PC出荷 暦四半期・最新月内訳(JEITA)",
+      "metric": "国内PC出荷 2024年11月 デスクトップ金額",
+      "period": "2024-11",
+      "value": "156 (前年比 152.1%)",
+      "unit": "億円",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/pc/2024/11.html",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "section": "6. 国内PC出荷 暦四半期・最新月内訳(JEITA)",
+      "metric": "国内PC出荷 2024年11月 ノート型台数",
+      "period": "2024-11",
+      "value": "594 (前年比 147.00%)",
+      "unit": "千台",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/pc/2024/11.html",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "section": "6. 国内PC出荷 暦四半期・最新月内訳(JEITA)",
+      "metric": "国内PC出荷 2024年11月 ノート型金額",
+      "period": "2024-11",
+      "value": "725 (前年比 145.1%)",
+      "unit": "億円",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/pc/2024/11.html",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "section": "6. 国内PC出荷 暦四半期・最新月内訳(JEITA)",
+      "metric": "国内PC出荷 2024年12月 デスクトップ台数",
+      "period": "2024-12",
+      "value": "126 (前年比 134.7%)",
+      "unit": "千台",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/pc/2024/12.html",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "section": "6. 国内PC出荷 暦四半期・最新月内訳(JEITA)",
+      "metric": "国内PC出荷 2024年12月 デスクトップ金額",
+      "period": "2024-12",
+      "value": "145 (前年比 132.6%)",
+      "unit": "億円",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/pc/2024/12.html",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "section": "6. 国内PC出荷 暦四半期・最新月内訳(JEITA)",
+      "metric": "国内PC出荷 2024年12月 ノート型台数",
+      "period": "2024-12",
+      "value": "759 (前年比 109.4%)",
+      "unit": "千台",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/pc/2024/12.html",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "section": "6. 国内PC出荷 暦四半期・最新月内訳(JEITA)",
+      "metric": "国内PC出荷 2024年12月 ノート型金額",
+      "period": "2024-12",
+      "value": "755 (前年比 106.1%)",
+      "unit": "億円",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/pc/2024/12.html",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "section": "6. 国内PC出荷 暦四半期・最新月内訳(JEITA)",
+      "metric": "国内PC出荷台数 前年比(前年同期=100)",
+      "period": "2024-4Q(10-12月)",
+      "value": "131.6",
+      "unit": "%",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/pc/2024/12.html",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "section": "6. 国内PC出荷 暦四半期・最新月内訳(JEITA)",
+      "metric": "国内PC出荷台数(JEITA 暦四半期)",
+      "period": "2024-4Q(10-12月)",
+      "value": "2,209",
+      "unit": "千台",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/pc/2024/12.html",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "section": "6. 国内PC出荷 暦四半期・最新月内訳(JEITA)",
+      "metric": "国内PC出荷金額",
+      "period": "2024-4Q(10-12月)",
+      "value": "2,534",
+      "unit": "億円",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/pc/2024/12.html",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "section": "6. 国内PC出荷 暦四半期・最新月内訳(JEITA)",
+      "metric": "国内PC出荷金額 前年比(前年同期=100)",
+      "period": "2024-4Q(10-12月)",
+      "value": "132.3",
+      "unit": "%",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/pc/2024/12.html",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "section": "6. 国内PC出荷 暦四半期・最新月内訳(JEITA)",
+      "metric": "国内PC出荷 2025年1月 デスクトップ台数",
+      "period": "2025-01",
+      "value": "92 (前年比 127.9%)",
+      "unit": "千台",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/pc/2025/01.html",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "section": "6. 国内PC出荷 暦四半期・最新月内訳(JEITA)",
+      "metric": "国内PC出荷 2025年1月 デスクトップ金額",
+      "period": "2025-01",
+      "value": "127 (前年比 141.6%)",
+      "unit": "億円",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/pc/2025/01.html",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "section": "6. 国内PC出荷 暦四半期・最新月内訳(JEITA)",
+      "metric": "国内PC出荷 2025年1月 ノート型台数",
+      "period": "2025-01",
+      "value": "597 (前年比 135.7%)",
+      "unit": "千台",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/pc/2025/01.html",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "section": "6. 国内PC出荷 暦四半期・最新月内訳(JEITA)",
+      "metric": "国内PC出荷 2025年1月 ノート型金額",
+      "period": "2025-01",
+      "value": "733 (前年比 141.8%)",
+      "unit": "億円",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/pc/2025/01.html",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "section": "6. 国内PC出荷 暦四半期・最新月内訳(JEITA)",
+      "metric": "国内PC出荷 2025年2月 デスクトップ台数",
+      "period": "2025-02",
+      "value": "88 (前年比 112.2%)",
+      "unit": "千台",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/pc/2025/02.html",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "section": "6. 国内PC出荷 暦四半期・最新月内訳(JEITA)",
+      "metric": "国内PC出荷 2025年2月 デスクトップ金額",
+      "period": "2025-02",
+      "value": "129 (前年比 120.4%)",
+      "unit": "億円",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/pc/2025/02.html",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "section": "6. 国内PC出荷 暦四半期・最新月内訳(JEITA)",
+      "metric": "国内PC出荷 2025年2月 ノート型台数",
+      "period": "2025-02",
+      "value": "603 (前年比 123.9%)",
+      "unit": "千台",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/pc/2025/02.html",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "section": "6. 国内PC出荷 暦四半期・最新月内訳(JEITA)",
+      "metric": "国内PC出荷 2025年2月 ノート型金額",
+      "period": "2025-02",
+      "value": "741 (前年比 127.5%)",
+      "unit": "億円",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/pc/2025/02.html",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "section": "6. 国内PC出荷 暦四半期・最新月内訳(JEITA)",
+      "metric": "国内PC出荷 2025年3月 デスクトップ台数",
+      "period": "2025-03",
+      "value": "159 (前年比 134.8%)",
+      "unit": "千台",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/pc/2025/03.html",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "section": "6. 国内PC出荷 暦四半期・最新月内訳(JEITA)",
+      "metric": "国内PC出荷 2025年3月 デスクトップ金額",
+      "period": "2025-03",
+      "value": "181 (前年比 139.00%)",
+      "unit": "億円",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/pc/2025/03.html",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "section": "6. 国内PC出荷 暦四半期・最新月内訳(JEITA)",
+      "metric": "国内PC出荷 2025年3月 ノート型台数",
+      "period": "2025-03",
+      "value": "1,073 (前年比 147.3%)",
+      "unit": "千台",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/pc/2025/03.html",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "section": "6. 国内PC出荷 暦四半期・最新月内訳(JEITA)",
+      "metric": "国内PC出荷 2025年3月 ノート型金額",
+      "period": "2025-03",
+      "value": "1,114 (前年比 139.6%)",
+      "unit": "億円",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/pc/2025/03.html",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "section": "6. 国内PC出荷 暦四半期・最新月内訳(JEITA)",
+      "metric": "国内PC出荷台数 前年比(前年同期=100)",
+      "period": "2025-1Q(1-3月)",
+      "value": "135.8",
+      "unit": "%",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/pc/2025/03.html",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "section": "6. 国内PC出荷 暦四半期・最新月内訳(JEITA)",
+      "metric": "国内PC出荷台数(JEITA 暦四半期)",
+      "period": "2025-1Q(1-3月)",
+      "value": "2,612",
+      "unit": "千台",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/pc/2025/03.html",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "section": "6. 国内PC出荷 暦四半期・最新月内訳(JEITA)",
+      "metric": "国内PC出荷金額",
+      "period": "2025-1Q(1-3月)",
+      "value": "3,024",
+      "unit": "億円",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/pc/2025/03.html",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "section": "6. 国内PC出荷 暦四半期・最新月内訳(JEITA)",
+      "metric": "国内PC出荷金額 前年比(前年同期=100)",
+      "period": "2025-1Q(1-3月)",
+      "value": "136.1",
+      "unit": "%",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/pc/2025/03.html",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "section": "6. 国内PC出荷 暦四半期・最新月内訳(JEITA)",
+      "metric": "国内PC出荷 2025年4月 デスクトップ台数",
+      "period": "2025-04",
+      "value": "93 (前年比 144.2%)",
+      "unit": "千台",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/pc/2025/04.html",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "section": "6. 国内PC出荷 暦四半期・最新月内訳(JEITA)",
+      "metric": "国内PC出荷 2025年4月 デスクトップ金額",
+      "period": "2025-04",
+      "value": "128 (前年比 144.4%)",
+      "unit": "億円",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/pc/2025/04.html",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "section": "6. 国内PC出荷 暦四半期・最新月内訳(JEITA)",
+      "metric": "国内PC出荷 2025年4月 ノート型台数",
+      "period": "2025-04",
+      "value": "550 (前年比 122.8%)",
+      "unit": "千台",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/pc/2025/04.html",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "section": "6. 国内PC出荷 暦四半期・最新月内訳(JEITA)",
+      "metric": "国内PC出荷 2025年4月 ノート型金額",
+      "period": "2025-04",
+      "value": "668 (前年比 115.7%)",
+      "unit": "億円",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/pc/2025/04.html",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "section": "6. 国内PC出荷 暦四半期・最新月内訳(JEITA)",
+      "metric": "国内PC出荷 2025年5月 デスクトップ台数",
+      "period": "2025-05",
+      "value": "85 (前年比 137.6%)",
+      "unit": "千台",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/pc/2025/05.html",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "section": "6. 国内PC出荷 暦四半期・最新月内訳(JEITA)",
+      "metric": "国内PC出荷 2025年5月 デスクトップ金額",
+      "period": "2025-05",
+      "value": "120 (前年比 151.9%)",
+      "unit": "億円",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/pc/2025/05.html",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "section": "6. 国内PC出荷 暦四半期・最新月内訳(JEITA)",
+      "metric": "国内PC出荷 2025年5月 ノート型台数",
+      "period": "2025-05",
+      "value": "480 (前年比 110.1%)",
+      "unit": "千台",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/pc/2025/05.html",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "section": "6. 国内PC出荷 暦四半期・最新月内訳(JEITA)",
+      "metric": "国内PC出荷 2025年5月 ノート型金額",
+      "period": "2025-05",
+      "value": "582 (前年比 112.9%)",
+      "unit": "億円",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/pc/2025/05.html",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "section": "6. 国内PC出荷 暦四半期・最新月内訳(JEITA)",
+      "metric": "国内PC出荷 2025年6月 デスクトップ台数",
+      "period": "2025-06",
+      "value": "134 (前年比 151.7%)",
+      "unit": "千台",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/pc/2025/06.html",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "section": "6. 国内PC出荷 暦四半期・最新月内訳(JEITA)",
+      "metric": "国内PC出荷 2025年6月 デスクトップ金額",
+      "period": "2025-06",
+      "value": "164 (前年比 163.2%)",
+      "unit": "億円",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/pc/2025/06.html",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "section": "6. 国内PC出荷 暦四半期・最新月内訳(JEITA)",
+      "metric": "国内PC出荷 2025年6月 ノート型台数",
+      "period": "2025-06",
+      "value": "1,288 (前年比 252.1%)",
+      "unit": "千台",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/pc/2025/06.html",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "section": "6. 国内PC出荷 暦四半期・最新月内訳(JEITA)",
+      "metric": "国内PC出荷 2025年6月 ノート型金額",
+      "period": "2025-06",
+      "value": "1,142 (前年比 198.4%)",
+      "unit": "億円",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/pc/2025/06.html",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "section": "6. 国内PC出荷 暦四半期・最新月内訳(JEITA)",
+      "metric": "国内PC出荷台数 前年比(前年同期=100)",
+      "period": "2025-2Q(4-6月)",
+      "value": "163.4",
+      "unit": "%",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/pc/2025/09.html",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "section": "6. 国内PC出荷 暦四半期・最新月内訳(JEITA)",
+      "metric": "国内PC出荷台数(JEITA 暦四半期)",
+      "period": "2025-2Q(4-6月)",
+      "value": "2,629",
+      "unit": "千台",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/pc/2025/09.html",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "section": "6. 国内PC出荷 暦四半期・最新月内訳(JEITA)",
+      "metric": "国内PC出荷金額",
+      "period": "2025-2Q(4-6月)",
+      "value": "2,805",
+      "unit": "億円",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/pc/2025/09.html",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "section": "6. 国内PC出荷 暦四半期・最新月内訳(JEITA)",
+      "metric": "国内PC出荷金額 前年比(前年同期=100)",
+      "period": "2025-2Q(4-6月)",
+      "value": "144.8",
+      "unit": "%",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/pc/2025/09.html",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "section": "6. 国内PC出荷 暦四半期・最新月内訳(JEITA)",
+      "metric": "国内PC出荷 2025年7月 デスクトップ台数",
+      "period": "2025-07",
+      "value": "114 (前年比 135.5%)",
+      "unit": "千台",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/pc/2025/07.html",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "section": "6. 国内PC出荷 暦四半期・最新月内訳(JEITA)",
+      "metric": "国内PC出荷 2025年7月 デスクトップ金額",
+      "period": "2025-07",
+      "value": "150 (前年比 143.1%)",
+      "unit": "億円",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/pc/2025/07.html",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "section": "6. 国内PC出荷 暦四半期・最新月内訳(JEITA)",
+      "metric": "国内PC出荷 2025年7月 ノート型台数",
+      "period": "2025-07",
+      "value": "730 (前年比 147.6%)",
+      "unit": "千台",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/pc/2025/07.html",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "section": "6. 国内PC出荷 暦四半期・最新月内訳(JEITA)",
+      "metric": "国内PC出荷 2025年7月 ノート型金額",
+      "period": "2025-07",
+      "value": "821 (前年比 143.2%)",
+      "unit": "億円",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/pc/2025/07.html",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "section": "6. 国内PC出荷 暦四半期・最新月内訳(JEITA)",
+      "metric": "国内PC出荷 2025年8月 デスクトップ台数",
+      "period": "2025-08",
+      "value": "107 (前年比 128.9%)",
+      "unit": "千台",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/pc/2025/08.html",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "section": "6. 国内PC出荷 暦四半期・最新月内訳(JEITA)",
+      "metric": "国内PC出荷 2025年8月 デスクトップ金額",
+      "period": "2025-08",
+      "value": "137 (前年比 128.3%)",
+      "unit": "億円",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/pc/2025/08.html",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "section": "6. 国内PC出荷 暦四半期・最新月内訳(JEITA)",
+      "metric": "国内PC出荷 2025年8月 ノート型台数",
+      "period": "2025-08",
+      "value": "690 (前年比 156.7%)",
+      "unit": "千台",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/pc/2025/08.html",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "section": "6. 国内PC出荷 暦四半期・最新月内訳(JEITA)",
+      "metric": "国内PC出荷 2025年8月 ノート型金額",
+      "period": "2025-08",
+      "value": "706 (前年比 131.8%)",
+      "unit": "億円",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/pc/2025/08.html",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "section": "6. 国内PC出荷 暦四半期・最新月内訳(JEITA)",
+      "metric": "国内PC出荷 2025年9月 デスクトップ台数",
+      "period": "2025-09",
+      "value": "138 (前年比 139.3%)",
+      "unit": "千台",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/pc/2025/09.html",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "section": "6. 国内PC出荷 暦四半期・最新月内訳(JEITA)",
+      "metric": "国内PC出荷 2025年9月 デスクトップ金額",
+      "period": "2025-09",
+      "value": "169 (前年比 149.8%)",
+      "unit": "億円",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/pc/2025/09.html",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "section": "6. 国内PC出荷 暦四半期・最新月内訳(JEITA)",
+      "metric": "国内PC出荷 2025年9月 ノート型台数",
+      "period": "2025-09",
+      "value": "1,307 (前年比 193.3%)",
+      "unit": "千台",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/pc/2025/09.html",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "section": "6. 国内PC出荷 暦四半期・最新月内訳(JEITA)",
+      "metric": "国内PC出荷 2025年9月 ノート型金額",
+      "period": "2025-09",
+      "value": "1,128 (前年比 149.8%)",
+      "unit": "億円",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/pc/2025/09.html",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "section": "6. 国内PC出荷 暦四半期・最新月内訳(JEITA)",
+      "metric": "国内PC出荷台数 前年比(前年同期=100)",
+      "period": "2025-3Q(7-9月)",
+      "value": "164.4",
+      "unit": "%",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/pc/2025/09.html",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "section": "6. 国内PC出荷 暦四半期・最新月内訳(JEITA)",
+      "metric": "国内PC出荷台数(JEITA 暦四半期)",
+      "period": "2025-3Q(7-9月)",
+      "value": "3,087",
+      "unit": "千台",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/pc/2025/09.html",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "section": "6. 国内PC出荷 暦四半期・最新月内訳(JEITA)",
+      "metric": "国内PC出荷金額",
+      "period": "2025-3Q(7-9月)",
+      "value": "3,111",
+      "unit": "億円",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/pc/2025/09.html",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "section": "6. 国内PC出荷 暦四半期・最新月内訳(JEITA)",
+      "metric": "国内PC出荷金額 前年比(前年同期=100)",
+      "period": "2025-3Q(7-9月)",
+      "value": "142.3",
+      "unit": "%",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/pc/2025/09.html",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "section": "6. 国内PC出荷 暦四半期・最新月内訳(JEITA)",
+      "metric": "国内PC出荷 2025年10月 デスクトップ台数",
+      "period": "2025-10",
+      "value": "103 (前年比 135.2%)",
+      "unit": "千台",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/pc/2025/10.html",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "section": "6. 国内PC出荷 暦四半期・最新月内訳(JEITA)",
+      "metric": "国内PC出荷 2025年10月 デスクトップ金額",
+      "period": "2025-10",
+      "value": "142 (前年比 154.00%)",
+      "unit": "億円",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/pc/2025/10.html",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "section": "6. 国内PC出荷 暦四半期・最新月内訳(JEITA)",
+      "metric": "国内PC出荷 2025年10月 ノート型台数",
+      "period": "2025-10",
+      "value": "700 (前年比 129.4%)",
+      "unit": "千台",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/pc/2025/10.html",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "section": "6. 国内PC出荷 暦四半期・最新月内訳(JEITA)",
+      "metric": "国内PC出荷 2025年10月 ノート型金額",
+      "period": "2025-10",
+      "value": "824 (前年比 124.8%)",
+      "unit": "億円",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/pc/2025/10.html",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "section": "6. 国内PC出荷 暦四半期・最新月内訳(JEITA)",
+      "metric": "国内PC出荷 2025年11月 デスクトップ台数",
+      "period": "2025-11",
+      "value": "83 (前年比 73.4%)",
+      "unit": "千台",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/pc/2025/11.html",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "section": "6. 国内PC出荷 暦四半期・最新月内訳(JEITA)",
+      "metric": "国内PC出荷 2025年11月 デスクトップ金額",
+      "period": "2025-11",
+      "value": "110 (前年比 70.7%)",
+      "unit": "億円",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/pc/2025/11.html",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "section": "6. 国内PC出荷 暦四半期・最新月内訳(JEITA)",
+      "metric": "国内PC出荷 2025年11月 ノート型台数",
+      "period": "2025-11",
+      "value": "649 (前年比 109.4%)",
+      "unit": "千台",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/pc/2025/11.html",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "section": "6. 国内PC出荷 暦四半期・最新月内訳(JEITA)",
+      "metric": "国内PC出荷 2025年11月 ノート型金額",
+      "period": "2025-11",
+      "value": "680 (前年比 93.8%)",
+      "unit": "億円",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/pc/2025/11.html",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "section": "6. 国内PC出荷 暦四半期・最新月内訳(JEITA)",
+      "metric": "国内PC出荷 2025年12月 デスクトップ台数",
+      "period": "2025-12",
+      "value": "116 (前年比 92.1%)",
+      "unit": "千台",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/pc/2025/12.html",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "section": "6. 国内PC出荷 暦四半期・最新月内訳(JEITA)",
+      "metric": "国内PC出荷 2025年12月 デスクトップ金額",
+      "period": "2025-12",
+      "value": "150 (前年比 103.4%)",
+      "unit": "億円",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/pc/2025/12.html",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "section": "6. 国内PC出荷 暦四半期・最新月内訳(JEITA)",
+      "metric": "国内PC出荷 2025年12月 ノート型台数",
+      "period": "2025-12",
+      "value": "973 (前年比 128.2%)",
+      "unit": "千台",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/pc/2025/12.html",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "section": "6. 国内PC出荷 暦四半期・最新月内訳(JEITA)",
+      "metric": "国内PC出荷 2025年12月 ノート型金額",
+      "period": "2025-12",
+      "value": "879 (前年比 116.4%)",
+      "unit": "億円",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/pc/2025/12.html",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "section": "6. 国内PC出荷 暦四半期・最新月内訳(JEITA)",
       "metric": "国内PC出荷台数 前年比(前年同期=100)",
       "period": "2025-4Q(10-12月)",
       "value": "118.8",
@@ -3535,6 +4705,15 @@
     },
     {
       "section": "7. 世界PC出荷(IDC / Gartner / Omdia)",
+      "metric": "世界PC出荷台数 前年同期比(Gartner)",
+      "period": "2025-4Q",
+      "value": "+9.3",
+      "unit": "%",
+      "source_url": "https://www.gartner.com/en/newsroom/press-releases/2026-1-20-gartner-says-worldwide-pc-shipments-increased-9-point-3-percent-in-fourth-quarter-of-2025-and-9-point-1-percent-for-the-full-year",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "section": "7. 世界PC出荷(IDC / Gartner / Omdia)",
       "metric": "世界PC出荷台数 前年同期比(IDC)",
       "period": "2025-4Q",
       "value": "+9.6",
@@ -3544,12 +4723,48 @@
     },
     {
       "section": "7. 世界PC出荷(IDC / Gartner / Omdia)",
+      "metric": "世界PC出荷台数 前年同期比(Omdia)",
+      "period": "2025-4Q",
+      "value": "+9.1",
+      "unit": "%",
+      "source_url": "https://omdia.tech.informa.com/pr/2025/dec/global-pc-shipments-grew-9percent-in-2025-but-memory-and-storage-supply-issues-threaten-2026-outlook",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "section": "7. 世界PC出荷(IDC / Gartner / Omdia)",
+      "metric": "世界PC出荷台数(Gartner)",
+      "period": "2025-4Q",
+      "value": "71.5",
+      "unit": "百万台",
+      "source_url": "https://www.gartner.com/en/newsroom/press-releases/2026-1-20-gartner-says-worldwide-pc-shipments-increased-9-point-3-percent-in-fourth-quarter-of-2025-and-9-point-1-percent-for-the-full-year",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "section": "7. 世界PC出荷(IDC / Gartner / Omdia)",
       "metric": "世界PC出荷台数(IDC)",
       "period": "2025-4Q",
       "value": "76.4",
       "unit": "百万台",
       "source_url": "https://www.idc.com/?p=107385",
       "retrieved": "2026-12-06"
+    },
+    {
+      "section": "7. 世界PC出荷(IDC / Gartner / Omdia)",
+      "metric": "世界PC出荷台数(Omdia)",
+      "period": "2025-4Q",
+      "value": "74",
+      "unit": "百万台",
+      "source_url": "https://omdia.tech.informa.com/pr/2025/dec/global-pc-shipments-grew-9percent-in-2025-but-memory-and-storage-supply-issues-threaten-2026-outlook",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "section": "7. 世界PC出荷(IDC / Gartner / Omdia)",
+      "metric": "世界PC出荷台数 前年同期比(Gartner)",
+      "period": "2026-1Q",
+      "value": "+4",
+      "unit": "%",
+      "source_url": "https://www.gartner.com/en/newsroom/press-releases/2026-4-10-gartner-says-worldwide-pc-shipments-increased-4-percent-in-first-quarter-of-2026",
+      "retrieved": "2026-12-25"
     },
     {
       "section": "7. 世界PC出荷(IDC / Gartner / Omdia)",
@@ -3568,6 +4783,15 @@
       "unit": "%",
       "source_url": "https://omdia.tech.informa.com/pr/2026/apr/global-pc-shipments-grew-3percent-in-1q26-as-supply-chain-impacts-emerged",
       "retrieved": "2026-12-24"
+    },
+    {
+      "section": "7. 世界PC出荷(IDC / Gartner / Omdia)",
+      "metric": "世界PC出荷台数(Gartner)",
+      "period": "2026-1Q",
+      "value": "62.8",
+      "unit": "百万台",
+      "source_url": "https://www.gartner.com/en/newsroom/press-releases/2026-4-10-gartner-says-worldwide-pc-shipments-increased-4-percent-in-first-quarter-of-2026",
+      "retrieved": "2026-12-25"
     },
     {
       "section": "7. 世界PC出荷(IDC / Gartner / Omdia)",
@@ -7126,6 +8350,24 @@
     },
     {
       "section": "14. 消費者物価指数（PC・カメラ・プリンター）",
+      "metric": "CPI 教養娯楽用耐久財 前年同月比",
+      "period": "2026-09（全国）",
+      "value": "+7.4",
+      "unit": "%",
+      "source_url": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=2&statInfId=000040525997",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "section": "14. 消費者物価指数（PC・カメラ・プリンター）",
+      "metric": "CPI 教養娯楽用耐久財 前年同月比",
+      "period": "2026-10（全国）",
+      "value": "+8.2（指数106.6、2025年=100）",
+      "unit": "%",
+      "source_url": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=2&statInfId=000040525997",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "section": "14. 消費者物価指数（PC・カメラ・プリンター）",
       "metric": "CPI カメラ 前年同月比",
       "period": "2026-11（全国）",
       "value": "-1.8（指数99.0、2025年=100）",
@@ -7207,6 +8449,150 @@
     },
     {
       "section": "15. 国内PC出荷（MM総研）",
+      "metric": "国内PC出荷台数 前年度比(MM総研)",
+      "period": "2024年度",
+      "value": "+27.5",
+      "unit": "%",
+      "source_url": "https://www.m2ri.jp/release/detail.html?id=758",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "section": "15. 国内PC出荷（MM総研）",
+      "metric": "国内PC出荷台数(MM総研)",
+      "period": "2024年度",
+      "value": "1374",
+      "unit": "万台",
+      "source_url": "https://www.m2ri.jp/release/detail.html?id=758",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "section": "15. 国内PC出荷（MM総研）",
+      "metric": "国内PC出荷台数 前年度同期比(MM総研)",
+      "period": "2024年度上期(4-9月)",
+      "value": "+11.7",
+      "unit": "%",
+      "source_url": "https://www.m2ri.jp/release/detail.html?id=758",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "section": "15. 国内PC出荷（MM総研）",
+      "metric": "国内PC出荷台数(MM総研)",
+      "period": "2024年度上期(4-9月)",
+      "value": "600.8",
+      "unit": "万台",
+      "source_url": "https://www.m2ri.jp/release/detail.html?id=758",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "section": "15. 国内PC出荷（MM総研）",
+      "metric": "国内PC平均出荷単価(MM総研)",
+      "period": "2024年度上期(4-9月)",
+      "value": "12.1",
+      "unit": "万円",
+      "source_url": "https://www.m2ri.jp/release/detail.html?id=758",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "section": "15. 国内PC出荷（MM総研）",
+      "metric": "国内PC出荷台数 前年度同期比(MM総研)",
+      "period": "2024年度下期(10-3月)",
+      "value": "+43.3",
+      "unit": "%",
+      "source_url": "https://www.m2ri.jp/release/detail.html?id=758",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "section": "15. 国内PC出荷（MM総研）",
+      "metric": "国内PC出荷台数(MM総研)",
+      "period": "2024年度下期(10-3月)",
+      "value": "773.2",
+      "unit": "万台",
+      "source_url": "https://www.m2ri.jp/release/detail.html?id=758",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "section": "15. 国内PC出荷（MM総研）",
+      "metric": "国内PC平均出荷単価(MM総研)",
+      "period": "2024年度下期(10-3月)",
+      "value": "12.3",
+      "unit": "万円",
+      "source_url": "https://www.m2ri.jp/release/detail.html?id=758",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "section": "15. 国内PC出荷（MM総研）",
+      "metric": "国内PC出荷台数 前年度比(MM総研)",
+      "period": "2025年度",
+      "value": "+36.6",
+      "unit": "%",
+      "source_url": "https://www.m2ri.jp/release/detail.html?id=758",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "section": "15. 国内PC出荷（MM総研）",
+      "metric": "国内PC出荷台数(MM総研)",
+      "period": "2025年度",
+      "value": "1877",
+      "unit": "万台",
+      "source_url": "https://www.m2ri.jp/release/detail.html?id=758",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "section": "15. 国内PC出荷（MM総研）",
+      "metric": "国内PC出荷台数 前年度同期比(MM総研)",
+      "period": "2025年度上期(4-9月)",
+      "value": "+65.7",
+      "unit": "%",
+      "source_url": "https://www.m2ri.jp/release/detail.html?id=758",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "section": "15. 国内PC出荷（MM総研）",
+      "metric": "国内PC出荷台数(MM総研)",
+      "period": "2025年度上期(4-9月)",
+      "value": "995.6",
+      "unit": "万台",
+      "source_url": "https://www.m2ri.jp/release/detail.html?id=758",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "section": "15. 国内PC出荷（MM総研）",
+      "metric": "国内PC平均出荷単価(MM総研)",
+      "period": "2025年度上期(4-9月)",
+      "value": "11.4",
+      "unit": "万円",
+      "source_url": "https://www.m2ri.jp/release/detail.html?id=758",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "section": "15. 国内PC出荷（MM総研）",
+      "metric": "国内PC出荷台数 前年度同期比(MM総研)",
+      "period": "2025年度下期(10-3月)",
+      "value": "+14.0",
+      "unit": "%",
+      "source_url": "https://www.m2ri.jp/release/detail.html?id=758",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "section": "15. 国内PC出荷（MM総研）",
+      "metric": "国内PC出荷台数(MM総研)",
+      "period": "2025年度下期(10-3月)",
+      "value": "881.4",
+      "unit": "万台",
+      "source_url": "https://www.m2ri.jp/release/detail.html?id=758",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "section": "15. 国内PC出荷（MM総研）",
+      "metric": "国内PC平均出荷単価(MM総研)",
+      "period": "2025年度下期(10-3月)",
+      "value": "11.8",
+      "unit": "万円",
+      "source_url": "https://www.m2ri.jp/release/detail.html?id=758",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "section": "15. 国内PC出荷（MM総研）",
       "metric": "国内PC出荷台数 前年度同期比(MM総研)",
       "period": "2026年度上期(4-9月)",
       "value": "-30.9",
@@ -7243,6 +8629,24 @@
     },
     {
       "section": "15. 国内PC出荷（MM総研）",
+      "metric": "国内PC出荷台数 前年度同期比(MM総研)",
+      "period": "2026年度下期(10-3月)（予測）",
+      "value": "-39.5",
+      "unit": "%",
+      "source_url": "https://www.m2ri.jp/release/detail.html?id=758",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "section": "15. 国内PC出荷（MM総研）",
+      "metric": "国内PC出荷台数(MM総研)",
+      "period": "2026年度下期(10-3月)（予測）",
+      "value": "533.5",
+      "unit": "万台",
+      "source_url": "https://www.m2ri.jp/release/detail.html?id=758",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "section": "15. 国内PC出荷（MM総研）",
       "metric": "国内PC出荷台数 前年度比(MM総研)",
       "period": "2026年度（予測）",
       "value": "-34.9",
@@ -7258,6 +8662,24 @@
       "unit": "万台",
       "source_url": "https://www.m2ri.jp/release/detail.html?id=758",
       "retrieved": "2026-12-22"
+    },
+    {
+      "section": "15. 国内PC出荷（MM総研）",
+      "metric": "国内PC出荷台数 前年度比(MM総研)",
+      "period": "2027年度（予測）",
+      "value": "-13.2",
+      "unit": "%",
+      "source_url": "https://www.m2ri.jp/release/detail.html?id=758",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "section": "15. 国内PC出荷（MM総研）",
+      "metric": "国内PC出荷台数(MM総研)",
+      "period": "2027年度（予測）",
+      "value": "1060.0",
+      "unit": "万台",
+      "source_url": "https://www.m2ri.jp/release/detail.html?id=758",
+      "retrieved": "2026-12-25"
     },
     {
       "section": "2026-12-11 追記: 日銀 企業物価指数 2026年11月速報（発表日2026-12-10）",
