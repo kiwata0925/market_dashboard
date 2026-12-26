@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-25T10:38:26+09:00",
+  "updated_at": "2026-12-26T10:31:53+09:00",
   "timezone": "Asia/Tokyo",
   "source": "notion",
   "notion_page_id": "42ec9a8661138146b27cfd618b56e5f6",
-  "row_count": 993,
+  "row_count": 1065,
   "rows": [
     {
       "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
@@ -1714,6 +1714,33 @@
       "unit": "USD",
       "source_url": "https://www.trendforce.com/price/flash/flash_spot",
       "retrieved": "2026-12-23"
+    },
+    {
+      "section": "4. メモリ 契約価格 前期比予測・業界売上(TrendForce)",
+      "metric": "世界DRAM業界売上 前期比",
+      "period": "2025-1Q",
+      "value": "-5.5(27.01十億米ドル)",
+      "unit": "% / 十億USD(記載のまま)",
+      "source_url": "https://www.trendforce.com/presscenter/news/20250603-12603.html",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "section": "4. メモリ 契約価格 前期比予測・業界売上(TrendForce)",
+      "metric": "世界DRAM業界売上 前期比",
+      "period": "2025-2Q",
+      "value": "+17.1(31.63十億米ドル)",
+      "unit": "% / 十億USD(記載のまま)",
+      "source_url": "https://www.trendforce.com/presscenter/news/20250902-12694.html",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "section": "4. メモリ 契約価格 前期比予測・業界売上(TrendForce)",
+      "metric": "世界DRAM業界売上 前期比",
+      "period": "2025-3Q",
+      "value": "+30.9(41.4十億米ドル)",
+      "unit": "% / 十億USD(記載のまま)",
+      "source_url": "https://www.trendforce.com/presscenter/news/20251126-12802.html",
+      "retrieved": "2026-12-26"
     },
     {
       "section": "4. メモリ 契約価格 前期比予測・業界売上(TrendForce)",
@@ -4705,6 +4732,96 @@
     },
     {
       "section": "7. 世界PC出荷(IDC / Gartner / Omdia)",
+      "metric": "世界PC出荷台数(Gartner)",
+      "period": "2025-1Q",
+      "value": "60.365",
+      "unit": "百万台",
+      "source_url": "https://www.gartner.com/en/newsroom/press-releases/2026-4-10-gartner-says-worldwide-pc-shipments-increased-4-percent-in-first-quarter-of-2026",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "section": "7. 世界PC出荷(IDC / Gartner / Omdia)",
+      "metric": "世界PC出荷台数(IDC)",
+      "period": "2025-1Q",
+      "value": "64.0",
+      "unit": "百万台",
+      "source_url": "https://www.idc.com/resource-center/press-releases/1q26-pc-top5/",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "section": "7. 世界PC出荷(IDC / Gartner / Omdia)",
+      "metric": "世界PC出荷台数 前年同期比(Gartner)",
+      "period": "2025-2Q",
+      "value": "+4.4",
+      "unit": "%",
+      "source_url": "https://www.gartner.com/en/newsroom/press-releases/2025-07-14-gartner-says-worldwide-pc-shipments-increased-4-point-4-percent-in-second-quarter-of-2025",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "section": "7. 世界PC出荷(IDC / Gartner / Omdia)",
+      "metric": "世界PC出荷台数(Gartner)",
+      "period": "2025-2Q",
+      "value": "63.225",
+      "unit": "百万台",
+      "source_url": "https://www.gartner.com/en/newsroom/press-releases/2025-07-14-gartner-says-worldwide-pc-shipments-increased-4-point-4-percent-in-second-quarter-of-2025",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "section": "7. 世界PC出荷(IDC / Gartner / Omdia)",
+      "metric": "世界PC出荷台数(IDC)",
+      "period": "2025-2Q",
+      "value": "71.7",
+      "unit": "百万台",
+      "source_url": "https://www.idc.com/resource-center/press-releases/2q26-pc-top5/",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "section": "7. 世界PC出荷(IDC / Gartner / Omdia)",
+      "metric": "世界PC出荷台数(Omdia)",
+      "period": "2025-2Q",
+      "value": "68.098",
+      "unit": "百万台",
+      "source_url": "https://omdia.tech.informa.com/pr/2026/july/worldwide-pc-market-declined-4percent-in-2q26-amid-mounting-supply-pressure",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "section": "7. 世界PC出荷(IDC / Gartner / Omdia)",
+      "metric": "世界PC出荷台数 前年同期比(Omdia)",
+      "period": "2025-3Q",
+      "value": "+6.8",
+      "unit": "%",
+      "source_url": "https://omdia.tech.informa.com/pr/2025/oct/omdia-global-pc-market-grew-7percent-in-q3-2025-as-windows-10-end-of-service-deadline-nears",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "section": "7. 世界PC出荷(IDC / Gartner / Omdia)",
+      "metric": "世界PC出荷台数(Gartner)",
+      "period": "2025-3Q",
+      "value": "71.301",
+      "unit": "百万台",
+      "source_url": "https://www.gartner.com/en/newsroom/press-releases/2026-10-12-gartner-says-worldwide-pc-shipments-declined-22-point-4-percent-in-third-quarter-of-2026-as-component-cost-inflation-raised-asps",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "section": "7. 世界PC出荷(IDC / Gartner / Omdia)",
+      "metric": "世界PC出荷台数(IDC)",
+      "period": "2025-3Q",
+      "value": "78.5",
+      "unit": "百万台",
+      "source_url": "https://www.idc.com/resource-center/press-releases/idc-pc-tracker-3q26/",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "section": "7. 世界PC出荷(IDC / Gartner / Omdia)",
+      "metric": "世界PC出荷台数(Omdia)",
+      "period": "2025-3Q",
+      "value": "72",
+      "unit": "百万台",
+      "source_url": "https://omdia.tech.informa.com/pr/2025/oct/omdia-global-pc-market-grew-7percent-in-q3-2025-as-windows-10-end-of-service-deadline-nears",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "section": "7. 世界PC出荷(IDC / Gartner / Omdia)",
       "metric": "世界PC出荷台数 前年同期比(Gartner)",
       "period": "2025-4Q",
       "value": "+9.3",
@@ -5386,6 +5503,438 @@
       "unit": "台",
       "source_url": "https://www.cipa.jp/stats/documents/j/d-202610.pdf",
       "retrieved": "2026-12-06"
+    },
+    {
+      "section": "10. プリンター(JEITA / IDC)",
+      "metric": "プリンター出荷台数 合計 前年度比(前年同期=100)",
+      "period": "2024-1Q",
+      "value": "82",
+      "unit": "%",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/printer/2024.html",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "section": "10. プリンター(JEITA / IDC)",
+      "metric": "プリンター出荷台数 合計(JEITA)",
+      "period": "2024-1Q",
+      "value": "10,244,881",
+      "unit": "台",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/printer/2024.html",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "section": "10. プリンター(JEITA / IDC)",
+      "metric": "プリンター出荷台数 日本向け 前年度比(前年同期=100)",
+      "period": "2024-1Q",
+      "value": "83",
+      "unit": "%",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/printer/2024.html",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "section": "10. プリンター(JEITA / IDC)",
+      "metric": "プリンター出荷台数 日本向け(JEITA)",
+      "period": "2024-1Q",
+      "value": "767,596",
+      "unit": "台",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/printer/2024.html",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "section": "10. プリンター(JEITA / IDC)",
+      "metric": "プリンター出荷台数 海外向け 前年度比(前年同期=100)",
+      "period": "2024-1Q",
+      "value": "82",
+      "unit": "%",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/printer/2024.html",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "section": "10. プリンター(JEITA / IDC)",
+      "metric": "プリンター出荷台数 海外向け(JEITA)",
+      "period": "2024-1Q",
+      "value": "9,477,285",
+      "unit": "台",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/printer/2024.html",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "section": "10. プリンター(JEITA / IDC)",
+      "metric": "プリンター出荷台数 合計 前年度比(前年同期=100)",
+      "period": "2024-2Q",
+      "value": "104",
+      "unit": "%",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/printer/2024.html",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "section": "10. プリンター(JEITA / IDC)",
+      "metric": "プリンター出荷台数 合計(JEITA)",
+      "period": "2024-2Q",
+      "value": "11,591,812",
+      "unit": "台",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/printer/2024.html",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "section": "10. プリンター(JEITA / IDC)",
+      "metric": "プリンター出荷台数 日本向け 前年度比(前年同期=100)",
+      "period": "2024-2Q",
+      "value": "118",
+      "unit": "%",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/printer/2024.html",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "section": "10. プリンター(JEITA / IDC)",
+      "metric": "プリンター出荷台数 日本向け(JEITA)",
+      "period": "2024-2Q",
+      "value": "758,789",
+      "unit": "台",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/printer/2024.html",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "section": "10. プリンター(JEITA / IDC)",
+      "metric": "プリンター出荷台数 海外向け 前年度比(前年同期=100)",
+      "period": "2024-2Q",
+      "value": "103",
+      "unit": "%",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/printer/2024.html",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "section": "10. プリンター(JEITA / IDC)",
+      "metric": "プリンター出荷台数 海外向け(JEITA)",
+      "period": "2024-2Q",
+      "value": "10,833,023",
+      "unit": "台",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/printer/2024.html",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "section": "10. プリンター(JEITA / IDC)",
+      "metric": "プリンター出荷台数 合計 前年度比(前年同期=100)",
+      "period": "2024-3Q",
+      "value": "108",
+      "unit": "%",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/printer/2024.html",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "section": "10. プリンター(JEITA / IDC)",
+      "metric": "プリンター出荷台数 合計(JEITA)",
+      "period": "2024-3Q",
+      "value": "13,154,346",
+      "unit": "台",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/printer/2024.html",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "section": "10. プリンター(JEITA / IDC)",
+      "metric": "プリンター出荷台数 日本向け 前年度比(前年同期=100)",
+      "period": "2024-3Q",
+      "value": "96",
+      "unit": "%",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/printer/2024.html",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "section": "10. プリンター(JEITA / IDC)",
+      "metric": "プリンター出荷台数 日本向け(JEITA)",
+      "period": "2024-3Q",
+      "value": "930,872",
+      "unit": "台",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/printer/2024.html",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "section": "10. プリンター(JEITA / IDC)",
+      "metric": "プリンター出荷台数 海外向け 前年度比(前年同期=100)",
+      "period": "2024-3Q",
+      "value": "109",
+      "unit": "%",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/printer/2024.html",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "section": "10. プリンター(JEITA / IDC)",
+      "metric": "プリンター出荷台数 海外向け(JEITA)",
+      "period": "2024-3Q",
+      "value": "12,223,474",
+      "unit": "台",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/printer/2024.html",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "section": "10. プリンター(JEITA / IDC)",
+      "metric": "プリンター出荷台数 合計 前年度比(前年同期=100)",
+      "period": "2024-4Q",
+      "value": "129",
+      "unit": "%",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/printer/2024.html",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "section": "10. プリンター(JEITA / IDC)",
+      "metric": "プリンター出荷台数 合計(JEITA)",
+      "period": "2024-4Q",
+      "value": "13,094,252",
+      "unit": "台",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/printer/2024.html",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "section": "10. プリンター(JEITA / IDC)",
+      "metric": "プリンター出荷台数 日本向け 前年度比(前年同期=100)",
+      "period": "2024-4Q",
+      "value": "101",
+      "unit": "%",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/printer/2024.html",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "section": "10. プリンター(JEITA / IDC)",
+      "metric": "プリンター出荷台数 日本向け(JEITA)",
+      "period": "2024-4Q",
+      "value": "1,030,094",
+      "unit": "台",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/printer/2024.html",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "section": "10. プリンター(JEITA / IDC)",
+      "metric": "プリンター出荷台数 海外向け 前年度比(前年同期=100)",
+      "period": "2024-4Q",
+      "value": "132",
+      "unit": "%",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/printer/2024.html",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "section": "10. プリンター(JEITA / IDC)",
+      "metric": "プリンター出荷台数 海外向け(JEITA)",
+      "period": "2024-4Q",
+      "value": "12,064,158",
+      "unit": "台",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/printer/2024.html",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "section": "10. プリンター(JEITA / IDC)",
+      "metric": "プリンター出荷台数 合計 前年度比(前年同期=100)",
+      "period": "2025-1Q",
+      "value": "110",
+      "unit": "%",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/printer/2025.html",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "section": "10. プリンター(JEITA / IDC)",
+      "metric": "プリンター出荷台数 合計(JEITA)",
+      "period": "2025-1Q",
+      "value": "11,228,409",
+      "unit": "台",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/printer/2025.html",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "section": "10. プリンター(JEITA / IDC)",
+      "metric": "プリンター出荷台数 日本向け 前年度比(前年同期=100)",
+      "period": "2025-1Q",
+      "value": "110",
+      "unit": "%",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/printer/2025.html",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "section": "10. プリンター(JEITA / IDC)",
+      "metric": "プリンター出荷台数 日本向け(JEITA)",
+      "period": "2025-1Q",
+      "value": "845,652",
+      "unit": "台",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/printer/2025.html",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "section": "10. プリンター(JEITA / IDC)",
+      "metric": "プリンター出荷台数 海外向け 前年度比(前年同期=100)",
+      "period": "2025-1Q",
+      "value": "110",
+      "unit": "%",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/printer/2025.html",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "section": "10. プリンター(JEITA / IDC)",
+      "metric": "プリンター出荷台数 海外向け(JEITA)",
+      "period": "2025-1Q",
+      "value": "10,382,757",
+      "unit": "台",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/printer/2025.html",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "section": "10. プリンター(JEITA / IDC)",
+      "metric": "プリンター出荷台数 合計 前年度比(前年同期=100)",
+      "period": "2025-2Q",
+      "value": "106",
+      "unit": "%",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/printer/2025.html",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "section": "10. プリンター(JEITA / IDC)",
+      "metric": "プリンター出荷台数 合計(JEITA)",
+      "period": "2025-2Q",
+      "value": "12,292,207",
+      "unit": "台",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/printer/2025.html",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "section": "10. プリンター(JEITA / IDC)",
+      "metric": "プリンター出荷台数 日本向け 前年度比(前年同期=100)",
+      "period": "2025-2Q",
+      "value": "95",
+      "unit": "%",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/printer/2025.html",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "section": "10. プリンター(JEITA / IDC)",
+      "metric": "プリンター出荷台数 日本向け(JEITA)",
+      "period": "2025-2Q",
+      "value": "718,329",
+      "unit": "台",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/printer/2025.html",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "section": "10. プリンター(JEITA / IDC)",
+      "metric": "プリンター出荷台数 海外向け 前年度比(前年同期=100)",
+      "period": "2025-2Q",
+      "value": "107",
+      "unit": "%",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/printer/2025.html",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "section": "10. プリンター(JEITA / IDC)",
+      "metric": "プリンター出荷台数 海外向け(JEITA)",
+      "period": "2025-2Q",
+      "value": "11,573,878",
+      "unit": "台",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/printer/2025.html",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "section": "10. プリンター(JEITA / IDC)",
+      "metric": "プリンター出荷台数 合計 前年度比(前年同期=100)",
+      "period": "2025-3Q",
+      "value": "99",
+      "unit": "%",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/printer/2025.html",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "section": "10. プリンター(JEITA / IDC)",
+      "metric": "プリンター出荷台数 合計(JEITA)",
+      "period": "2025-3Q",
+      "value": "13,066,097",
+      "unit": "台",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/printer/2025.html",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "section": "10. プリンター(JEITA / IDC)",
+      "metric": "プリンター出荷台数 日本向け 前年度比(前年同期=100)",
+      "period": "2025-3Q",
+      "value": "104",
+      "unit": "%",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/printer/2025.html",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "section": "10. プリンター(JEITA / IDC)",
+      "metric": "プリンター出荷台数 日本向け(JEITA)",
+      "period": "2025-3Q",
+      "value": "968,137",
+      "unit": "台",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/printer/2025.html",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "section": "10. プリンター(JEITA / IDC)",
+      "metric": "プリンター出荷台数 海外向け 前年度比(前年同期=100)",
+      "period": "2025-3Q",
+      "value": "99",
+      "unit": "%",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/printer/2025.html",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "section": "10. プリンター(JEITA / IDC)",
+      "metric": "プリンター出荷台数 海外向け(JEITA)",
+      "period": "2025-3Q",
+      "value": "12,097,960",
+      "unit": "台",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/printer/2025.html",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "section": "10. プリンター(JEITA / IDC)",
+      "metric": "プリンター出荷台数 合計 前年度比(前年同期=100)",
+      "period": "2025-4Q",
+      "value": "96",
+      "unit": "%",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/printer/2025.html",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "section": "10. プリンター(JEITA / IDC)",
+      "metric": "プリンター出荷台数 合計(JEITA)",
+      "period": "2025-4Q",
+      "value": "12,604,994",
+      "unit": "台",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/printer/2025.html",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "section": "10. プリンター(JEITA / IDC)",
+      "metric": "プリンター出荷台数 日本向け 前年度比(前年同期=100)",
+      "period": "2025-4Q",
+      "value": "96",
+      "unit": "%",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/printer/2025.html",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "section": "10. プリンター(JEITA / IDC)",
+      "metric": "プリンター出荷台数 日本向け(JEITA)",
+      "period": "2025-4Q",
+      "value": "988,581",
+      "unit": "台",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/printer/2025.html",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "section": "10. プリンター(JEITA / IDC)",
+      "metric": "プリンター出荷台数 海外向け 前年度比(前年同期=100)",
+      "period": "2025-4Q",
+      "value": "96",
+      "unit": "%",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/printer/2025.html",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "section": "10. プリンター(JEITA / IDC)",
+      "metric": "プリンター出荷台数 海外向け(JEITA)",
+      "period": "2025-4Q",
+      "value": "11,616,413",
+      "unit": "台",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/printer/2025.html",
+      "retrieved": "2026-12-26"
     },
     {
       "section": "10. プリンター(JEITA / IDC)",
@@ -8279,6 +8828,87 @@
     {
       "section": "14. 消費者物価指数（PC・カメラ・プリンター）",
       "metric": "米国CPI Computers, peripherals, and smart home assistants 前年同月比（連鎖の段: PC・カメラ／世界）",
+      "period": "2025-01",
+      "value": "-6.0",
+      "unit": "%",
+      "source_url": "https://www.bls.gov/news.release/archives/cpi_02122025.htm",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "section": "14. 消費者物価指数（PC・カメラ・プリンター）",
+      "metric": "米国CPI Computers, peripherals, and smart home assistants 前年同月比（連鎖の段: PC・カメラ／世界）",
+      "period": "2025-02",
+      "value": "-6.0",
+      "unit": "%",
+      "source_url": "https://www.bls.gov/news.release/archives/cpi_03122025.htm",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "section": "14. 消費者物価指数（PC・カメラ・プリンター）",
+      "metric": "米国CPI Computers, peripherals, and smart home assistants 前年同月比（連鎖の段: PC・カメラ／世界）",
+      "period": "2025-03",
+      "value": "-5.4",
+      "unit": "%",
+      "source_url": "https://www.bls.gov/news.release/archives/cpi_04102025.htm",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "section": "14. 消費者物価指数（PC・カメラ・プリンター）",
+      "metric": "米国CPI Computers, peripherals, and smart home assistants 前年同月比（連鎖の段: PC・カメラ／世界）",
+      "period": "2025-04",
+      "value": "-5.6",
+      "unit": "%",
+      "source_url": "https://www.bls.gov/news.release/archives/cpi_05132025.htm",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "section": "14. 消費者物価指数（PC・カメラ・プリンター）",
+      "metric": "米国CPI Computers, peripherals, and smart home assistants 前年同月比（連鎖の段: PC・カメラ／世界）",
+      "period": "2025-05",
+      "value": "-3.5",
+      "unit": "%",
+      "source_url": "https://www.bls.gov/news.release/archives/cpi_06112025.htm",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "section": "14. 消費者物価指数（PC・カメラ・プリンター）",
+      "metric": "米国CPI Computers, peripherals, and smart home assistants 前年同月比（連鎖の段: PC・カメラ／世界）",
+      "period": "2025-06",
+      "value": "-0.3",
+      "unit": "%",
+      "source_url": "https://www.bls.gov/news.release/archives/cpi_07152025.htm",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "section": "14. 消費者物価指数（PC・カメラ・プリンター）",
+      "metric": "米国CPI Computers, peripherals, and smart home assistants 前年同月比（連鎖の段: PC・カメラ／世界）",
+      "period": "2025-07",
+      "value": "-1.8",
+      "unit": "%",
+      "source_url": "https://www.bls.gov/news.release/archives/cpi_08122025.htm",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "section": "14. 消費者物価指数（PC・カメラ・プリンター）",
+      "metric": "米国CPI Computers, peripherals, and smart home assistants 前年同月比（連鎖の段: PC・カメラ／世界）",
+      "period": "2025-08",
+      "value": "-2.0",
+      "unit": "%",
+      "source_url": "https://www.bls.gov/news.release/archives/cpi_09112025.htm",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "section": "14. 消費者物価指数（PC・カメラ・プリンター）",
+      "metric": "米国CPI Computers, peripherals, and smart home assistants 前年同月比（連鎖の段: PC・カメラ／世界）",
+      "period": "2025-09",
+      "value": "-0.7",
+      "unit": "%",
+      "source_url": "https://www.bls.gov/news.release/archives/cpi_10242025.htm",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "section": "14. 消費者物価指数（PC・カメラ・プリンター）",
+      "metric": "米国CPI Computers, peripherals, and smart home assistants 前年同月比（連鎖の段: PC・カメラ／世界）",
       "period": "2025-12",
       "value": "-0.6",
       "unit": "%",
@@ -8446,6 +9076,24 @@
       "unit": "%",
       "source_url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040541467&fileKind=0",
       "retrieved": "2026-12-22"
+    },
+    {
+      "section": "14. 消費者物価指数（PC・カメラ・プリンター）",
+      "metric": "CPI ノートPC 前年同月比",
+      "period": "2026-12（東京都区部・中旬速報）",
+      "value": "+7.2（指数103.5、2025年=100）",
+      "unit": "%",
+      "source_url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040482977&fileKind=1",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "section": "14. 消費者物価指数（PC・カメラ・プリンター）",
+      "metric": "CPI 教養娯楽用耐久財 前年同月比",
+      "period": "2026-12（東京都区部・中旬速報）",
+      "value": "+6.8（指数103.5、2025年=100）",
+      "unit": "%",
+      "source_url": "https://www.stat.go.jp/data/cpi/sokuhou/tsuki/pdf/kubu.pdf",
+      "retrieved": "2026-12-26"
     },
     {
       "section": "15. 国内PC出荷（MM総研）",
