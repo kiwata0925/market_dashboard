@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-26T10:31:53+09:00",
+  "updated_at": "2026-12-27T09:59:40+09:00",
   "timezone": "Asia/Tokyo",
   "source": "notion",
   "notion_page_id": "42ec9a8661138146b27cfd618b56e5f6",
-  "row_count": 1065,
+  "row_count": 1137,
   "rows": [
     {
       "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
@@ -976,6 +976,330 @@
       "unit": "円(税込)",
       "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2167068.html",
       "retrieved": "2026-12-25"
+    },
+    {
+      "section": "2. DRAM 契約・スポット(TrendForce 公開価格表)",
+      "metric": "DDR3 4Gb 512Mx8 1600/1866 スポット平均",
+      "period": "2026-11-02 18:00(GMT+8)",
+      "value": "14.078",
+      "unit": "USD",
+      "source_url": "https://dramexchange.com/WeeklyResearch/Post/3/12879.html",
+      "retrieved": "2026-12-27"
+    },
+    {
+      "section": "2. DRAM 契約・スポット(TrendForce 公開価格表)",
+      "metric": "DDR4 8Gb(1Gx8) 3200 スポット平均",
+      "period": "2026-11-02 18:00(GMT+8)",
+      "value": "46.821",
+      "unit": "USD",
+      "source_url": "https://dramexchange.com/WeeklyResearch/Post/3/12879.html",
+      "retrieved": "2026-12-27"
+    },
+    {
+      "section": "2. DRAM 契約・スポット(TrendForce 公開価格表)",
+      "metric": "DDR3 4Gb 512Mx8 1600/1866 スポット平均",
+      "period": "2026-11-03 18:00(GMT+8)",
+      "value": "14.078",
+      "unit": "USD",
+      "source_url": "https://dramexchange.com/WeeklyResearch/Post/3/12880.html",
+      "retrieved": "2026-12-27"
+    },
+    {
+      "section": "2. DRAM 契約・スポット(TrendForce 公開価格表)",
+      "metric": "DDR4 8Gb(1Gx8) 3200 スポット平均",
+      "period": "2026-11-03 18:00(GMT+8)",
+      "value": "46.821",
+      "unit": "USD",
+      "source_url": "https://dramexchange.com/WeeklyResearch/Post/3/12880.html",
+      "retrieved": "2026-12-27"
+    },
+    {
+      "section": "2. DRAM 契約・スポット(TrendForce 公開価格表)",
+      "metric": "DDR3 4Gb 512Mx8 1600/1866 スポット平均",
+      "period": "2026-11-05 18:00(GMT+8)",
+      "value": "13.972",
+      "unit": "USD",
+      "source_url": "https://www.dramexchange.com/WeeklyResearch/Post/3/12881.html",
+      "retrieved": "2026-12-27"
+    },
+    {
+      "section": "2. DRAM 契約・スポット(TrendForce 公開価格表)",
+      "metric": "DDR4 8Gb(1Gx8) 3200 スポット平均",
+      "period": "2026-11-05 18:00(GMT+8)",
+      "value": "46.036",
+      "unit": "USD",
+      "source_url": "https://www.dramexchange.com/WeeklyResearch/Post/3/12881.html",
+      "retrieved": "2026-12-27"
+    },
+    {
+      "section": "2. DRAM 契約・スポット(TrendForce 公開価格表)",
+      "metric": "DDR3 4Gb 512Mx8 1600/1866 スポット平均",
+      "period": "2026-11-06 18:00(GMT+8)",
+      "value": "13.901",
+      "unit": "USD",
+      "source_url": "https://www.dramexchange.com/WeeklyResearch/Post/3/12882.html",
+      "retrieved": "2026-12-27"
+    },
+    {
+      "section": "2. DRAM 契約・スポット(TrendForce 公開価格表)",
+      "metric": "DDR4 8Gb(1Gx8) 3200 スポット平均",
+      "period": "2026-11-06 18:00(GMT+8)",
+      "value": "45.607",
+      "unit": "USD",
+      "source_url": "https://www.dramexchange.com/WeeklyResearch/Post/3/12882.html",
+      "retrieved": "2026-12-27"
+    },
+    {
+      "section": "2. DRAM 契約・スポット(TrendForce 公開価格表)",
+      "metric": "DDR3 4Gb 512Mx8 1600/1866 スポット平均",
+      "period": "2026-11-09 18:00(GMT+8)",
+      "value": "13.830",
+      "unit": "USD",
+      "source_url": "https://www.dramexchange.com/WeeklyResearch/Post/3/12884.html",
+      "retrieved": "2026-12-27"
+    },
+    {
+      "section": "2. DRAM 契約・スポット(TrendForce 公開価格表)",
+      "metric": "DDR4 8Gb(1Gx8) 3200 スポット平均",
+      "period": "2026-11-09 18:00(GMT+8)",
+      "value": "45.214",
+      "unit": "USD",
+      "source_url": "https://www.dramexchange.com/WeeklyResearch/Post/3/12884.html",
+      "retrieved": "2026-12-27"
+    },
+    {
+      "section": "2. DRAM 契約・スポット(TrendForce 公開価格表)",
+      "metric": "DDR3 4Gb 512Mx8 1600/1866 スポット平均",
+      "period": "2026-11-10 18:00(GMT+8)",
+      "value": "13.830",
+      "unit": "USD",
+      "source_url": "https://dramexchange.com/WeeklyResearch/Post/3/12886.html",
+      "retrieved": "2026-12-27"
+    },
+    {
+      "section": "2. DRAM 契約・スポット(TrendForce 公開価格表)",
+      "metric": "DDR4 8Gb(1Gx8) 3200 スポット平均",
+      "period": "2026-11-10 18:00(GMT+8)",
+      "value": "45.000",
+      "unit": "USD",
+      "source_url": "https://dramexchange.com/WeeklyResearch/Post/3/12886.html",
+      "retrieved": "2026-12-27"
+    },
+    {
+      "section": "2. DRAM 契約・スポット(TrendForce 公開価格表)",
+      "metric": "DDR3 4Gb 512Mx8 1600/1866 スポット平均",
+      "period": "2026-11-11 18:00(GMT+8)",
+      "value": "13.784",
+      "unit": "USD",
+      "source_url": "https://dramexchange.com/WeeklyResearch/Post/3/12888.html",
+      "retrieved": "2026-12-27"
+    },
+    {
+      "section": "2. DRAM 契約・スポット(TrendForce 公開価格表)",
+      "metric": "DDR4 8Gb(1Gx8) 3200 スポット平均",
+      "period": "2026-11-11 18:00(GMT+8)",
+      "value": "44.893",
+      "unit": "USD",
+      "source_url": "https://dramexchange.com/WeeklyResearch/Post/3/12888.html",
+      "retrieved": "2026-12-27"
+    },
+    {
+      "section": "2. DRAM 契約・スポット(TrendForce 公開価格表)",
+      "metric": "DDR3 4Gb 512Mx8 1600/1866 スポット平均",
+      "period": "2026-11-12 18:00(GMT+8)",
+      "value": "13.777",
+      "unit": "USD",
+      "source_url": "https://www.dramexchange.com/WeeklyResearch/Post/3/12889.html",
+      "retrieved": "2026-12-27"
+    },
+    {
+      "section": "2. DRAM 契約・スポット(TrendForce 公開価格表)",
+      "metric": "DDR4 8Gb(1Gx8) 3200 スポット平均",
+      "period": "2026-11-12 18:00(GMT+8)",
+      "value": "44.714",
+      "unit": "USD",
+      "source_url": "https://www.dramexchange.com/WeeklyResearch/Post/3/12889.html",
+      "retrieved": "2026-12-27"
+    },
+    {
+      "section": "2. DRAM 契約・スポット(TrendForce 公開価格表)",
+      "metric": "DDR3 4Gb 512Mx8 1600/1866 スポット平均",
+      "period": "2026-11-13 18:00(GMT+8)",
+      "value": "13.759",
+      "unit": "USD",
+      "source_url": "https://dramexchange.com/WeeklyResearch/Post/3/12890.html",
+      "retrieved": "2026-12-27"
+    },
+    {
+      "section": "2. DRAM 契約・スポット(TrendForce 公開価格表)",
+      "metric": "DDR4 8Gb(1Gx8) 3200 スポット平均",
+      "period": "2026-11-13 18:00(GMT+8)",
+      "value": "44.536",
+      "unit": "USD",
+      "source_url": "https://dramexchange.com/WeeklyResearch/Post/3/12890.html",
+      "retrieved": "2026-12-27"
+    },
+    {
+      "section": "2. DRAM 契約・スポット(TrendForce 公開価格表)",
+      "metric": "DDR3 4Gb 512Mx8 1600/1866 スポット平均",
+      "period": "2026-11-16 18:00(GMT+8)",
+      "value": "13.779",
+      "unit": "USD",
+      "source_url": "https://dramexchange.com/WeeklyResearch/Post/3/12891.html",
+      "retrieved": "2026-12-27"
+    },
+    {
+      "section": "2. DRAM 契約・スポット(TrendForce 公開価格表)",
+      "metric": "DDR4 8Gb(1Gx8) 3200 スポット平均",
+      "period": "2026-11-16 18:00(GMT+8)",
+      "value": "44.357",
+      "unit": "USD",
+      "source_url": "https://dramexchange.com/WeeklyResearch/Post/3/12891.html",
+      "retrieved": "2026-12-27"
+    },
+    {
+      "section": "2. DRAM 契約・スポット(TrendForce 公開価格表)",
+      "metric": "DDR3 4Gb 512Mx8 1600/1866 スポット平均",
+      "period": "2026-11-17 18:00(GMT+8)",
+      "value": "13.765",
+      "unit": "USD",
+      "source_url": "https://www.dramexchange.com/WeeklyResearch/Post/3/12892.html",
+      "retrieved": "2026-12-27"
+    },
+    {
+      "section": "2. DRAM 契約・スポット(TrendForce 公開価格表)",
+      "metric": "DDR4 8Gb(1Gx8) 3200 スポット平均",
+      "period": "2026-11-17 18:00(GMT+8)",
+      "value": "44.250",
+      "unit": "USD",
+      "source_url": "https://www.dramexchange.com/WeeklyResearch/Post/3/12892.html",
+      "retrieved": "2026-12-27"
+    },
+    {
+      "section": "2. DRAM 契約・スポット(TrendForce 公開価格表)",
+      "metric": "DDR3 4Gb 512Mx8 1600/1866 スポット平均",
+      "period": "2026-11-18 18:00(GMT+8)",
+      "value": "13.806",
+      "unit": "USD",
+      "source_url": "https://dramexchange.com/WeeklyResearch/Post/3/12894.html",
+      "retrieved": "2026-12-27"
+    },
+    {
+      "section": "2. DRAM 契約・スポット(TrendForce 公開価格表)",
+      "metric": "DDR4 8Gb(1Gx8) 3200 スポット平均",
+      "period": "2026-11-18 18:00(GMT+8)",
+      "value": "44.029",
+      "unit": "USD",
+      "source_url": "https://dramexchange.com/WeeklyResearch/Post/3/12894.html",
+      "retrieved": "2026-12-27"
+    },
+    {
+      "section": "2. DRAM 契約・スポット(TrendForce 公開価格表)",
+      "metric": "DDR3 4Gb 512Mx8 1600/1866 スポット平均",
+      "period": "2026-11-19 18:00(GMT+8)",
+      "value": "13.806",
+      "unit": "USD",
+      "source_url": "https://www.dramexchange.com/WeeklyResearch/Post/3/12896.html",
+      "retrieved": "2026-12-27"
+    },
+    {
+      "section": "2. DRAM 契約・スポット(TrendForce 公開価格表)",
+      "metric": "DDR4 8Gb(1Gx8) 3200 スポット平均",
+      "period": "2026-11-19 18:00(GMT+8)",
+      "value": "43.921",
+      "unit": "USD",
+      "source_url": "https://www.dramexchange.com/WeeklyResearch/Post/3/12896.html",
+      "retrieved": "2026-12-27"
+    },
+    {
+      "section": "2. DRAM 契約・スポット(TrendForce 公開価格表)",
+      "metric": "DDR3 4Gb 512Mx8 1600/1866 スポット平均",
+      "period": "2026-11-20 18:00(GMT+8)",
+      "value": "13.771",
+      "unit": "USD",
+      "source_url": "https://dramexchange.com/WeeklyResearch/Post/3/12897.html",
+      "retrieved": "2026-12-27"
+    },
+    {
+      "section": "2. DRAM 契約・スポット(TrendForce 公開価格表)",
+      "metric": "DDR4 8Gb(1Gx8) 3200 スポット平均",
+      "period": "2026-11-20 18:00(GMT+8)",
+      "value": "43.750",
+      "unit": "USD",
+      "source_url": "https://dramexchange.com/WeeklyResearch/Post/3/12897.html",
+      "retrieved": "2026-12-27"
+    },
+    {
+      "section": "2. DRAM 契約・スポット(TrendForce 公開価格表)",
+      "metric": "DDR3 4Gb 512Mx8 1600/1866 スポット平均",
+      "period": "2026-11-23 18:00(GMT+8)",
+      "value": "13.771",
+      "unit": "USD",
+      "source_url": "https://dramexchange.com/WeeklyResearch/Post/3/12898.html",
+      "retrieved": "2026-12-27"
+    },
+    {
+      "section": "2. DRAM 契約・スポット(TrendForce 公開価格表)",
+      "metric": "DDR4 8Gb(1Gx8) 3200 スポット平均",
+      "period": "2026-11-23 18:00(GMT+8)",
+      "value": "43.536",
+      "unit": "USD",
+      "source_url": "https://dramexchange.com/WeeklyResearch/Post/3/12898.html",
+      "retrieved": "2026-12-27"
+    },
+    {
+      "section": "2. DRAM 契約・スポット(TrendForce 公開価格表)",
+      "metric": "DDR3 4Gb 512Mx8 1600/1866 スポット平均",
+      "period": "2026-11-24 18:00(GMT+8)",
+      "value": "13.771",
+      "unit": "USD",
+      "source_url": "https://www.dramexchange.com/WeeklyResearch/Post/3/12899.html",
+      "retrieved": "2026-12-27"
+    },
+    {
+      "section": "2. DRAM 契約・スポット(TrendForce 公開価格表)",
+      "metric": "DDR4 8Gb(1Gx8) 3200 スポット平均",
+      "period": "2026-11-24 18:00(GMT+8)",
+      "value": "43.321",
+      "unit": "USD",
+      "source_url": "https://www.dramexchange.com/WeeklyResearch/Post/3/12899.html",
+      "retrieved": "2026-12-27"
+    },
+    {
+      "section": "2. DRAM 契約・スポット(TrendForce 公開価格表)",
+      "metric": "DDR3 4Gb 512Mx8 1600/1866 スポット平均",
+      "period": "2026-11-25 18:00(GMT+8)",
+      "value": "13.735",
+      "unit": "USD",
+      "source_url": "https://dramexchange.com/WeeklyResearch/Post/3/12901.html",
+      "retrieved": "2026-12-27"
+    },
+    {
+      "section": "2. DRAM 契約・スポット(TrendForce 公開価格表)",
+      "metric": "DDR4 8Gb(1Gx8) 3200 スポット平均",
+      "period": "2026-11-25 18:00(GMT+8)",
+      "value": "43.214",
+      "unit": "USD",
+      "source_url": "https://dramexchange.com/WeeklyResearch/Post/3/12901.html",
+      "retrieved": "2026-12-27"
+    },
+    {
+      "section": "2. DRAM 契約・スポット(TrendForce 公開価格表)",
+      "metric": "DDR3 4Gb 512Mx8 1600/1866 スポット平均",
+      "period": "2026-11-26 18:00(GMT+8)",
+      "value": "13.707",
+      "unit": "USD",
+      "source_url": "https://dramexchange.com/WeeklyResearch/Post/3/12902.html",
+      "retrieved": "2026-12-27"
+    },
+    {
+      "section": "2. DRAM 契約・スポット(TrendForce 公開価格表)",
+      "metric": "DDR4 8Gb(1Gx8) 3200 スポット平均",
+      "period": "2026-11-26 18:00(GMT+8)",
+      "value": "43.125",
+      "unit": "USD",
+      "source_url": "https://dramexchange.com/WeeklyResearch/Post/3/12902.html",
+      "retrieved": "2026-12-27"
     },
     {
       "section": "2. DRAM 契約・スポット(TrendForce 公開価格表)",
@@ -6155,6 +6479,222 @@
     {
       "section": "11. 車載(JEITA カーAVC機器 国内出荷金額 / 国内新車販売)",
       "metric": "カーAVC機器 国内出荷金額",
+      "period": "2024-01",
+      "value": "345",
+      "unit": "億円",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/shipment/2024/index.html",
+      "retrieved": "2026-12-27"
+    },
+    {
+      "section": "11. 車載(JEITA カーAVC機器 国内出荷金額 / 国内新車販売)",
+      "metric": "カーAVC機器 国内出荷金額 前年比(前年同月=100)",
+      "period": "2024-01",
+      "value": "71.9",
+      "unit": "%",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/shipment/2024/index.html",
+      "retrieved": "2026-12-27"
+    },
+    {
+      "section": "11. 車載(JEITA カーAVC機器 国内出荷金額 / 国内新車販売)",
+      "metric": "カーAVC機器 国内出荷金額",
+      "period": "2024-02",
+      "value": "373",
+      "unit": "億円",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/shipment/2024/index.html",
+      "retrieved": "2026-12-27"
+    },
+    {
+      "section": "11. 車載(JEITA カーAVC機器 国内出荷金額 / 国内新車販売)",
+      "metric": "カーAVC機器 国内出荷金額 前年比(前年同月=100)",
+      "period": "2024-02",
+      "value": "61.8",
+      "unit": "%",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/shipment/2024/index.html",
+      "retrieved": "2026-12-27"
+    },
+    {
+      "section": "11. 車載(JEITA カーAVC機器 国内出荷金額 / 国内新車販売)",
+      "metric": "カーAVC機器 国内出荷金額",
+      "period": "2024-03",
+      "value": "413",
+      "unit": "億円",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/shipment/2024/index.html",
+      "retrieved": "2026-12-27"
+    },
+    {
+      "section": "11. 車載(JEITA カーAVC機器 国内出荷金額 / 国内新車販売)",
+      "metric": "カーAVC機器 国内出荷金額 前年比(前年同月=100)",
+      "period": "2024-03",
+      "value": "57.5",
+      "unit": "%",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/shipment/2024/index.html",
+      "retrieved": "2026-12-27"
+    },
+    {
+      "section": "11. 車載(JEITA カーAVC機器 国内出荷金額 / 国内新車販売)",
+      "metric": "カーAVC機器 国内出荷金額",
+      "period": "2024-04",
+      "value": "352",
+      "unit": "億円",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/shipment/2024/index.html",
+      "retrieved": "2026-12-27"
+    },
+    {
+      "section": "11. 車載(JEITA カーAVC機器 国内出荷金額 / 国内新車販売)",
+      "metric": "カーAVC機器 国内出荷金額 前年比(前年同月=100)",
+      "period": "2024-04",
+      "value": "93.4",
+      "unit": "%",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/shipment/2024/index.html",
+      "retrieved": "2026-12-27"
+    },
+    {
+      "section": "11. 車載(JEITA カーAVC機器 国内出荷金額 / 国内新車販売)",
+      "metric": "カーAVC機器 国内出荷金額",
+      "period": "2024-05",
+      "value": "359",
+      "unit": "億円",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/shipment/2024/index.html",
+      "retrieved": "2026-12-27"
+    },
+    {
+      "section": "11. 車載(JEITA カーAVC機器 国内出荷金額 / 国内新車販売)",
+      "metric": "カーAVC機器 国内出荷金額 前年比(前年同月=100)",
+      "period": "2024-05",
+      "value": "106.1",
+      "unit": "%",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/shipment/2024/index.html",
+      "retrieved": "2026-12-27"
+    },
+    {
+      "section": "11. 車載(JEITA カーAVC機器 国内出荷金額 / 国内新車販売)",
+      "metric": "カーAVC機器 国内出荷金額",
+      "period": "2024-06",
+      "value": "399",
+      "unit": "億円",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/shipment/2024/index.html",
+      "retrieved": "2026-12-27"
+    },
+    {
+      "section": "11. 車載(JEITA カーAVC機器 国内出荷金額 / 国内新車販売)",
+      "metric": "カーAVC機器 国内出荷金額 前年比(前年同月=100)",
+      "period": "2024-06",
+      "value": "96.0",
+      "unit": "%",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/shipment/2024/index.html",
+      "retrieved": "2026-12-27"
+    },
+    {
+      "section": "11. 車載(JEITA カーAVC機器 国内出荷金額 / 国内新車販売)",
+      "metric": "カーAVC機器 国内出荷金額",
+      "period": "2024-07",
+      "value": "414",
+      "unit": "億円",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/shipment/2024/index.html",
+      "retrieved": "2026-12-27"
+    },
+    {
+      "section": "11. 車載(JEITA カーAVC機器 国内出荷金額 / 国内新車販売)",
+      "metric": "カーAVC機器 国内出荷金額 前年比(前年同月=100)",
+      "period": "2024-07",
+      "value": "100.0",
+      "unit": "%",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/shipment/2024/index.html",
+      "retrieved": "2026-12-27"
+    },
+    {
+      "section": "11. 車載(JEITA カーAVC機器 国内出荷金額 / 国内新車販売)",
+      "metric": "カーAVC機器 国内出荷金額",
+      "period": "2024-08",
+      "value": "343",
+      "unit": "億円",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/shipment/2024/index.html",
+      "retrieved": "2026-12-27"
+    },
+    {
+      "section": "11. 車載(JEITA カーAVC機器 国内出荷金額 / 国内新車販売)",
+      "metric": "カーAVC機器 国内出荷金額 前年比(前年同月=100)",
+      "period": "2024-08",
+      "value": "95.0",
+      "unit": "%",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/shipment/2024/index.html",
+      "retrieved": "2026-12-27"
+    },
+    {
+      "section": "11. 車載(JEITA カーAVC機器 国内出荷金額 / 国内新車販売)",
+      "metric": "カーAVC機器 国内出荷金額",
+      "period": "2024-09",
+      "value": "392",
+      "unit": "億円",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/shipment/2024/index.html",
+      "retrieved": "2026-12-27"
+    },
+    {
+      "section": "11. 車載(JEITA カーAVC機器 国内出荷金額 / 国内新車販売)",
+      "metric": "カーAVC機器 国内出荷金額 前年比(前年同月=100)",
+      "period": "2024-09",
+      "value": "90.1",
+      "unit": "%",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/shipment/2024/index.html",
+      "retrieved": "2026-12-27"
+    },
+    {
+      "section": "11. 車載(JEITA カーAVC機器 国内出荷金額 / 国内新車販売)",
+      "metric": "カーAVC機器 国内出荷金額",
+      "period": "2024-10",
+      "value": "427",
+      "unit": "億円",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/shipment/2024/index.html",
+      "retrieved": "2026-12-27"
+    },
+    {
+      "section": "11. 車載(JEITA カーAVC機器 国内出荷金額 / 国内新車販売)",
+      "metric": "カーAVC機器 国内出荷金額 前年比(前年同月=100)",
+      "period": "2024-10",
+      "value": "96.7",
+      "unit": "%",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/shipment/2024/index.html",
+      "retrieved": "2026-12-27"
+    },
+    {
+      "section": "11. 車載(JEITA カーAVC機器 国内出荷金額 / 国内新車販売)",
+      "metric": "カーAVC機器 国内出荷金額",
+      "period": "2024-11",
+      "value": "396",
+      "unit": "億円",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/shipment/2024/index.html",
+      "retrieved": "2026-12-27"
+    },
+    {
+      "section": "11. 車載(JEITA カーAVC機器 国内出荷金額 / 国内新車販売)",
+      "metric": "カーAVC機器 国内出荷金額 前年比(前年同月=100)",
+      "period": "2024-11",
+      "value": "90.3",
+      "unit": "%",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/shipment/2024/index.html",
+      "retrieved": "2026-12-27"
+    },
+    {
+      "section": "11. 車載(JEITA カーAVC機器 国内出荷金額 / 国内新車販売)",
+      "metric": "カーAVC機器 国内出荷金額",
+      "period": "2024-12",
+      "value": "368",
+      "unit": "億円",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/shipment/2024/index.html",
+      "retrieved": "2026-12-27"
+    },
+    {
+      "section": "11. 車載(JEITA カーAVC機器 国内出荷金額 / 国内新車販売)",
+      "metric": "カーAVC機器 国内出荷金額 前年比(前年同月=100)",
+      "period": "2024-12",
+      "value": "91.4",
+      "unit": "%",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/shipment/2024/index.html",
+      "retrieved": "2026-12-27"
+    },
+    {
+      "section": "11. 車載(JEITA カーAVC機器 国内出荷金額 / 国内新車販売)",
+      "metric": "カーAVC機器 国内出荷金額",
       "period": "2025-01",
       "value": "372",
       "unit": "億円",
@@ -8824,6 +9364,114 @@
       "unit": "2020年=100",
       "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=jp&db=PR01&startDate=202410&endDate=202610&code=PRCG20_2500850043",
       "retrieved": "2026-12-10"
+    },
+    {
+      "section": "14. 消費者物価指数（PC・カメラ・プリンター）",
+      "metric": "米国CPI Computers, peripherals, and smart home assistants 前年同月比（連鎖の段: PC・カメラ／世界）",
+      "period": "2024-01",
+      "value": "-2.1",
+      "unit": "%",
+      "source_url": "https://www.bls.gov/news.release/archives/cpi_02132024.htm",
+      "retrieved": "2026-12-27"
+    },
+    {
+      "section": "14. 消費者物価指数（PC・カメラ・プリンター）",
+      "metric": "米国CPI Computers, peripherals, and smart home assistants 前年同月比（連鎖の段: PC・カメラ／世界）",
+      "period": "2024-02",
+      "value": "-2.7",
+      "unit": "%",
+      "source_url": "https://www.bls.gov/news.release/archives/cpi_03122024.htm",
+      "retrieved": "2026-12-27"
+    },
+    {
+      "section": "14. 消費者物価指数（PC・カメラ・プリンター）",
+      "metric": "米国CPI Computers, peripherals, and smart home assistants 前年同月比（連鎖の段: PC・カメラ／世界）",
+      "period": "2024-03",
+      "value": "-3.8",
+      "unit": "%",
+      "source_url": "https://www.bls.gov/news.release/archives/cpi_04102024.htm",
+      "retrieved": "2026-12-27"
+    },
+    {
+      "section": "14. 消費者物価指数（PC・カメラ・プリンター）",
+      "metric": "米国CPI Computers, peripherals, and smart home assistants 前年同月比（連鎖の段: PC・カメラ／世界）",
+      "period": "2024-04",
+      "value": "-1.6",
+      "unit": "%",
+      "source_url": "https://www.bls.gov/news.release/archives/cpi_05152024.htm",
+      "retrieved": "2026-12-27"
+    },
+    {
+      "section": "14. 消費者物価指数（PC・カメラ・プリンター）",
+      "metric": "米国CPI Computers, peripherals, and smart home assistants 前年同月比（連鎖の段: PC・カメラ／世界）",
+      "period": "2024-05",
+      "value": "-2.2",
+      "unit": "%",
+      "source_url": "https://www.bls.gov/news.release/archives/cpi_06122024.htm",
+      "retrieved": "2026-12-27"
+    },
+    {
+      "section": "14. 消費者物価指数（PC・カメラ・プリンター）",
+      "metric": "米国CPI Computers, peripherals, and smart home assistants 前年同月比（連鎖の段: PC・カメラ／世界）",
+      "period": "2024-06",
+      "value": "-4.2",
+      "unit": "%",
+      "source_url": "https://www.bls.gov/news.release/archives/cpi_07112024.htm",
+      "retrieved": "2026-12-27"
+    },
+    {
+      "section": "14. 消費者物価指数（PC・カメラ・プリンター）",
+      "metric": "米国CPI Computers, peripherals, and smart home assistants 前年同月比（連鎖の段: PC・カメラ／世界）",
+      "period": "2024-07",
+      "value": "-2.4",
+      "unit": "%",
+      "source_url": "https://www.bls.gov/news.release/archives/cpi_08142024.htm",
+      "retrieved": "2026-12-27"
+    },
+    {
+      "section": "14. 消費者物価指数（PC・カメラ・プリンター）",
+      "metric": "米国CPI Computers, peripherals, and smart home assistants 前年同月比（連鎖の段: PC・カメラ／世界）",
+      "period": "2024-08",
+      "value": "-2.0",
+      "unit": "%",
+      "source_url": "https://www.bls.gov/news.release/archives/cpi_09112024.htm",
+      "retrieved": "2026-12-27"
+    },
+    {
+      "section": "14. 消費者物価指数（PC・カメラ・プリンター）",
+      "metric": "米国CPI Computers, peripherals, and smart home assistants 前年同月比（連鎖の段: PC・カメラ／世界）",
+      "period": "2024-09",
+      "value": "-4.7",
+      "unit": "%",
+      "source_url": "https://www.bls.gov/news.release/archives/cpi_10102024.htm",
+      "retrieved": "2026-12-27"
+    },
+    {
+      "section": "14. 消費者物価指数（PC・カメラ・プリンター）",
+      "metric": "米国CPI Computers, peripherals, and smart home assistants 前年同月比（連鎖の段: PC・カメラ／世界）",
+      "period": "2024-10",
+      "value": "-5.4",
+      "unit": "%",
+      "source_url": "https://www.bls.gov/news.release/archives/cpi_11132024.htm",
+      "retrieved": "2026-12-27"
+    },
+    {
+      "section": "14. 消費者物価指数（PC・カメラ・プリンター）",
+      "metric": "米国CPI Computers, peripherals, and smart home assistants 前年同月比（連鎖の段: PC・カメラ／世界）",
+      "period": "2024-11",
+      "value": "-5.5",
+      "unit": "%",
+      "source_url": "https://www.bls.gov/news.release/archives/cpi_12112024.htm",
+      "retrieved": "2026-12-27"
+    },
+    {
+      "section": "14. 消費者物価指数（PC・カメラ・プリンター）",
+      "metric": "米国CPI Computers, peripherals, and smart home assistants 前年同月比（連鎖の段: PC・カメラ／世界）",
+      "period": "2024-12",
+      "value": "-5.1",
+      "unit": "%",
+      "source_url": "https://www.bls.gov/news.release/archives/cpi_01152025.htm",
+      "retrieved": "2026-12-27"
     },
     {
       "section": "14. 消費者物価指数（PC・カメラ・プリンター）",
