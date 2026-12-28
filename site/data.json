@@ -1,10 +1,1630 @@
 {
-  "updated_at": "2026-12-27T09:59:40+09:00",
+  "updated_at": "2026-12-28T10:31:51+09:00",
   "timezone": "Asia/Tokyo",
   "source": "notion",
   "notion_page_id": "42ec9a8661138146b27cfd618b56e5f6",
-  "row_count": 1137,
+  "row_count": 1334,
   "rows": [
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR4-3200 16GB×2枚組 平均値",
+      "period": "調査日終了 2024-01-06",
+      "value": "8,410",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/1559981.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR4-3200 16GB×2枚組 最安値",
+      "period": "調査日終了 2024-01-06",
+      "value": "7,390",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/1559981.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR5-6000 16GB×2枚組 平均値",
+      "period": "調査日終了 2024-01-06",
+      "value": "16,673",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/1559981.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR5-6000 16GB×2枚組 最安値",
+      "period": "調査日終了 2024-01-06",
+      "value": "13,990",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/1559981.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR4-3200 16GB×2枚組 平均値",
+      "period": "調査日終了 2024-01-20",
+      "value": "8,568",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/1563519.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR4-3200 16GB×2枚組 最安値",
+      "period": "調査日終了 2024-01-20",
+      "value": "7,280",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/1563519.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR5-6000 16GB×2枚組 平均値",
+      "period": "調査日終了 2024-01-20",
+      "value": "16,320",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/1563519.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR5-6000 16GB×2枚組 最安値",
+      "period": "調査日終了 2024-01-20",
+      "value": "15,950",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/1563519.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR4-3200 16GB×2枚組 平均値",
+      "period": "調査日終了 2024-02-03",
+      "value": "8,500",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/1567294.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR4-3200 16GB×2枚組 最安値",
+      "period": "調査日終了 2024-02-03",
+      "value": "7,670",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/1567294.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR5-6000 16GB×2枚組 平均値",
+      "period": "調査日終了 2024-02-03",
+      "value": "16,270",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/1567294.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR5-6000 16GB×2枚組 最安値",
+      "period": "調査日終了 2024-02-03",
+      "value": "15,950",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/1567294.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR4-3200 16GB×2枚組 平均値",
+      "period": "調査日終了 2024-02-17",
+      "value": "8,888",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/1570766.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR4-3200 16GB×2枚組 最安値",
+      "period": "調査日終了 2024-02-17",
+      "value": "7,980",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/1570766.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR5-6000 16GB×2枚組 平均値",
+      "period": "調査日終了 2024-02-17",
+      "value": "16,521",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/1570766.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR5-6000 16GB×2枚組 最安値",
+      "period": "調査日終了 2024-02-17",
+      "value": "15,950",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/1570766.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR4-3200 16GB×2枚組 平均値",
+      "period": "調査日終了 2024-03-02",
+      "value": "8,986",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/1574371.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR4-3200 16GB×2枚組 最安値",
+      "period": "調査日終了 2024-03-02",
+      "value": "7,980",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/1574371.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR5-6000 16GB×2枚組 平均値",
+      "period": "調査日終了 2024-03-02",
+      "value": "16,458",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/1574371.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR5-6000 16GB×2枚組 最安値",
+      "period": "調査日終了 2024-03-02",
+      "value": "15,400",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/1574371.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR4-3200 16GB×2枚組 平均値",
+      "period": "調査日終了 2024-03-16",
+      "value": "8,986",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/1578164.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR4-3200 16GB×2枚組 最安値",
+      "period": "調査日終了 2024-03-16",
+      "value": "8,380",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/1578164.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR5-6000 16GB×2枚組 平均値",
+      "period": "調査日終了 2024-03-16",
+      "value": "16,616",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/1578164.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR5-6000 16GB×2枚組 最安値",
+      "period": "調査日終了 2024-03-16",
+      "value": "15,950",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/1578164.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR4-3200 16GB×2枚組 平均値",
+      "period": "調査日終了 2024-04-06",
+      "value": "8,985",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/1583379.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR4-3200 16GB×2枚組 最安値",
+      "period": "調査日終了 2024-04-06",
+      "value": "8,380",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/1583379.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR5-6000 16GB×2枚組 平均値",
+      "period": "調査日終了 2024-04-06",
+      "value": "16,846",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/1583379.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR5-6000 16GB×2枚組 最安値",
+      "period": "調査日終了 2024-04-06",
+      "value": "16,060",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/1583379.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR4-3200 16GB×2枚組 平均値",
+      "period": "調査日終了 2024-04-27",
+      "value": "9,036",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/1588976.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR4-3200 16GB×2枚組 最安値",
+      "period": "調査日終了 2024-04-27",
+      "value": "8,200",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/1588976.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR5-6000 16GB×2枚組 平均値",
+      "period": "調査日終了 2024-04-27",
+      "value": "16,501",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/1588976.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR5-6000 16GB×2枚組 最安値",
+      "period": "調査日終了 2024-04-27",
+      "value": "13,990",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/1588976.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR4-3200 16GB×2枚組 平均値",
+      "period": "調査日終了 2024-05-11",
+      "value": "8,871",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/1592265.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR4-3200 16GB×2枚組 最安値",
+      "period": "調査日終了 2024-05-11",
+      "value": "7,980",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/1592265.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR5-6000 16GB×2枚組 平均値",
+      "period": "調査日終了 2024-05-11",
+      "value": "17,951",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/1592265.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR5-6000 16GB×2枚組 最安値",
+      "period": "調査日終了 2024-05-11",
+      "value": "16,480",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/1592265.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR4-3200 16GB×2枚組 平均値",
+      "period": "調査日終了 2024-05-25",
+      "value": "9,233",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/1596240.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR4-3200 16GB×2枚組 最安値",
+      "period": "調査日終了 2024-05-25",
+      "value": "7,990",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/1596240.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR5-6000 16GB×2枚組 平均値",
+      "period": "調査日終了 2024-05-25",
+      "value": "17,831",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/1596240.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR5-6000 16GB×2枚組 最安値",
+      "period": "調査日終了 2024-05-25",
+      "value": "16,480",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/1596240.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR4-3200 16GB×2枚組 平均値",
+      "period": "調査日終了 2024-06-08",
+      "value": "8,835",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/1599677.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR4-3200 16GB×2枚組 最安値",
+      "period": "調査日終了 2024-06-08",
+      "value": "8,380",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/1599677.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR5-6000 16GB×2枚組 平均値",
+      "period": "調査日終了 2024-06-08",
+      "value": "17,513",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/1599677.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR5-6000 16GB×2枚組 最安値",
+      "period": "調査日終了 2024-06-08",
+      "value": "15,980",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/1599677.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR4-3200 16GB×2枚組 平均値",
+      "period": "調査日終了 2024-06-22",
+      "value": "8,768",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/1603296.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR4-3200 16GB×2枚組 最安値",
+      "period": "調査日終了 2024-06-22",
+      "value": "8,380",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/1603296.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR5-6000 16GB×2枚組 平均値",
+      "period": "調査日終了 2024-06-22",
+      "value": "17,418",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/1603296.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR5-6000 16GB×2枚組 最安値",
+      "period": "調査日終了 2024-06-22",
+      "value": "15,950",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/1603296.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR4-3200 16GB×2枚組 平均値",
+      "period": "調査日終了 2024-07-06",
+      "value": "8,785",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/1607489.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR4-3200 16GB×2枚組 最安値",
+      "period": "調査日終了 2024-07-06",
+      "value": "7,780",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/1607489.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR5-6000 16GB×2枚組 平均値",
+      "period": "調査日終了 2024-07-06",
+      "value": "18,149",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/1607489.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR5-6000 16GB×2枚組 最安値",
+      "period": "調査日終了 2024-07-06",
+      "value": "16,830",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/1607489.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR4-3200 16GB×2枚組 平均値",
+      "period": "調査日終了 2024-07-20",
+      "value": "8,693",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/1611021.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR4-3200 16GB×2枚組 最安値",
+      "period": "調査日終了 2024-07-20",
+      "value": "7,780",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/1611021.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR5-6000 16GB×2枚組 平均値",
+      "period": "調査日終了 2024-07-20",
+      "value": "18,033",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/1611021.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR5-6000 16GB×2枚組 最安値",
+      "period": "調査日終了 2024-07-20",
+      "value": "16,180",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/1611021.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR4-3200 16GB×2枚組 平均値",
+      "period": "調査日終了 2024-08-03",
+      "value": "8,713",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/1614488.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR4-3200 16GB×2枚組 最安値",
+      "period": "調査日終了 2024-08-03",
+      "value": "7,280",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/1614488.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR5-6000 16GB×2枚組 平均値",
+      "period": "調査日終了 2024-08-03",
+      "value": "18,063",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/1614488.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR5-6000 16GB×2枚組 最安値",
+      "period": "調査日終了 2024-08-03",
+      "value": "16,180",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/1614488.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR4-3200 16GB×2枚組 平均値",
+      "period": "調査日終了 2024-08-17",
+      "value": "8,301",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/1617229.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR4-3200 16GB×2枚組 最安値",
+      "period": "調査日終了 2024-08-17",
+      "value": "7,280",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/1617229.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR5-6000 16GB×2枚組 平均値",
+      "period": "調査日終了 2024-08-17",
+      "value": "17,359",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/1617229.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR5-6000 16GB×2枚組 最安値",
+      "period": "調査日終了 2024-08-17",
+      "value": "16,180",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/1617229.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR4-3200 16GB×2枚組 平均値",
+      "period": "調査日終了 2024-09-07",
+      "value": "8,811",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/1622854.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR4-3200 16GB×2枚組 最安値",
+      "period": "調査日終了 2024-09-07",
+      "value": "7,880",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/1622854.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR5-6000 16GB×2枚組 平均値",
+      "period": "調査日終了 2024-09-07",
+      "value": "16,963",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/1622854.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR5-6000 16GB×2枚組 最安値",
+      "period": "調査日終了 2024-09-07",
+      "value": "15,207",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/1622854.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR4-3200 16GB×2枚組 平均値",
+      "period": "調査日終了 2024-09-21",
+      "value": "8,605",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/1625988.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR4-3200 16GB×2枚組 最安値",
+      "period": "調査日終了 2024-09-21",
+      "value": "7,700",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/1625988.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR5-6000 16GB×2枚組 平均値",
+      "period": "調査日終了 2024-09-21",
+      "value": "16,541",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/1625988.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR5-6000 16GB×2枚組 最安値",
+      "period": "調査日終了 2024-09-21",
+      "value": "13,981",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/1625988.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR4-3200 16GB×2枚組 平均値",
+      "period": "調査日終了 2024-10-05",
+      "value": "8,430",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/1630229.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR4-3200 16GB×2枚組 最安値",
+      "period": "調査日終了 2024-10-05",
+      "value": "7,580",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/1630229.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR5-6000 16GB×2枚組 平均値",
+      "period": "調査日終了 2024-10-05",
+      "value": "16,236",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/1630229.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR5-6000 16GB×2枚組 最安値",
+      "period": "調査日終了 2024-10-05",
+      "value": "14,980",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/1630229.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR4-3200 16GB×2枚組 平均値",
+      "period": "調査日終了 2024-10-19",
+      "value": "8,278",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/1633875.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR4-3200 16GB×2枚組 最安値",
+      "period": "調査日終了 2024-10-19",
+      "value": "7,470",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/1633875.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR5-6000 16GB×2枚組 平均値",
+      "period": "調査日終了 2024-10-19",
+      "value": "16,020",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/1633875.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR5-6000 16GB×2枚組 最安値",
+      "period": "調査日終了 2024-10-19",
+      "value": "13,680",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/1633875.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR4-3200 16GB×2枚組 平均値",
+      "period": "調査日終了 2024-11-09",
+      "value": "8,061",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/1638943.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR4-3200 16GB×2枚組 最安値",
+      "period": "調査日終了 2024-11-09",
+      "value": "6,880",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/1638943.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR5-6000 16GB×2枚組 平均値",
+      "period": "調査日終了 2024-11-09",
+      "value": "14,870",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/1638943.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR5-6000 16GB×2枚組 最安値",
+      "period": "調査日終了 2024-11-09",
+      "value": "13,380",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/1638943.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR4-3200 16GB×2枚組 平均値",
+      "period": "調査日終了 2024-11-23",
+      "value": "8,200",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/1643116.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR4-3200 16GB×2枚組 最安値",
+      "period": "調査日終了 2024-11-23",
+      "value": "7,180",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/1643116.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR5-6000 16GB×2枚組 平均値",
+      "period": "調査日終了 2024-11-23",
+      "value": "14,920",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/1643116.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR5-6000 16GB×2枚組 最安値",
+      "period": "調査日終了 2024-11-23",
+      "value": "13,680",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/1643116.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR4-3200 16GB×2枚組 平均値",
+      "period": "調査日終了 2024-12-07",
+      "value": "7,798",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/1646899.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR4-3200 16GB×2枚組 最安値",
+      "period": "調査日終了 2024-12-07",
+      "value": "6,880",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/1646899.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR5-6000 16GB×2枚組 平均値",
+      "period": "調査日終了 2024-12-07",
+      "value": "15,169",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/1646899.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR5-6000 16GB×2枚組 最安値",
+      "period": "調査日終了 2024-12-07",
+      "value": "14,080",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/1646899.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR4-3200 16GB×2枚組 平均値",
+      "period": "調査日終了 2024-12-21",
+      "value": "7,710",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/1650850.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR4-3200 16GB×2枚組 最安値",
+      "period": "調査日終了 2024-12-21",
+      "value": "6,880",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/1650850.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR5-6000 16GB×2枚組 平均値",
+      "period": "調査日終了 2024-12-21",
+      "value": "14,344",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/1650850.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR5-6000 16GB×2枚組 最安値",
+      "period": "調査日終了 2024-12-21",
+      "value": "12,800",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/1650850.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR4-3200 16GB×2枚組 平均値",
+      "period": "調査日終了 2025-01-11",
+      "value": "7,613",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/1654772.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR4-3200 16GB×2枚組 最安値",
+      "period": "調査日終了 2025-01-11",
+      "value": "5,850",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/1654772.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR5-6000 16GB×2枚組 平均値",
+      "period": "調査日終了 2025-01-11",
+      "value": "14,138",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/1654772.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR5-6000 16GB×2枚組 最安値",
+      "period": "調査日終了 2025-01-11",
+      "value": "11,950",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/1654772.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR4-3200 16GB×2枚組 平均値",
+      "period": "調査日終了 2025-01-25",
+      "value": "7,126",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/1658687.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR4-3200 16GB×2枚組 最安値",
+      "period": "調査日終了 2025-01-25",
+      "value": "6,380",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/1658687.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR5-6000 16GB×2枚組 平均値",
+      "period": "調査日終了 2025-01-25",
+      "value": "14,583",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/1658687.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR5-6000 16GB×2枚組 最安値",
+      "period": "調査日終了 2025-01-25",
+      "value": "13,380",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/1658687.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR4-3200 16GB×2枚組 平均値",
+      "period": "調査日終了 2025-02-08",
+      "value": "7,571",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/1662335.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR4-3200 16GB×2枚組 最安値",
+      "period": "調査日終了 2025-02-08",
+      "value": "6,570",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/1662335.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR5-6000 16GB×2枚組 平均値",
+      "period": "調査日終了 2025-02-08",
+      "value": "14,530",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/1662335.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR5-6000 16GB×2枚組 最安値",
+      "period": "調査日終了 2025-02-08",
+      "value": "12,980",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/1662335.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR4-3200 16GB×2枚組 平均値",
+      "period": "調査日終了 2025-02-22",
+      "value": "7,251",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/1665992.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR4-3200 16GB×2枚組 最安値",
+      "period": "調査日終了 2025-02-22",
+      "value": "6,290",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/1665992.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR5-6000 16GB×2枚組 平均値",
+      "period": "調査日終了 2025-02-22",
+      "value": "14,016",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/1665992.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR5-6000 16GB×2枚組 最安値",
+      "period": "調査日終了 2025-02-22",
+      "value": "10,780",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/1665992.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR4-3200 16GB×2枚組 平均値",
+      "period": "調査日終了 2025-03-08",
+      "value": "7,295",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/1669858.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR4-3200 16GB×2枚組 最安値",
+      "period": "調査日終了 2025-03-08",
+      "value": "6,290",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/1669858.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR5-6000 16GB×2枚組 平均値",
+      "period": "調査日終了 2025-03-08",
+      "value": "14,675",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/1669858.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR5-6000 16GB×2枚組 最安値",
+      "period": "調査日終了 2025-03-08",
+      "value": "10,780",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/1669858.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR4-3200 16GB×2枚組 平均値",
+      "period": "調査日終了 2025-03-22",
+      "value": "7,148",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2001567.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR4-3200 16GB×2枚組 最安値",
+      "period": "調査日終了 2025-03-22",
+      "value": "5,000",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2001567.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR5-6000 16GB×2枚組 平均値",
+      "period": "調査日終了 2025-03-22",
+      "value": "14,941",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2001567.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR5-6000 16GB×2枚組 最安値",
+      "period": "調査日終了 2025-03-22",
+      "value": "12,580",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2001567.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR4-3200 16GB×2枚組 平均値",
+      "period": "調査日終了 2025-04-05",
+      "value": "7,019",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2005527.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR4-3200 16GB×2枚組 最安値",
+      "period": "調査日終了 2025-04-05",
+      "value": "6,180",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2005527.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR5-6000 16GB×2枚組 平均値",
+      "period": "調査日終了 2025-04-05",
+      "value": "13,483",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2005527.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR5-6000 16GB×2枚組 最安値",
+      "period": "調査日終了 2025-04-05",
+      "value": "11,580",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2005527.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR4-3200 16GB×2枚組 平均値",
+      "period": "調査日終了 2025-04-19",
+      "value": "6,778",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2009523.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR4-3200 16GB×2枚組 最安値",
+      "period": "調査日終了 2025-04-19",
+      "value": "5,990",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2009523.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR5-6000 16GB×2枚組 平均値",
+      "period": "調査日終了 2025-04-19",
+      "value": "12,970",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2009523.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR5-6000 16GB×2枚組 最安値",
+      "period": "調査日終了 2025-04-19",
+      "value": "9,980",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2009523.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR4-3200 16GB×2枚組 平均値",
+      "period": "調査日終了 2025-05-10",
+      "value": "7,036",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2013932.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR4-3200 16GB×2枚組 最安値",
+      "period": "調査日終了 2025-05-10",
+      "value": "5,926",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2013932.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR5-6000 16GB×2枚組 平均値",
+      "period": "調査日終了 2025-05-10",
+      "value": "12,720",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2013932.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR5-6000 16GB×2枚組 最安値",
+      "period": "調査日終了 2025-05-10",
+      "value": "9,980",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2013932.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR4-3200 16GB×2枚組 平均値",
+      "period": "調査日終了 2025-05-24",
+      "value": "6,929",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2018091.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR4-3200 16GB×2枚組 最安値",
+      "period": "調査日終了 2025-05-24",
+      "value": "5,926",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2018091.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR5-6000 16GB×2枚組 平均値",
+      "period": "調査日終了 2025-05-24",
+      "value": "12,493",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2018091.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR5-6000 16GB×2枚組 最安値",
+      "period": "調査日終了 2025-05-24",
+      "value": "10,260",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2018091.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR4-3200 16GB×2枚組 平均値",
+      "period": "調査日終了 2025-06-07",
+      "value": "6,944",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2021593.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR4-3200 16GB×2枚組 最安値",
+      "period": "調査日終了 2025-06-07",
+      "value": "6,180",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2021593.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR5-6000 16GB×2枚組 平均値",
+      "period": "調査日終了 2025-06-07",
+      "value": "12,720",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2021593.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR5-6000 16GB×2枚組 最安値",
+      "period": "調査日終了 2025-06-07",
+      "value": "9,980",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2021593.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR4-3200 16GB×2枚組 平均値",
+      "period": "調査日終了 2025-06-21",
+      "value": "7,315",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2025847.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR4-3200 16GB×2枚組 最安値",
+      "period": "調査日終了 2025-06-21",
+      "value": "6,180",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2025847.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR5-6000 16GB×2枚組 平均値",
+      "period": "調査日終了 2025-06-21",
+      "value": "12,903",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2025847.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR5-6000 16GB×2枚組 最安値",
+      "period": "調査日終了 2025-06-21",
+      "value": "9,980",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2025847.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR4-3200 16GB×2枚組 平均値",
+      "period": "調査日終了 2025-07-05",
+      "value": "8,433",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2029543.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR4-3200 16GB×2枚組 最安値",
+      "period": "調査日終了 2025-07-05",
+      "value": "7,100",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2029543.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR5-6000 16GB×2枚組 平均値",
+      "period": "調査日終了 2025-07-05",
+      "value": "13,003",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2029543.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR5-6000 16GB×2枚組 最安値",
+      "period": "調査日終了 2025-07-05",
+      "value": "9,980",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2029543.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR4-3200 16GB×2枚組 平均値",
+      "period": "調査日終了 2025-07-19",
+      "value": "8,771",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2033165.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR4-3200 16GB×2枚組 最安値",
+      "period": "調査日終了 2025-07-19",
+      "value": "7,100",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2033165.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR5-6000 16GB×2枚組 平均値",
+      "period": "調査日終了 2025-07-19",
+      "value": "12,836",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2033165.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR5-6000 16GB×2枚組 最安値",
+      "period": "調査日終了 2025-07-19",
+      "value": "10,980",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2033165.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR4-3200 16GB×2枚組 平均値",
+      "period": "調査日終了 2025-08-02",
+      "value": "8,792",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2037513.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR4-3200 16GB×2枚組 最安値",
+      "period": "調査日終了 2025-08-02",
+      "value": "7,100",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2037513.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR5-6000 16GB×2枚組 平均値",
+      "period": "調査日終了 2025-08-02",
+      "value": "13,677",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2037513.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR5-6000 16GB×2枚組 最安値",
+      "period": "調査日終了 2025-08-02",
+      "value": "10,980",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2037513.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR4-3200 16GB×2枚組 平均値",
+      "period": "調査日終了 2025-08-23",
+      "value": "11,345",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2042034.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR4-3200 16GB×2枚組 最安値",
+      "period": "調査日終了 2025-08-23",
+      "value": "8,780",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2042034.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR5-6000 16GB×2枚組 平均値",
+      "period": "調査日終了 2025-08-23",
+      "value": "13,496",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2042034.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR5-6000 16GB×2枚組 最安値",
+      "period": "調査日終了 2025-08-23",
+      "value": "11,880",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2042034.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR4-3200 16GB×2枚組 平均値",
+      "period": "調査日終了 2025-09-06",
+      "value": "11,474",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2046466.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR4-3200 16GB×2枚組 最安値",
+      "period": "調査日終了 2025-09-06",
+      "value": "8,680",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2046466.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR5-6000 16GB×2枚組 平均値",
+      "period": "調査日終了 2025-09-06",
+      "value": "13,098",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2046466.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR5-6000 16GB×2枚組 最安値",
+      "period": "調査日終了 2025-09-06",
+      "value": "10,980",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2046466.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR4-3200 16GB×2枚組 平均値",
+      "period": "調査日終了 2025-09-20",
+      "value": "11,120",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2049323.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR4-3200 16GB×2枚組 最安値",
+      "period": "調査日終了 2025-09-20",
+      "value": "9,880",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2049323.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR5-6000 16GB×2枚組 平均値",
+      "period": "調査日終了 2025-09-20",
+      "value": "11,815",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2049323.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR5-6000 16GB×2枚組 最安値",
+      "period": "調査日終了 2025-09-20",
+      "value": "10,480",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2049323.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR4-3200 16GB×2枚組 平均値",
+      "period": "調査日終了 2025-10-04",
+      "value": "12,290",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2053704.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR4-3200 16GB×2枚組 最安値",
+      "period": "調査日終了 2025-10-04",
+      "value": "9,980",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2053704.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR5-6000 16GB×2枚組 平均値",
+      "period": "調査日終了 2025-10-04",
+      "value": "13,737",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2053704.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR5-6000 16GB×2枚組 最安値",
+      "period": "調査日終了 2025-10-04",
+      "value": "12,735",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2053704.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR4-3200 16GB×2枚組 平均値",
+      "period": "調査日終了 2025-10-18",
+      "value": "13,369",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2056832.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR4-3200 16GB×2枚組 最安値",
+      "period": "調査日終了 2025-10-18",
+      "value": "11,480",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2056832.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR5-6000 16GB×2枚組 平均値",
+      "period": "調査日終了 2025-10-18",
+      "value": "14,606",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2056832.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR5-6000 16GB×2枚組 最安値",
+      "period": "調査日終了 2025-10-18",
+      "value": "12,980",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2056832.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR4-3200 16GB×2枚組 平均値",
+      "period": "調査日終了 2025-11-01",
+      "value": "13,978",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2060905.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR4-3200 16GB×2枚組 最安値",
+      "period": "調査日終了 2025-11-01",
+      "value": "9,980",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2060905.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR5-6000 16GB×2枚組 平均値",
+      "period": "調査日終了 2025-11-01",
+      "value": "17,182",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2060905.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
+      "metric": "DDR5-6000 16GB×2枚組 最安値",
+      "period": "調査日終了 2025-11-01",
+      "value": "13,480",
+      "unit": "円(税込)",
+      "source_url": "https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2060905.html",
+      "retrieved": "2026-12-28"
+    },
     {
       "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
       "metric": "DDR4-3200 16GB×2枚組 平均値",
@@ -2042,11 +3662,65 @@
     {
       "section": "4. メモリ 契約価格 前期比予測・業界売上(TrendForce)",
       "metric": "世界DRAM業界売上 前期比",
+      "period": "2024-1Q",
+      "value": "+5.1(18.35十億米ドル)",
+      "unit": "% / 十億USD(記載のまま)",
+      "source_url": "https://www.trendforce.com/presscenter/news/20240613-12188.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "4. メモリ 契約価格 前期比予測・業界売上(TrendForce)",
+      "metric": "世界DRAM業界売上 前期比",
+      "period": "2024-2Q",
+      "value": "+24.8(22.9十億米ドル)",
+      "unit": "% / 十億USD(記載のまま)",
+      "source_url": "https://www.trendforce.com/presscenter/news/20240815-12254.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "4. メモリ 契約価格 前期比予測・業界売上(TrendForce)",
+      "metric": "世界DRAM業界売上 前期比",
+      "period": "2024-3Q",
+      "value": "+13.6(26.02十億米ドル)",
+      "unit": "% / 十億USD(記載のまま)",
+      "source_url": "https://www.trendforce.com/presscenter/news/20241126-12380.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "4. メモリ 契約価格 前期比予測・業界売上(TrendForce)",
+      "metric": "世界DRAM業界売上 前期比",
+      "period": "2024-4Q",
+      "value": "+9.9(28十億米ドル超)",
+      "unit": "% / 十億USD(記載のまま)",
+      "source_url": "https://www.trendforce.com/presscenter/news/20250227-12492.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "4. メモリ 契約価格 前期比予測・業界売上(TrendForce)",
+      "metric": "世界DRAM業界売上 前期比",
       "period": "2025-1Q",
       "value": "-5.5(27.01十億米ドル)",
       "unit": "% / 十億USD(記載のまま)",
       "source_url": "https://www.trendforce.com/presscenter/news/20250603-12603.html",
       "retrieved": "2026-12-26"
+    },
+    {
+      "section": "4. メモリ 契約価格 前期比予測・業界売上(TrendForce)",
+      "metric": "従来型DRAM契約価格 前期比 予測",
+      "period": "2025-1Q(2024-12-30)",
+      "value": "-13〜-8",
+      "unit": "%",
+      "source_url": "https://www.trendforce.com/presscenter/news/20241230-12424.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "4. メモリ 契約価格 前期比予測・業界売上(TrendForce)",
+      "metric": "NAND Flash契約価格 前期比 予測",
+      "period": "2025-1Q(2024-12-31)",
+      "value": "-15〜-10",
+      "unit": "%",
+      "source_url": "https://www.trendforce.com/presscenter/news/20241231-12427.html",
+      "retrieved": "2026-12-28"
     },
     {
       "section": "4. メモリ 契約価格 前期比予測・業界売上(TrendForce)",
@@ -2059,6 +3733,15 @@
     },
     {
       "section": "4. メモリ 契約価格 前期比予測・業界売上(TrendForce)",
+      "metric": "従来型DRAM契約価格 前期比 予測",
+      "period": "2025-2Q(2025-03-25)",
+      "value": "-5〜0",
+      "unit": "%",
+      "source_url": "https://www.trendforce.com/presscenter/news/20250325-12528.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "4. メモリ 契約価格 前期比予測・業界売上(TrendForce)",
       "metric": "世界DRAM業界売上 前期比",
       "period": "2025-3Q",
       "value": "+30.9(41.4十億米ドル)",
@@ -2068,12 +3751,48 @@
     },
     {
       "section": "4. メモリ 契約価格 前期比予測・業界売上(TrendForce)",
+      "metric": "従来型DRAM契約価格 前期比 予測",
+      "period": "2025-3Q(2025-07-07)",
+      "value": "10〜15",
+      "unit": "%",
+      "source_url": "https://www.trendforce.com/presscenter/news/20250707-12633.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "4. メモリ 契約価格 前期比予測・業界売上(TrendForce)",
+      "metric": "NAND Flash契約価格 前期比 予測",
+      "period": "2025-3Q(2025-07-09)",
+      "value": "5〜10",
+      "unit": "%",
+      "source_url": "https://www.trendforce.com/presscenter/news/20250709-12638.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "4. メモリ 契約価格 前期比予測・業界売上(TrendForce)",
       "metric": "世界DRAM業界売上 前期比",
       "period": "2025-4Q",
       "value": "+29.4(53.58十億米ドル)",
       "unit": "% / 十億USD(記載のまま)",
       "source_url": "https://www.trendforce.com/presscenter/news/20260226-12937.html",
       "retrieved": "2026-12-25"
+    },
+    {
+      "section": "4. メモリ 契約価格 前期比予測・業界売上(TrendForce)",
+      "metric": "NAND Flash契約価格 前期比 予測",
+      "period": "2025-4Q(2025-09-25)",
+      "value": "5〜10",
+      "unit": "%",
+      "source_url": "https://www.trendforce.com/presscenter/news/20250925-12736.html",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "4. メモリ 契約価格 前期比予測・業界売上(TrendForce)",
+      "metric": "従来型DRAM契約価格 前期比 予測",
+      "period": "2025-4Q(2025-10-29改定。9/24時点は8-13%)",
+      "value": "18〜23",
+      "unit": "%",
+      "source_url": "https://www.trendforce.com/presscenter/news/20251029-12758.html",
+      "retrieved": "2026-12-28"
     },
     {
       "section": "4. メモリ 契約価格 前期比予測・業界売上(TrendForce)",
@@ -3505,6 +5224,42 @@
       "unit": "億円",
       "source_url": "https://www.jeita.or.jp/japanese/stat/pc/2024/02.html",
       "retrieved": "2026-12-25"
+    },
+    {
+      "section": "6. 国内PC出荷 暦四半期・最新月内訳(JEITA)",
+      "metric": "国内PC出荷 2024年3月 デスクトップ台数",
+      "period": "2024-03",
+      "value": "118 (前年比 83.9%)",
+      "unit": "千台",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/pc/2023/",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "6. 国内PC出荷 暦四半期・最新月内訳(JEITA)",
+      "metric": "国内PC出荷 2024年3月 デスクトップ金額",
+      "period": "2024-03",
+      "value": "130 (前年比 82.2%)",
+      "unit": "億円",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/pc/2023/",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "6. 国内PC出荷 暦四半期・最新月内訳(JEITA)",
+      "metric": "国内PC出荷 2024年3月 ノート型台数",
+      "period": "2024-03",
+      "value": "728 (前年比 104.6%)",
+      "unit": "千台",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/pc/2023/",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "6. 国内PC出荷 暦四半期・最新月内訳(JEITA)",
+      "metric": "国内PC出荷 2024年3月 ノート型金額",
+      "period": "2024-03",
+      "value": "798 (前年比 107.0%)",
+      "unit": "億円",
+      "source_url": "https://www.jeita.or.jp/japanese/stat/pc/2023/",
+      "retrieved": "2026-12-28"
     },
     {
       "section": "6. 国内PC出荷 暦四半期・最新月内訳(JEITA)",
@@ -6097,6 +7852,24 @@
       "unit": "台",
       "source_url": "https://www.jeita.or.jp/japanese/stat/printer/2025.html",
       "retrieved": "2026-12-26"
+    },
+    {
+      "section": "10. プリンター(JEITA / IDC)",
+      "metric": "世界ハードコピー周辺機器出荷台数(IDC)",
+      "period": "2025-1Q",
+      "value": "約19.4 (前年同期比 +2.7%)",
+      "unit": "百万台",
+      "source_url": "https://www.idc.com/resource-center/press-releases/worldwide-hardcopy-peripherals-shipments-increased-2-7-year-over-year-in-the-q1-2025-according-to-idc/",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "section": "10. プリンター(JEITA / IDC)",
+      "metric": "世界ハードコピー周辺機器出荷額(IDC)",
+      "period": "2025-1Q",
+      "value": "約9.0 (前年同期比 -3.2%)",
+      "unit": "十億USD",
+      "source_url": "https://www.idc.com/resource-center/press-releases/worldwide-hardcopy-peripherals-shipments-increased-2-7-year-over-year-in-the-q1-2025-according-to-idc/",
+      "retrieved": "2026-12-28"
     },
     {
       "section": "10. プリンター(JEITA / IDC)",
