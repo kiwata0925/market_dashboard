@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-30T11:06:17+09:00",
+  "updated_at": "2026-12-31T10:52:37+09:00",
   "timezone": "Asia/Tokyo",
   "source": "notion",
   "notion_page_id": "42ec9a8661138146b27cfd618b56e5f6",
-  "row_count": 1519,
+  "row_count": 1571,
   "rows": [
     {
       "section": "1. メモリ小売価格(秋葉原店頭・AKIBA PC Hotline!)",
@@ -2600,6 +2600,438 @@
     {
       "section": "2. DRAM 契約・スポット(TrendForce 公開価格表)",
       "metric": "DDR3 4Gb 512Mx8 1600/1866 スポット平均",
+      "period": "2026-07-08 18:00(GMT+8)",
+      "value": "12.825",
+      "unit": "USD",
+      "source_url": "https://dramexchange.com/WeeklyResearch/Post/3/12761.html",
+      "retrieved": "2026-12-31"
+    },
+    {
+      "section": "2. DRAM 契約・スポット(TrendForce 公開価格表)",
+      "metric": "DDR4 8Gb(1Gx8) 3200 スポット平均",
+      "period": "2026-07-08 18:00(GMT+8)",
+      "value": "37.340",
+      "unit": "USD",
+      "source_url": "https://dramexchange.com/WeeklyResearch/Post/3/12761.html",
+      "retrieved": "2026-12-31"
+    },
+    {
+      "section": "2. DRAM 契約・スポット(TrendForce 公開価格表)",
+      "metric": "DDR3 4Gb 512Mx8 1600/1866 スポット平均",
+      "period": "2026-07-10 18:00(GMT+8)",
+      "value": "12.925",
+      "unit": "USD",
+      "source_url": "https://www.dramexchange.com/WeeklyResearch/Post/3/12764.html",
+      "retrieved": "2026-12-31"
+    },
+    {
+      "section": "2. DRAM 契約・スポット(TrendForce 公開価格表)",
+      "metric": "DDR4 8Gb(1Gx8) 3200 スポット平均",
+      "period": "2026-07-10 18:00(GMT+8)",
+      "value": "37.800",
+      "unit": "USD",
+      "source_url": "https://www.dramexchange.com/WeeklyResearch/Post/3/12764.html",
+      "retrieved": "2026-12-31"
+    },
+    {
+      "section": "2. DRAM 契約・スポット(TrendForce 公開価格表)",
+      "metric": "DDR3 4Gb 512Mx8 1600/1866 スポット平均",
+      "period": "2026-07-17 18:00(GMT+8)",
+      "value": "13.175",
+      "unit": "USD",
+      "source_url": "https://www.dramexchange.com/WeeklyResearch/Post/3/12770.html",
+      "retrieved": "2026-12-31"
+    },
+    {
+      "section": "2. DRAM 契約・スポット(TrendForce 公開価格表)",
+      "metric": "DDR4 8Gb(1Gx8) 3200 スポット平均",
+      "period": "2026-07-17 18:00(GMT+8)",
+      "value": "40.500",
+      "unit": "USD",
+      "source_url": "https://www.dramexchange.com/WeeklyResearch/Post/3/12770.html",
+      "retrieved": "2026-12-31"
+    },
+    {
+      "section": "2. DRAM 契約・スポット(TrendForce 公開価格表)",
+      "metric": "DDR3 4Gb 512Mx8 1600/1866 スポット平均",
+      "period": "2026-07-22 18:00(GMT+8)",
+      "value": "13.250",
+      "unit": "USD",
+      "source_url": "https://www.dramexchange.com/WeeklyResearch/Post/3/12774.html",
+      "retrieved": "2026-12-31"
+    },
+    {
+      "section": "2. DRAM 契約・スポット(TrendForce 公開価格表)",
+      "metric": "DDR4 8Gb(1Gx8) 3200 スポット平均",
+      "period": "2026-07-22 18:00(GMT+8)",
+      "value": "41.500",
+      "unit": "USD",
+      "source_url": "https://www.dramexchange.com/WeeklyResearch/Post/3/12774.html",
+      "retrieved": "2026-12-31"
+    },
+    {
+      "section": "2. DRAM 契約・スポット(TrendForce 公開価格表)",
+      "metric": "DDR3 4Gb 512Mx8 1600/1866 スポット平均",
+      "period": "2026-07-23 18:00(GMT+8)",
+      "value": "13.310",
+      "unit": "USD",
+      "source_url": "https://www.dramexchange.com/WeeklyResearch/Post/3/12775.html",
+      "retrieved": "2026-12-31"
+    },
+    {
+      "section": "2. DRAM 契約・スポット(TrendForce 公開価格表)",
+      "metric": "DDR4 8Gb(1Gx8) 3200 スポット平均",
+      "period": "2026-07-23 18:00(GMT+8)",
+      "value": "41.600",
+      "unit": "USD",
+      "source_url": "https://www.dramexchange.com/WeeklyResearch/Post/3/12775.html",
+      "retrieved": "2026-12-31"
+    },
+    {
+      "section": "2. DRAM 契約・スポット(TrendForce 公開価格表)",
+      "metric": "DDR3 4Gb 512Mx8 1600/1866 スポット平均",
+      "period": "2026-07-30 18:00(GMT+8)",
+      "value": "13.810",
+      "unit": "USD",
+      "source_url": "https://www.dramexchange.com/WeeklyResearch/Post/3/12783.html",
+      "retrieved": "2026-12-31"
+    },
+    {
+      "section": "2. DRAM 契約・スポット(TrendForce 公開価格表)",
+      "metric": "DDR4 8Gb(1Gx8) 3200 スポット平均",
+      "period": "2026-07-30 18:00(GMT+8)",
+      "value": "42.130",
+      "unit": "USD",
+      "source_url": "https://www.dramexchange.com/WeeklyResearch/Post/3/12783.html",
+      "retrieved": "2026-12-31"
+    },
+    {
+      "section": "2. DRAM 契約・スポット(TrendForce 公開価格表)",
+      "metric": "DDR3 4Gb 512Mx8 1600/1866 スポット平均",
+      "period": "2026-07-31 18:00(GMT+8)",
+      "value": "13.810",
+      "unit": "USD",
+      "source_url": "https://www.dramexchange.com/WeeklyResearch/Post/3/12784.html",
+      "retrieved": "2026-12-31"
+    },
+    {
+      "section": "2. DRAM 契約・スポット(TrendForce 公開価格表)",
+      "metric": "DDR4 8Gb(1Gx8) 3200 スポット平均",
+      "period": "2026-07-31 18:00(GMT+8)",
+      "value": "42.112",
+      "unit": "USD",
+      "source_url": "https://www.dramexchange.com/WeeklyResearch/Post/3/12784.html",
+      "retrieved": "2026-12-31"
+    },
+    {
+      "section": "2. DRAM 契約・スポット(TrendForce 公開価格表)",
+      "metric": "DDR3 4Gb 512Mx8 1600/1866 スポット平均",
+      "period": "2026-08-04 18:00(GMT+8)",
+      "value": "13.867",
+      "unit": "USD",
+      "source_url": "https://www.dramexchange.com/WeeklyResearch/Post/3/12790.html",
+      "retrieved": "2026-12-31"
+    },
+    {
+      "section": "2. DRAM 契約・スポット(TrendForce 公開価格表)",
+      "metric": "DDR4 8Gb(1Gx8) 3200 スポット平均",
+      "period": "2026-08-04 18:00(GMT+8)",
+      "value": "42.112",
+      "unit": "USD",
+      "source_url": "https://www.dramexchange.com/WeeklyResearch/Post/3/12790.html",
+      "retrieved": "2026-12-31"
+    },
+    {
+      "section": "2. DRAM 契約・スポット(TrendForce 公開価格表)",
+      "metric": "DDR3 4Gb 512Mx8 1600/1866 スポット平均",
+      "period": "2026-08-05 18:00(GMT+8)",
+      "value": "13.919",
+      "unit": "USD",
+      "source_url": "https://dramexchange.com/WeeklyResearch/Post/3/12791.html",
+      "retrieved": "2026-12-31"
+    },
+    {
+      "section": "2. DRAM 契約・スポット(TrendForce 公開価格表)",
+      "metric": "DDR4 8Gb(1Gx8) 3200 スポット平均",
+      "period": "2026-08-05 18:00(GMT+8)",
+      "value": "42.112",
+      "unit": "USD",
+      "source_url": "https://dramexchange.com/WeeklyResearch/Post/3/12791.html",
+      "retrieved": "2026-12-31"
+    },
+    {
+      "section": "2. DRAM 契約・スポット(TrendForce 公開価格表)",
+      "metric": "DDR3 4Gb 512Mx8 1600/1866 スポット平均",
+      "period": "2026-08-07 18:00(GMT+8)",
+      "value": "13.976",
+      "unit": "USD",
+      "source_url": "https://dramexchange.com/WeeklyResearch/Post/3/12794.html",
+      "retrieved": "2026-12-31"
+    },
+    {
+      "section": "2. DRAM 契約・スポット(TrendForce 公開価格表)",
+      "metric": "DDR4 8Gb(1Gx8) 3200 スポット平均",
+      "period": "2026-08-07 18:00(GMT+8)",
+      "value": "42.450",
+      "unit": "USD",
+      "source_url": "https://dramexchange.com/WeeklyResearch/Post/3/12794.html",
+      "retrieved": "2026-12-31"
+    },
+    {
+      "section": "2. DRAM 契約・スポット(TrendForce 公開価格表)",
+      "metric": "DDR3 4Gb 512Mx8 1600/1866 スポット平均",
+      "period": "2026-08-10 18:00(GMT+8)",
+      "value": "14.024",
+      "unit": "USD",
+      "source_url": "https://www.dramexchange.com/WeeklyResearch/Post/3/12796.html",
+      "retrieved": "2026-12-31"
+    },
+    {
+      "section": "2. DRAM 契約・スポット(TrendForce 公開価格表)",
+      "metric": "DDR4 8Gb(1Gx8) 3200 スポット平均",
+      "period": "2026-08-10 18:00(GMT+8)",
+      "value": "42.450",
+      "unit": "USD",
+      "source_url": "https://www.dramexchange.com/WeeklyResearch/Post/3/12796.html",
+      "retrieved": "2026-12-31"
+    },
+    {
+      "section": "2. DRAM 契約・スポット(TrendForce 公開価格表)",
+      "metric": "DDR3 4Gb 512Mx8 1600/1866 スポット平均",
+      "period": "2026-08-11 18:00(GMT+8)",
+      "value": "14.024",
+      "unit": "USD",
+      "source_url": "https://dramexchange.com/WeeklyResearch/Post/3/12797.html",
+      "retrieved": "2026-12-31"
+    },
+    {
+      "section": "2. DRAM 契約・スポット(TrendForce 公開価格表)",
+      "metric": "DDR4 8Gb(1Gx8) 3200 スポット平均",
+      "period": "2026-08-11 18:00(GMT+8)",
+      "value": "42.504",
+      "unit": "USD",
+      "source_url": "https://dramexchange.com/WeeklyResearch/Post/3/12797.html",
+      "retrieved": "2026-12-31"
+    },
+    {
+      "section": "2. DRAM 契約・スポット(TrendForce 公開価格表)",
+      "metric": "DDR3 4Gb 512Mx8 1600/1866 スポット平均",
+      "period": "2026-08-12 18:00(GMT+8)",
+      "value": "13.982",
+      "unit": "USD",
+      "source_url": "https://dramexchange.com/WeeklyResearch/Post/3/12798.html",
+      "retrieved": "2026-12-31"
+    },
+    {
+      "section": "2. DRAM 契約・スポット(TrendForce 公開価格表)",
+      "metric": "DDR4 8Gb(1Gx8) 3200 スポット平均",
+      "period": "2026-08-12 18:00(GMT+8)",
+      "value": "42.610",
+      "unit": "USD",
+      "source_url": "https://dramexchange.com/WeeklyResearch/Post/3/12798.html",
+      "retrieved": "2026-12-31"
+    },
+    {
+      "section": "2. DRAM 契約・スポット(TrendForce 公開価格表)",
+      "metric": "DDR3 4Gb 512Mx8 1600/1866 スポット平均",
+      "period": "2026-08-13 18:00(GMT+8)",
+      "value": "13.978",
+      "unit": "USD",
+      "source_url": "https://www.dramexchange.com/WeeklyResearch/Post/3/12799.html",
+      "retrieved": "2026-12-31"
+    },
+    {
+      "section": "2. DRAM 契約・スポット(TrendForce 公開価格表)",
+      "metric": "DDR4 8Gb(1Gx8) 3200 スポット平均",
+      "period": "2026-08-13 18:00(GMT+8)",
+      "value": "42.610",
+      "unit": "USD",
+      "source_url": "https://www.dramexchange.com/WeeklyResearch/Post/3/12799.html",
+      "retrieved": "2026-12-31"
+    },
+    {
+      "section": "2. DRAM 契約・スポット(TrendForce 公開価格表)",
+      "metric": "DDR3 4Gb 512Mx8 1600/1866 スポット平均",
+      "period": "2026-08-14 18:00(GMT+8)",
+      "value": "13.978",
+      "unit": "USD",
+      "source_url": "https://dramexchange.com/WeeklyResearch/Post/3/12800.html",
+      "retrieved": "2026-12-31"
+    },
+    {
+      "section": "2. DRAM 契約・スポット(TrendForce 公開価格表)",
+      "metric": "DDR4 8Gb(1Gx8) 3200 スポット平均",
+      "period": "2026-08-14 18:00(GMT+8)",
+      "value": "42.717",
+      "unit": "USD",
+      "source_url": "https://dramexchange.com/WeeklyResearch/Post/3/12800.html",
+      "retrieved": "2026-12-31"
+    },
+    {
+      "section": "2. DRAM 契約・スポット(TrendForce 公開価格表)",
+      "metric": "DDR3 4Gb 512Mx8 1600/1866 スポット平均",
+      "period": "2026-08-17 18:00(GMT+8)",
+      "value": "13.982",
+      "unit": "USD",
+      "source_url": "https://dramexchange.com/WeeklyResearch/Post/3/12802.html",
+      "retrieved": "2026-12-31"
+    },
+    {
+      "section": "2. DRAM 契約・スポット(TrendForce 公開価格表)",
+      "metric": "DDR4 8Gb(1Gx8) 3200 スポット平均",
+      "period": "2026-08-17 18:00(GMT+8)",
+      "value": "42.895",
+      "unit": "USD",
+      "source_url": "https://dramexchange.com/WeeklyResearch/Post/3/12802.html",
+      "retrieved": "2026-12-31"
+    },
+    {
+      "section": "2. DRAM 契約・スポット(TrendForce 公開価格表)",
+      "metric": "DDR3 4Gb 512Mx8 1600/1866 スポット平均",
+      "period": "2026-08-18 18:00(GMT+8)",
+      "value": "13.991",
+      "unit": "USD",
+      "source_url": "https://www.dramexchange.com/WeeklyResearch/Post/3/12804.html",
+      "retrieved": "2026-12-31"
+    },
+    {
+      "section": "2. DRAM 契約・スポット(TrendForce 公開価格表)",
+      "metric": "DDR4 8Gb(1Gx8) 3200 スポット平均",
+      "period": "2026-08-18 18:00(GMT+8)",
+      "value": "42.895",
+      "unit": "USD",
+      "source_url": "https://www.dramexchange.com/WeeklyResearch/Post/3/12804.html",
+      "retrieved": "2026-12-31"
+    },
+    {
+      "section": "2. DRAM 契約・スポット(TrendForce 公開価格表)",
+      "metric": "DDR3 4Gb 512Mx8 1600/1866 スポット平均",
+      "period": "2026-08-20 18:00(GMT+8)",
+      "value": "13.951",
+      "unit": "USD",
+      "source_url": "https://www.dramexchange.com/WeeklyResearch/Post/3/12806.html",
+      "retrieved": "2026-12-31"
+    },
+    {
+      "section": "2. DRAM 契約・スポット(TrendForce 公開価格表)",
+      "metric": "DDR4 8Gb(1Gx8) 3200 スポット平均",
+      "period": "2026-08-20 18:00(GMT+8)",
+      "value": "43.130",
+      "unit": "USD",
+      "source_url": "https://www.dramexchange.com/WeeklyResearch/Post/3/12806.html",
+      "retrieved": "2026-12-31"
+    },
+    {
+      "section": "2. DRAM 契約・スポット(TrendForce 公開価格表)",
+      "metric": "DDR3 4Gb 512Mx8 1600/1866 スポット平均",
+      "period": "2026-08-24 18:00(GMT+8)",
+      "value": "13.947",
+      "unit": "USD",
+      "source_url": "https://dramexchange.com/WeeklyResearch/Post/3/12808.html",
+      "retrieved": "2026-12-31"
+    },
+    {
+      "section": "2. DRAM 契約・スポット(TrendForce 公開価格表)",
+      "metric": "DDR4 8Gb(1Gx8) 3200 スポット平均",
+      "period": "2026-08-24 18:00(GMT+8)",
+      "value": "43.288",
+      "unit": "USD",
+      "source_url": "https://dramexchange.com/WeeklyResearch/Post/3/12808.html",
+      "retrieved": "2026-12-31"
+    },
+    {
+      "section": "2. DRAM 契約・スポット(TrendForce 公開価格表)",
+      "metric": "DDR3 4Gb 512Mx8 1600/1866 スポット平均",
+      "period": "2026-08-25 18:00(GMT+8)",
+      "value": "13.947",
+      "unit": "USD",
+      "source_url": "https://www.dramexchange.com/WeeklyResearch/Post/3/12809.html",
+      "retrieved": "2026-12-31"
+    },
+    {
+      "section": "2. DRAM 契約・スポット(TrendForce 公開価格表)",
+      "metric": "DDR4 8Gb(1Gx8) 3200 スポット平均",
+      "period": "2026-08-25 18:00(GMT+8)",
+      "value": "43.377",
+      "unit": "USD",
+      "source_url": "https://www.dramexchange.com/WeeklyResearch/Post/3/12809.html",
+      "retrieved": "2026-12-31"
+    },
+    {
+      "section": "2. DRAM 契約・スポット(TrendForce 公開価格表)",
+      "metric": "DDR3 4Gb 512Mx8 1600/1866 スポット平均",
+      "period": "2026-08-26 18:00(GMT+8)",
+      "value": "13.947",
+      "unit": "USD",
+      "source_url": "https://dramexchange.com/WeeklyResearch/Post/3/12811.html",
+      "retrieved": "2026-12-31"
+    },
+    {
+      "section": "2. DRAM 契約・スポット(TrendForce 公開価格表)",
+      "metric": "DDR4 8Gb(1Gx8) 3200 スポット平均",
+      "period": "2026-08-26 18:00(GMT+8)",
+      "value": "43.637",
+      "unit": "USD",
+      "source_url": "https://dramexchange.com/WeeklyResearch/Post/3/12811.html",
+      "retrieved": "2026-12-31"
+    },
+    {
+      "section": "2. DRAM 契約・スポット(TrendForce 公開価格表)",
+      "metric": "DDR3 4Gb 512Mx8 1600/1866 スポット平均",
+      "period": "2026-08-27 18:00(GMT+8)",
+      "value": "13.932",
+      "unit": "USD",
+      "source_url": "https://dramexchange.com/WeeklyResearch/Post/3/12814.html",
+      "retrieved": "2026-12-31"
+    },
+    {
+      "section": "2. DRAM 契約・スポット(TrendForce 公開価格表)",
+      "metric": "DDR4 8Gb(1Gx8) 3200 スポット平均",
+      "period": "2026-08-27 18:00(GMT+8)",
+      "value": "44.011",
+      "unit": "USD",
+      "source_url": "https://dramexchange.com/WeeklyResearch/Post/3/12814.html",
+      "retrieved": "2026-12-31"
+    },
+    {
+      "section": "2. DRAM 契約・スポット(TrendForce 公開価格表)",
+      "metric": "DDR3 4Gb 512Mx8 1600/1866 スポット平均",
+      "period": "2026-08-28 18:00(GMT+8)",
+      "value": "13.883",
+      "unit": "USD",
+      "source_url": "https://dramexchange.com/WeeklyResearch/Post/3/12816.html",
+      "retrieved": "2026-12-31"
+    },
+    {
+      "section": "2. DRAM 契約・スポット(TrendForce 公開価格表)",
+      "metric": "DDR4 8Gb(1Gx8) 3200 スポット平均",
+      "period": "2026-08-28 18:00(GMT+8)",
+      "value": "44.189",
+      "unit": "USD",
+      "source_url": "https://dramexchange.com/WeeklyResearch/Post/3/12816.html",
+      "retrieved": "2026-12-31"
+    },
+    {
+      "section": "2. DRAM 契約・スポット(TrendForce 公開価格表)",
+      "metric": "DDR3 4Gb 512Mx8 1600/1866 スポット平均",
+      "period": "2026-08-31 18:00(GMT+8)",
+      "value": "13.854",
+      "unit": "USD",
+      "source_url": "https://www.dramexchange.com/WeeklyResearch/Post/3/12817.html",
+      "retrieved": "2026-12-31"
+    },
+    {
+      "section": "2. DRAM 契約・スポット(TrendForce 公開価格表)",
+      "metric": "DDR4 8Gb(1Gx8) 3200 スポット平均",
+      "period": "2026-08-31 18:00(GMT+8)",
+      "value": "44.367",
+      "unit": "USD",
+      "source_url": "https://www.dramexchange.com/WeeklyResearch/Post/3/12817.html",
+      "retrieved": "2026-12-31"
+    },
+    {
+      "section": "2. DRAM 契約・スポット(TrendForce 公開価格表)",
+      "metric": "DDR3 4Gb 512Mx8 1600/1866 スポット平均",
       "period": "2026-09-01 18:00(GMT+8)",
       "value": "13.854",
       "unit": "USD",
@@ -4198,6 +4630,42 @@
       "unit": "USD(前セッション比 -0.05%)",
       "source_url": "https://www.trendforce.com/price/dram/dram_spot",
       "retrieved": "2026-12-30"
+    },
+    {
+      "section": "2. DRAM 契約・スポット(TrendForce 公開価格表)",
+      "metric": "DDR3 4Gb 512Mx8 1600/1866 スポット平均",
+      "period": "2026-12-30 18:10(GMT+8)",
+      "value": "13.837",
+      "unit": "USD(前セッション比 -0.09%)",
+      "source_url": "https://www.trendforce.com/price/dram/dram_spot",
+      "retrieved": "2026-12-31"
+    },
+    {
+      "section": "2. DRAM 契約・スポット(TrendForce 公開価格表)",
+      "metric": "DDR4 16Gb(2Gx8) 3200 スポット平均",
+      "period": "2026-12-30 18:10(GMT+8)",
+      "value": "61.75",
+      "unit": "USD(前セッション比 -2.95%)",
+      "source_url": "https://www.trendforce.com/price/dram/dram_spot",
+      "retrieved": "2026-12-31"
+    },
+    {
+      "section": "2. DRAM 契約・スポット(TrendForce 公開価格表)",
+      "metric": "DDR4 8Gb(1Gx8) 3200 スポット平均",
+      "period": "2026-12-30 18:10(GMT+8)",
+      "value": "37.60",
+      "unit": "USD(前セッション比 -0.79%)",
+      "source_url": "https://www.trendforce.com/price/dram/dram_spot",
+      "retrieved": "2026-12-31"
+    },
+    {
+      "section": "2. DRAM 契約・スポット(TrendForce 公開価格表)",
+      "metric": "DDR5 16Gb(2Gx8) 4800/5600 スポット平均",
+      "period": "2026-12-30 18:10(GMT+8)",
+      "value": "48.398",
+      "unit": "USD(前セッション比 -1.51%)",
+      "source_url": "https://www.trendforce.com/price/dram/dram_spot",
+      "retrieved": "2026-12-31"
     },
     {
       "section": "2. DRAM 契約・スポット(TrendForce 公開価格表)",
